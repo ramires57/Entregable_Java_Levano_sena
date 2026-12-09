@@ -493,6 +493,7 @@ function openMovieModal(movie, profile, language, interactionCount) {
 
     modal.classList.add("open");
     modal.setAttribute("aria-hidden", "false");
+    document.getElementById("close-modal").focus();
     recordView(movie, details);
 }
 
@@ -577,6 +578,7 @@ function setupModal() {
 function closeModal() {
     const modal = document.getElementById("movie-modal");
     modal.classList.remove("open");
+    document.getElementById("view-title").focus();
     modal.setAttribute("aria-hidden", "true");
 }
 
