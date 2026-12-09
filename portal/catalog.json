@@ -1,0 +1,2834 @@
+{
+  "name": "Catálogo TMDB seleccionado",
+  "disclaimer": "Datos y rutas de póster seleccionados del dataset TMDB. Las imágenes se cargan directamente desde image.tmdb.org y no están almacenadas en este repositorio. Este producto no está respaldado ni certificado por TMDB.",
+  "movies": [
+    {
+      "id": "tmdb-565770",
+      "title": "Blue Beetle",
+      "overview": "Recent college grad Jaime Reyes returns home full of aspirations for his future, only to find that home is not quite as he left it. As he searches to find his purpose in the world, fate intervenes when Jaime unexpectedly finds himself in possession of an ancient relic of alien biotechnology: the Scarab.",
+      "tagline": "Jaime Reyes is a superhero whether he likes it or not.",
+      "releaseDate": "2023-08-16",
+      "genreIds": [
+        28,
+        878,
+        12
+      ],
+      "originalLanguage": "en",
+      "popularity": 2994.357,
+      "voteAverage": 7.14,
+      "voteCount": 1023,
+      "runtimeMinutes": 128,
+      "adult": false,
+      "posterPath": "/mXLOHHc1Zeuwsl4xYKjKh2280oL.jpg"
+    },
+    {
+      "id": "tmdb-980489",
+      "title": "Gran Turismo",
+      "overview": "The ultimate wish-fulfillment tale of a teenage Gran Turismo player whose gaming skills won him a series of Nissan competitions to become an actual professional racecar driver.",
+      "tagline": "From gamer to racer.",
+      "releaseDate": "2023-08-09",
+      "genreIds": [
+        28,
+        18,
+        12
+      ],
+      "originalLanguage": "en",
+      "popularity": 2680.593,
+      "voteAverage": 8.07,
+      "voteCount": 702,
+      "runtimeMinutes": 135,
+      "adult": false,
+      "posterPath": "/51tqzRtKMMZEYUpSYkrUE7v9ehm.jpg"
+    },
+    {
+      "id": "tmdb-968051",
+      "title": "The Nun II",
+      "overview": "In 1956 France, a priest is violently murdered, and Sister Irene begins to investigate. She once again comes face-to-face with a powerful evil.",
+      "tagline": "Confess your sins.",
+      "releaseDate": "2023-09-06",
+      "genreIds": [
+        27,
+        9648,
+        53
+      ],
+      "originalLanguage": "en",
+      "popularity": 1692.778,
+      "voteAverage": 6.54,
+      "voteCount": 365,
+      "runtimeMinutes": 110,
+      "adult": false,
+      "posterPath": "/c9kVD7W8CT5xe4O3hQ7bFWwk68U.jpg"
+    },
+    {
+      "id": "tmdb-615656",
+      "title": "Meg 2: The Trench",
+      "overview": "An exploratory dive into the deepest depths of the ocean of a daring research team spirals into chaos when a malevolent mining operation threatens their mission and forces them into a high-stakes battle for survival.",
+      "tagline": "Back for seconds.",
+      "releaseDate": "2023-08-02",
+      "genreIds": [
+        28,
+        878,
+        27
+      ],
+      "originalLanguage": "en",
+      "popularity": 1567.273,
+      "voteAverage": 6.91,
+      "voteCount": 2034,
+      "runtimeMinutes": 116,
+      "adult": false,
+      "posterPath": "/4m1Au3YkjqsxF8iwQy0fPYSxE0h.jpg"
+    },
+    {
+      "id": "tmdb-762430",
+      "title": "Retribution",
+      "overview": "When a mysterious caller puts a bomb under his car seat, Matt Turner begins a high-speed chase across the city to complete a specific series of tasks. With his kids trapped in the back seat and a bomb that will explode if they get out of the car, a normal commute becomes a twisted game of life or death as Matt follows the stranger's increasingly dangerous instructions in a race against time to save his family.",
+      "tagline": "All roads lead to the truth.",
+      "releaseDate": "2023-08-23",
+      "genreIds": [
+        28,
+        9648,
+        53,
+        80
+      ],
+      "originalLanguage": "en",
+      "popularity": 1547.22,
+      "voteAverage": 6.82,
+      "voteCount": 258,
+      "runtimeMinutes": 91,
+      "adult": false,
+      "posterPath": "/oUmmY7QWWn7OhKlcPOnirHJpP1F.jpg"
+    },
+    {
+      "id": "tmdb-1008042",
+      "title": "Talk to Me",
+      "overview": "When a group of friends discover how to conjure spirits using an embalmed hand, they become hooked on the new thrill, until one of them goes too far and unleashes terrifying supernatural forces.",
+      "tagline": "You call. They'll answer.",
+      "releaseDate": "2023-07-26",
+      "genreIds": [
+        27,
+        53
+      ],
+      "originalLanguage": "en",
+      "popularity": 1458.514,
+      "voteAverage": 7.21,
+      "voteCount": 973,
+      "runtimeMinutes": 95,
+      "adult": false,
+      "posterPath": "/kdPMUMJzyYAc4roD52qavX0nLIC.jpg"
+    },
+    {
+      "id": "tmdb-385687",
+      "title": "Fast X",
+      "overview": "Over many missions and against impossible odds, Dom Toretto and his family have outsmarted, out-nerved and outdriven every foe in their path. Now, they confront the most lethal opponent they've ever faced: A terrifying threat emerging from the shadows of the past who's fueled by blood revenge, and who is determined to shatter this family and destroy everything—and everyone—that Dom loves, forever.",
+      "tagline": "The end of the road begins.",
+      "releaseDate": "2023-05-17",
+      "genreIds": [
+        28,
+        80,
+        53
+      ],
+      "originalLanguage": "en",
+      "popularity": 1175.267,
+      "voteAverage": 7.26,
+      "voteCount": 3881,
+      "runtimeMinutes": 142,
+      "adult": false,
+      "posterPath": "/fiVW06jE7z9YnO4trhaMEdclSiC.jpg"
+    },
+    {
+      "id": "tmdb-678512",
+      "title": "Sound of Freedom",
+      "overview": "The story of Tim Ballard, a former US government agent, who quits his job in order to devote his life to rescuing children from global sex traffickers.",
+      "tagline": "Fight for the light. Silence the darkness.",
+      "releaseDate": "2023-07-03",
+      "genreIds": [
+        28,
+        18
+      ],
+      "originalLanguage": "en",
+      "popularity": 1111.036,
+      "voteAverage": 7.97,
+      "voteCount": 503,
+      "runtimeMinutes": 131,
+      "adult": false,
+      "posterPath": "/kSf9svfL2WrKeuK8W08xeR5lTn8.jpg"
+    },
+    {
+      "id": "tmdb-346698",
+      "title": "Barbie",
+      "overview": "Barbie and Ken are having the time of their lives in the colorful and seemingly perfect world of Barbie Land. However, when they get a chance to go to the real world, they soon discover the joys and perils of living among humans.",
+      "tagline": "She's everything. He's just Ken.",
+      "releaseDate": "2023-07-19",
+      "genreIds": [
+        35,
+        12,
+        14
+      ],
+      "originalLanguage": "en",
+      "popularity": 1069.34,
+      "voteAverage": 7.28,
+      "voteCount": 5074,
+      "runtimeMinutes": 114,
+      "adult": false,
+      "posterPath": "/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg"
+    },
+    {
+      "id": "tmdb-976573",
+      "title": "Elemental",
+      "overview": "In a city where fire, water, land and air residents live together, a fiery young woman and a go-with-the-flow guy will discover something elemental: how much they have in common.",
+      "tagline": "Opposites react.",
+      "releaseDate": "2023-06-14",
+      "genreIds": [
+        16,
+        35,
+        10751,
+        14,
+        10749
+      ],
+      "originalLanguage": "en",
+      "popularity": 1008.942,
+      "voteAverage": 7.76,
+      "voteCount": 2467,
+      "runtimeMinutes": 102,
+      "adult": false,
+      "posterPath": "/4Y1WNkd88JXmGfhtWR7dmDAo1T2.jpg"
+    },
+    {
+      "id": "tmdb-820609",
+      "title": "No One Will Save You",
+      "overview": "An exiled anxiety-ridden homebody must battle an alien who's found its way into her home.",
+      "tagline": "A home invasion no one saw coming.",
+      "releaseDate": "2023-09-22",
+      "genreIds": [
+        27,
+        878,
+        53
+      ],
+      "originalLanguage": "en",
+      "popularity": 961.212,
+      "voteAverage": 6.9,
+      "voteCount": 345,
+      "runtimeMinutes": 93,
+      "adult": false,
+      "posterPath": "/ehGIDAMaYy6Eg0o8ga0oqflDjqW.jpg"
+    },
+    {
+      "id": "tmdb-1076364",
+      "title": "Carl's Date",
+      "overview": "Carl Fredricksen reluctantly agrees to go on a date with a lady friend—but admittedly has no idea how dating works these days. Ever the helpful friend, Dug steps in to calm Carl's pre-date jitters and offer some tried-and-true tips for making friends—if you're a dog.",
+      "tagline": "New adventure. Same wingman.",
+      "releaseDate": "2023-06-15",
+      "genreIds": [
+        16,
+        12,
+        10751
+      ],
+      "originalLanguage": "en",
+      "popularity": 819.429,
+      "voteAverage": 7.83,
+      "voteCount": 201,
+      "runtimeMinutes": 9,
+      "adult": false,
+      "posterPath": "/y8NtM6q3PzntqyNRNw6wgicwRYl.jpg"
+    },
+    {
+      "id": "tmdb-667538",
+      "title": "Transformers: Rise of the Beasts",
+      "overview": "When a new threat capable of destroying the entire planet emerges, Optimus Prime and the Autobots must team up with a powerful faction known as the Maximals. With the fate of humanity hanging in the balance, humans Noah and Elena will do whatever it takes to help the Transformers as they engage in the ultimate battle to save Earth.",
+      "tagline": "Unite or fall.",
+      "releaseDate": "2023-06-06",
+      "genreIds": [
+        28,
+        12,
+        878
+      ],
+      "originalLanguage": "en",
+      "popularity": 616.74,
+      "voteAverage": 7.49,
+      "voteCount": 3270,
+      "runtimeMinutes": 127,
+      "adult": false,
+      "posterPath": "/gPbM0MK8CP8A174rmUwGsADNYKD.jpg"
+    },
+    {
+      "id": "tmdb-569094",
+      "title": "Spider-Man: Across the Spider-Verse",
+      "overview": "After reuniting with Gwen Stacy, Brooklyn’s full-time, friendly neighborhood Spider-Man is catapulted across the Multiverse, where he encounters the Spider Society, a team of Spider-People charged with protecting the Multiverse’s very existence. But when the heroes clash on how to handle a new threat, Miles finds himself pitted against the other Spiders and must set out on his own to save those he loves most.",
+      "tagline": "It's how you wear the mask that matters.",
+      "releaseDate": "2023-05-31",
+      "genreIds": [
+        16,
+        28,
+        12
+      ],
+      "originalLanguage": "en",
+      "popularity": 512.336,
+      "voteAverage": 8.44,
+      "voteCount": 4394,
+      "runtimeMinutes": 140,
+      "adult": false,
+      "posterPath": "/8Vt6mWEReuy4Of61Lnj5Xj704m8.jpg"
+    },
+    {
+      "id": "tmdb-603692",
+      "title": "John Wick: Chapter 4",
+      "overview": "With the price on his head ever increasing, John Wick uncovers a path to defeating The High Table. But before he can earn his freedom, Wick must face off against a new enemy with powerful alliances across the globe and forces that turn old friends into foes.",
+      "tagline": "No way back, one way out.",
+      "releaseDate": "2023-03-22",
+      "genreIds": [
+        28,
+        53,
+        80
+      ],
+      "originalLanguage": "en",
+      "popularity": 482.538,
+      "voteAverage": 7.81,
+      "voteCount": 4639,
+      "runtimeMinutes": 170,
+      "adult": false,
+      "posterPath": "/vZloFAK7NmvMGKE7VkF5UHaz0I.jpg"
+    },
+    {
+      "id": "tmdb-872585",
+      "title": "Oppenheimer",
+      "overview": "The story of J. Robert Oppenheimer’s role in the development of the atomic bomb during World War II.",
+      "tagline": "The world forever changes.",
+      "releaseDate": "2023-07-19",
+      "genreIds": [
+        18,
+        36
+      ],
+      "originalLanguage": "en",
+      "popularity": 463.384,
+      "voteAverage": 8.26,
+      "voteCount": 3766,
+      "runtimeMinutes": 181,
+      "adult": false,
+      "posterPath": "/8Gxv8gSFCU0XGDykEGv7zR1n2ua.jpg"
+    },
+    {
+      "id": "tmdb-502356",
+      "title": "The Super Mario Bros. Movie",
+      "overview": "While working underground to fix a water main, Brooklyn plumbers—and brothers—Mario and Luigi are transported down a mysterious pipe and wander into a magical new world. But when the brothers are separated, Mario embarks on an epic quest to find Luigi.",
+      "tagline": "Not all heroes wear capes. Some wear overalls.",
+      "releaseDate": "2023-04-05",
+      "genreIds": [
+        16,
+        10751,
+        12,
+        14,
+        35
+      ],
+      "originalLanguage": "en",
+      "popularity": 410.411,
+      "voteAverage": 7.78,
+      "voteCount": 6743,
+      "runtimeMinutes": 93,
+      "adult": false,
+      "posterPath": "/qNBAXBIQlnOThrVvA6mA2B5ggV6.jpg"
+    },
+    {
+      "id": "tmdb-1010581",
+      "title": "My Fault",
+      "overview": "Noah must leave her city, boyfriend, and friends to move into William Leister's mansion, the flashy and wealthy husband of her mother Rafaela. As a proud and independent 17 year old, Noah resists living in a mansion surrounded by luxury. However, it is there where she meets Nick, her new stepbrother, and the clash of their strong personalities becomes evident from the very beginning.",
+      "tagline": "",
+      "releaseDate": "2023-06-08",
+      "genreIds": [
+        18,
+        10749
+      ],
+      "originalLanguage": "es",
+      "popularity": 361.025,
+      "voteAverage": 8.11,
+      "voteCount": 1738,
+      "runtimeMinutes": 117,
+      "adult": false,
+      "posterPath": "/w46Vw536HwNnEzOa7J24YH9DPRS.jpg"
+    },
+    {
+      "id": "tmdb-439079",
+      "title": "The Nun",
+      "overview": "A priest with a haunted past and a novice on the threshold of her final vows are sent by the Vatican to investigate the death of a young nun in Romania and confront a malevolent force in the form of a demonic nun.",
+      "tagline": "Pray For Forgiveness",
+      "releaseDate": "2018-09-05",
+      "genreIds": [
+        27,
+        9648,
+        53
+      ],
+      "originalLanguage": "en",
+      "popularity": 357.731,
+      "voteAverage": 5.9,
+      "voteCount": 6076,
+      "runtimeMinutes": 96,
+      "adult": false,
+      "posterPath": "/sFC1ElvoKGdHJIWRpNB3xWJ9lJA.jpg"
+    },
+    {
+      "id": "tmdb-447277",
+      "title": "The Little Mermaid",
+      "overview": "The youngest of King Triton’s daughters, and the most defiant, Ariel longs to find out more about the world beyond the sea, and while visiting the surface, falls for the dashing Prince Eric. With mermaids forbidden to interact with humans, Ariel makes a deal with the evil sea witch, Ursula, which gives her a chance to experience life on land, but ultimately places her life – and her father’s crown – in jeopardy.",
+      "tagline": "Watch and you'll see, some day I'll be, part of your world!",
+      "releaseDate": "2023-05-18",
+      "genreIds": [
+        12,
+        10751,
+        14,
+        10749
+      ],
+      "originalLanguage": "en",
+      "popularity": 353.543,
+      "voteAverage": 6.54,
+      "voteCount": 2148,
+      "runtimeMinutes": 135,
+      "adult": false,
+      "posterPath": "/ym1dxyOk4jFcSl4Q2zmRrA5BEEN.jpg"
+    },
+    {
+      "id": "tmdb-1002185",
+      "title": "A Million Miles Away",
+      "overview": "The life of engineer and former NASA astronaut José M. Hernández, the first migrant farmworker to go to space.",
+      "tagline": "It takes more than a dream to reach the stars.",
+      "releaseDate": "2023-09-08",
+      "genreIds": [
+        18,
+        36
+      ],
+      "originalLanguage": "en",
+      "popularity": 311.77,
+      "voteAverage": 8.01,
+      "voteCount": 179,
+      "runtimeMinutes": 123,
+      "adult": false,
+      "posterPath": "/kMI3tgxLAZbzGOVlorUBva0kriS.jpg"
+    },
+    {
+      "id": "tmdb-1880",
+      "title": "Red Dawn",
+      "overview": "It is the dawn of World War III. In mid-western America, a group of teenagers band together to defend their town—and their country—from invading Soviet forces.",
+      "tagline": "In our time, no foreign army has ever occupied American soil. Until now.",
+      "releaseDate": "1984-08-10",
+      "genreIds": [
+        28,
+        53,
+        10752,
+        18
+      ],
+      "originalLanguage": "en",
+      "popularity": 300.738,
+      "voteAverage": 6.27,
+      "voteCount": 691,
+      "runtimeMinutes": 114,
+      "adult": false,
+      "posterPath": "/a2GkHcioc2QEFJbQk1NTB85u3vD.jpg"
+    },
+    {
+      "id": "tmdb-884605",
+      "title": "No Hard Feelings",
+      "overview": "On the brink of losing her childhood home, Maddie discovers an intriguing job listing: wealthy helicopter parents looking for someone to “date” their introverted 19-year-old son, Percy, before he leaves for college. To her surprise, Maddie soon discovers the awkward Percy is no sure thing.",
+      "tagline": "Pretty. Awkward.",
+      "releaseDate": "2023-06-15",
+      "genreIds": [
+        35,
+        10749
+      ],
+      "originalLanguage": "en",
+      "popularity": 298.801,
+      "voteAverage": 7.17,
+      "voteCount": 1401,
+      "runtimeMinutes": 104,
+      "adult": false,
+      "posterPath": "/gD72DhJ7NbfxvtxGiAzLaa0xaoj.jpg"
+    },
+    {
+      "id": "tmdb-1175306",
+      "title": "Me Vuelves Loca",
+      "overview": "Carolina has a perfect life: she lives in a luxurious house, works in a fashion magazine and is married to a successful publicist. One day everything goes to waste: she discovers that she is sterile, the same day that her husband leaves her for her best friend, who, in addition, is pregnant with him. After the impact of this news, Carolina has a crisis, drinks too much, trips and falls from the second floor of her house, a fact that is interpreted as a suicide attempt.Carolina is interned against her will, in the exclusive psychiatric center Eden. In that place she will meet a group of \"madmen\" who will help her heal and glimpse that her previous life was not so perfect. He also discovers th",
+      "tagline": "",
+      "releaseDate": "2023-09-07",
+      "genreIds": [
+        35
+      ],
+      "originalLanguage": "es",
+      "popularity": 287.187,
+      "voteAverage": 8.55,
+      "voteCount": 65,
+      "runtimeMinutes": 0,
+      "adult": false,
+      "posterPath": "/pQeyfqLEDdY6x4P4Fl5r6jcstN4.jpg"
+    },
+    {
+      "id": "tmdb-991708",
+      "title": "El Conde",
+      "overview": "After living for over two centuries, Augusto Pinochet is a vampire ready to die… but the vultures around him won't let him go without one last bite.",
+      "tagline": "Things are about to get bloody...",
+      "releaseDate": "2023-09-08",
+      "genreIds": [
+        35,
+        27,
+        14
+      ],
+      "originalLanguage": "es",
+      "popularity": 195.832,
+      "voteAverage": 6.43,
+      "voteCount": 85,
+      "runtimeMinutes": 112,
+      "adult": false,
+      "posterPath": "/rxBe0Js4dCvp1ZGgHHnBxjtbGPw.jpg"
+    },
+    {
+      "id": "tmdb-882569",
+      "title": "Guy Ritchie's The Covenant",
+      "overview": "During the war in Afghanistan, a local interpreter risks his own life to carry an injured sergeant across miles of grueling terrain.",
+      "tagline": "A bond. A pledge. A commitment.",
+      "releaseDate": "2023-04-19",
+      "genreIds": [
+        10752,
+        28,
+        53
+      ],
+      "originalLanguage": "en",
+      "popularity": 188.559,
+      "voteAverage": 7.81,
+      "voteCount": 1651,
+      "runtimeMinutes": 123,
+      "adult": false,
+      "posterPath": "/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg"
+    },
+    {
+      "id": "tmdb-671",
+      "title": "Harry Potter and the Philosopher's Stone",
+      "overview": "Harry Potter has lived under the stairs at his aunt and uncle's house his whole life. But on his 11th birthday, he learns he's a powerful wizard—with a place waiting for him at the Hogwarts School of Witchcraft and Wizardry. As he learns to harness his newfound powers with the help of the school's kindly headmaster, Harry uncovers the truth about his parents' deaths—and about the villain who's to blame.",
+      "tagline": "Let the magic begin.",
+      "releaseDate": "2001-11-16",
+      "genreIds": [
+        12,
+        14
+      ],
+      "originalLanguage": "en",
+      "popularity": 185.482,
+      "voteAverage": 7.92,
+      "voteCount": 25379,
+      "runtimeMinutes": 152,
+      "adult": false,
+      "posterPath": "/wuMc08IPKEatf9rnMNXvIDxqP4W.jpg"
+    },
+    {
+      "id": "tmdb-977246",
+      "title": "Sorcery",
+      "overview": "Chiloé Island, 1880. Rosa Raín is a Huilliche girl who, after the murder of her father at the hands of German settlers, seeks justice with Mateo, leader of an organization of sorcerers called “La Recta Provincia”.",
+      "tagline": "",
+      "releaseDate": "2023-01-21",
+      "genreIds": [
+        27,
+        9648,
+        12
+      ],
+      "originalLanguage": "es",
+      "popularity": 184.809,
+      "voteAverage": 6.5,
+      "voteCount": 19,
+      "runtimeMinutes": 101,
+      "adult": false,
+      "posterPath": "/oGNJSxvLqvbHEYfKnR2Mmx3pY7E.jpg"
+    },
+    {
+      "id": "tmdb-176",
+      "title": "Saw",
+      "overview": "Obsessed with teaching his victims the value of life, a deranged, sadistic serial killer abducts the morally wayward. Once captured, they must face impossible choices in a horrific game of survival. The victims must fight to win their lives back, or die trying...",
+      "tagline": "Live or die. Make your choice.",
+      "releaseDate": "2004-10-01",
+      "genreIds": [
+        27,
+        9648,
+        80
+      ],
+      "originalLanguage": "en",
+      "popularity": 174.783,
+      "voteAverage": 7.4,
+      "voteCount": 8327,
+      "runtimeMinutes": 103,
+      "adult": false,
+      "posterPath": "/4da0TS3iQ1IzuyhDS8elgkmOfrN.jpg"
+    },
+    {
+      "id": "tmdb-354912",
+      "title": "Coco",
+      "overview": "Despite his family’s baffling generations-old ban on music, Miguel dreams of becoming an accomplished musician like his idol, Ernesto de la Cruz. Desperate to prove his talent, Miguel finds himself in the stunning and colorful Land of the Dead following a mysterious chain of events. Along the way, he meets charming trickster Hector, and together, they set off on an extraordinary journey to unlock the real story behind Miguel's family history.",
+      "tagline": "The celebration of a lifetime",
+      "releaseDate": "2017-10-27",
+      "genreIds": [
+        10751,
+        16,
+        14,
+        10402,
+        35,
+        12
+      ],
+      "originalLanguage": "en",
+      "popularity": 166.578,
+      "voteAverage": 8.22,
+      "voteCount": 17742,
+      "runtimeMinutes": 105,
+      "adult": false,
+      "posterPath": "/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg"
+    },
+    {
+      "id": "tmdb-238",
+      "title": "The Godfather",
+      "overview": "Spanning the years 1945 to 1955, a chronicle of the fictional Italian-American Corleone crime family. When organized crime family patriarch, Vito Corleone barely survives an attempt on his life, his youngest son, Michael steps in to take care of the would-be killers, launching a campaign of bloody revenge.",
+      "tagline": "An offer you can't refuse.",
+      "releaseDate": "1972-03-14",
+      "genreIds": [
+        18,
+        80
+      ],
+      "originalLanguage": "en",
+      "popularity": 158.448,
+      "voteAverage": 8.71,
+      "voteCount": 18677,
+      "runtimeMinutes": 175,
+      "adult": false,
+      "posterPath": "/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+    },
+    {
+      "id": "tmdb-1010826",
+      "title": "Killer Book Club",
+      "overview": "Eight horror-loving friends fight for their lives when a killer clown who seems to know the grim secret they share begins to pick them off, one by one.",
+      "tagline": "",
+      "releaseDate": "2023-08-25",
+      "genreIds": [
+        27,
+        53
+      ],
+      "originalLanguage": "es",
+      "popularity": 155.351,
+      "voteAverage": 5.73,
+      "voteCount": 169,
+      "runtimeMinutes": 89,
+      "adult": false,
+      "posterPath": "/zZH0sAUV0nfEEDBUdWBMLjs2XnN.jpg"
+    },
+    {
+      "id": "tmdb-537915",
+      "title": "After",
+      "overview": "Tessa Young is a dedicated student, dutiful daughter and loyal girlfriend to her high school sweetheart. Entering her first semester of college, Tessa's guarded world opens up when she meets Hardin Scott, a mysterious and brooding rebel who makes her question all she thought she knew about herself -- and what she wants out of life.",
+      "tagline": "After your first, life is never the same.",
+      "releaseDate": "2019-04-11",
+      "genreIds": [
+        10749,
+        18
+      ],
+      "originalLanguage": "en",
+      "popularity": 155.287,
+      "voteAverage": 7.14,
+      "voteCount": 7781,
+      "runtimeMinutes": 106,
+      "adult": false,
+      "posterPath": "/u3B2YKUjWABcxXZ6Nm9h10hLUbh.jpg"
+    },
+    {
+      "id": "tmdb-1145851",
+      "title": "El hombre del saco",
+      "overview": "Explores the Spanish origins of the character's story, where he is a tuberculosis patient from Almeria who will do anything to get well, even consuming the blood of the kids he kidnaps in a sack.",
+      "tagline": "",
+      "releaseDate": "2023-08-11",
+      "genreIds": [
+        27,
+        12
+      ],
+      "originalLanguage": "es",
+      "popularity": 153.607,
+      "voteAverage": 5.08,
+      "voteCount": 12,
+      "runtimeMinutes": 0,
+      "adult": false,
+      "posterPath": "/3EdqlGB2ACpnqsrtKhyacaPhzHK.jpg"
+    },
+    {
+      "id": "tmdb-1150394",
+      "title": "La Leyenda de los Chaneques",
+      "overview": "Five years after giving up his powers and separating from his friends, Leo San Juan has started a new life trying to focus on his family and their bakery, staying away from danger and adventures. However, Leo knows that his plans are rarely fulfilled and this time is no exception: while traveling with Nando to Veracruz, things start to get weird, and from the depths of the Tuxtlas jungle, an ancient curse has returned and only Leo can face it.",
+      "tagline": "",
+      "releaseDate": "2023-07-14",
+      "genreIds": [
+        16,
+        35,
+        10751,
+        27
+      ],
+      "originalLanguage": "es",
+      "popularity": 152.986,
+      "voteAverage": 8.45,
+      "voteCount": 176,
+      "runtimeMinutes": 89,
+      "adult": false,
+      "posterPath": "/4f9ghI3utknpeBZSAzNuIKKATOA.jpg"
+    },
+    {
+      "id": "tmdb-42968",
+      "title": "The Nun",
+      "overview": "Years ago, a cruel and merciless nun turned a boarding school into a living hell for her students until they could no longer bear the abuse, and she mysteriously disappeared. Now the alumnae are being brutally murdered one by one.",
+      "tagline": "Pray for mercy",
+      "releaseDate": "2005-11-03",
+      "genreIds": [
+        27,
+        9648
+      ],
+      "originalLanguage": "es",
+      "popularity": 145.211,
+      "voteAverage": 5.49,
+      "voteCount": 215,
+      "runtimeMinutes": 101,
+      "adult": false,
+      "posterPath": "/2bDojliSLzGFwxlqQZodJAXHy7H.jpg"
+    },
+    {
+      "id": "tmdb-1151534",
+      "title": "Nowhere",
+      "overview": "A young pregnant woman named Mia escapes from a country at war by hiding in a maritime container aboard a cargo ship. After a violent storm, Mia gives birth to the child while lost at sea, where she must fight to survive.",
+      "tagline": "",
+      "releaseDate": "2023-09-29",
+      "genreIds": [
+        53,
+        18
+      ],
+      "originalLanguage": "es",
+      "popularity": 142.468,
+      "voteAverage": 7.89,
+      "voteCount": 195,
+      "runtimeMinutes": 109,
+      "adult": false,
+      "posterPath": "/rpzFxv78UvYG5yQba2soO5mMl4T.jpg"
+    },
+    {
+      "id": "tmdb-157336",
+      "title": "Interstellar",
+      "overview": "The adventures of a group of explorers who make use of a newly discovered wormhole to surpass the limitations on human space travel and conquer the vast distances involved in an interstellar voyage.",
+      "tagline": "Mankind was born on Earth. It was never meant to die here.",
+      "releaseDate": "2014-11-05",
+      "genreIds": [
+        12,
+        18,
+        878
+      ],
+      "originalLanguage": "en",
+      "popularity": 140.241,
+      "voteAverage": 8.42,
+      "voteCount": 32571,
+      "runtimeMinutes": 169,
+      "adult": false,
+      "posterPath": "/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+    },
+    {
+      "id": "tmdb-1064517",
+      "title": "Fist of the Condor",
+      "overview": "Upon the empire’s fall to invading conquistadors, the 16th-century Incas quickly concealed a sacred manual containing the secrets behind their deadly fighting technique. But after centuries of careful safeguarding, the manual is again at risk of falling into the wrong hands, leaving its rightful guardian to battle the world’s greatest assassins to protect the ancient secrets within.",
+      "tagline": "",
+      "releaseDate": "2023-04-04",
+      "genreIds": [
+        28
+      ],
+      "originalLanguage": "es",
+      "popularity": 130.475,
+      "voteAverage": 7.45,
+      "voteCount": 54,
+      "runtimeMinutes": 85,
+      "adult": false,
+      "posterPath": "/odpaGY2lG32NG4GL2PuGPt7UUTy.jpg"
+    },
+    {
+      "id": "tmdb-1168814",
+      "title": "The Darkness Within La Luz del Mundo",
+      "overview": "For the first time, complainants against La Luz del Mundo megachurch leaders expose the abuses they suffered through exclusive interviews.",
+      "tagline": "",
+      "releaseDate": "2023-09-28",
+      "genreIds": [
+        99,
+        80
+      ],
+      "originalLanguage": "es",
+      "popularity": 108.318,
+      "voteAverage": 7.25,
+      "voteCount": 8,
+      "runtimeMinutes": 114,
+      "adult": false,
+      "posterPath": "/tg1LwZgPKcvxaIgWauX8F5Cs6HS.jpg"
+    },
+    {
+      "id": "tmdb-818511",
+      "title": "Overhaul",
+      "overview": "When truck racer Roger loses everything, he receives a tempting but dangerous offer: to work as the getaway driver for a gang of thieves.",
+      "tagline": "",
+      "releaseDate": "2023-09-27",
+      "genreIds": [
+        28,
+        53,
+        18
+      ],
+      "originalLanguage": "pt",
+      "popularity": 105.095,
+      "voteAverage": 7.1,
+      "voteCount": 35,
+      "runtimeMinutes": 100,
+      "adult": false,
+      "posterPath": "/uTKYiQeniYWvFnAc0q1Pb4Gr2DK.jpg"
+    },
+    {
+      "id": "tmdb-1005031",
+      "title": "A Trip to Infinity",
+      "overview": "Does infinity exist? Can we experience the Infinite? In an animated film (created by artists from 10 countries) the world's most cutting-edge scientists and mathematicians go in search of the infinite and its mind-bending implications for the universe.  Eminent mathematicians, particle physicists and cosmologists dive into infinity and its mind-bending implications for the universe.",
+      "tagline": "",
+      "releaseDate": "2022-09-26",
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "en",
+      "popularity": 102.256,
+      "voteAverage": 7.2,
+      "voteCount": 94,
+      "runtimeMinutes": 79,
+      "adult": false,
+      "posterPath": "/24EXccaDuDEMYp7eVvsCicj5K41.jpg"
+    },
+    {
+      "id": "tmdb-228150",
+      "title": "Fury",
+      "overview": "In the last months of World War II, as the Allies make their final push in the European theatre, a battle-hardened U.S. Army sergeant named 'Wardaddy' commands a Sherman tank called 'Fury' and its five-man crew on a deadly mission behind enemy lines. Outnumbered and outgunned, Wardaddy and his men face overwhelming odds in their heroic attempts to strike at the heart of Nazi Germany.",
+      "tagline": "War never ends quietly.",
+      "releaseDate": "2014-10-15",
+      "genreIds": [
+        10752,
+        18,
+        28
+      ],
+      "originalLanguage": "en",
+      "popularity": 90.378,
+      "voteAverage": 7.52,
+      "voteCount": 11021,
+      "runtimeMinutes": 135,
+      "adult": false,
+      "posterPath": "/pfte7wdMobMF4CVHuOxyu6oqeeA.jpg"
+    },
+    {
+      "id": "tmdb-977592",
+      "title": "Lost Sofia",
+      "overview": "A modern and independent girl, but when it comes to love, the only novels in her life are those from Jane Austen's literary universe. After using a borrowed cell phone, something mysterious happens and she is transported to a different world, which resembles the 19th century. Sofia is taken in by the family of the charming Ian Clarke, while desperately trying to find a way to return to her life. What she didn't know is that her heart had other plans.",
+      "tagline": "A love that surpasses the barriers of time",
+      "releaseDate": "2023-07-13",
+      "genreIds": [
+        10749,
+        14
+      ],
+      "originalLanguage": "pt",
+      "popularity": 87.801,
+      "voteAverage": 7.5,
+      "voteCount": 12,
+      "runtimeMinutes": 103,
+      "adult": false,
+      "posterPath": "/yYVLZgee1MpLGAB4YMneCdWLpEq.jpg"
+    },
+    {
+      "id": "tmdb-1155458",
+      "title": "The Strange Case of a Claustrophobic Ghost",
+      "overview": "Follows a teenager who claims that there is an entity in his closet.",
+      "tagline": "",
+      "releaseDate": "2023-07-21",
+      "genreIds": [
+        14,
+        10751,
+        27
+      ],
+      "originalLanguage": "es",
+      "popularity": 75.974,
+      "voteAverage": 7.5,
+      "voteCount": 35,
+      "runtimeMinutes": 117,
+      "adult": false,
+      "posterPath": "/17GmWeqNxCxr2tCWewBWb6Xx3me.jpg"
+    },
+    {
+      "id": "tmdb-324786",
+      "title": "Hacksaw Ridge",
+      "overview": "WWII American Army Medic Desmond T. Doss, who served during the Battle of Okinawa, refuses to kill people and becomes the first Conscientious Objector in American history to receive the Congressional Medal of Honor.",
+      "tagline": "One of the greatest heroes in American history never fired a bullet.",
+      "releaseDate": "2016-10-07",
+      "genreIds": [
+        18,
+        36,
+        10752
+      ],
+      "originalLanguage": "en",
+      "popularity": 74.994,
+      "voteAverage": 8.2,
+      "voteCount": 12668,
+      "runtimeMinutes": 139,
+      "adult": false,
+      "posterPath": "/jcStBvbQt78tPeId5hC7a9jcDOK.jpg"
+    },
+    {
+      "id": "tmdb-211954",
+      "title": "Instructions Not Included",
+      "overview": "Valentin is Acapulco's resident playboy, until a former fling leaves a baby on his doorstep and him heading with her out of Mexico.",
+      "tagline": "Life doesn't care if you're ready.",
+      "releaseDate": "2013-07-20",
+      "genreIds": [
+        35,
+        18
+      ],
+      "originalLanguage": "es",
+      "popularity": 74.802,
+      "voteAverage": 7.72,
+      "voteCount": 812,
+      "runtimeMinutes": 122,
+      "adult": false,
+      "posterPath": "/4f0qaU7cWmO9kYEkr3QGdA7KNFR.jpg"
+    },
+    {
+      "id": "tmdb-48650",
+      "title": "Room in Rome",
+      "overview": "A hotel room in the center of Rome serves as the setting for Alba and Natasha, two young and recently acquainted women, to have a physical adventure that touches their very souls.",
+      "tagline": "A night of passion that will change their lives.",
+      "releaseDate": "2010-05-07",
+      "genreIds": [
+        18,
+        10749
+      ],
+      "originalLanguage": "es",
+      "popularity": 71.892,
+      "voteAverage": 6.43,
+      "voteCount": 613,
+      "runtimeMinutes": 109,
+      "adult": false,
+      "posterPath": "/gx2ENSap1D4nbjcz7cLLAs4S3fy.jpg"
+    },
+    {
+      "id": "tmdb-52629",
+      "title": "El Infierno",
+      "overview": "Benjamin Garcia, Benny is deported from the United States. Back home and against a bleak picture, Benny gets involved in the drug business, in which he has for the first time in his life, a spectacular rise surrounded by money, women, violence and fun. But very soon he will discover that criminal life does not always keep its promises.",
+      "tagline": "Mexico 2010, Hell... nothing to celebrate",
+      "releaseDate": "2010-09-03",
+      "genreIds": [
+        18,
+        80,
+        35
+      ],
+      "originalLanguage": "es",
+      "popularity": 71.766,
+      "voteAverage": 7.85,
+      "voteCount": 568,
+      "runtimeMinutes": 145,
+      "adult": false,
+      "posterPath": "/eh004yF4wv8pBJ8mw8yVy1rMm4M.jpg"
+    },
+    {
+      "id": "tmdb-816904",
+      "title": "Mummies",
+      "overview": "Through a series of unfortunate events, three mummies end up in present-day London and embark on a wacky and hilarious journey in search of an old ring belonging to the Royal Family, stolen by ambitious archaeologist Lord Carnaby.",
+      "tagline": "Discover a new world.",
+      "releaseDate": "2023-01-05",
+      "genreIds": [
+        16,
+        35,
+        10751,
+        12,
+        14
+      ],
+      "originalLanguage": "es",
+      "popularity": 71.229,
+      "voteAverage": 7.19,
+      "voteCount": 373,
+      "runtimeMinutes": 88,
+      "adult": false,
+      "posterPath": "/qVdrYN8qu7xUtsdEFeGiIVIaYd.jpg"
+    },
+    {
+      "id": "tmdb-44896",
+      "title": "Rango",
+      "overview": "When Rango, a lost family pet, accidentally winds up in the gritty, gun-slinging town of Dirt, the less-than-courageous lizard suddenly finds he stands out. Welcomed as the last hope the town has been waiting for, new Sheriff Rango is forced to play his new role to the hilt.",
+      "tagline": "Heroes come in all different colors.",
+      "releaseDate": "2011-03-02",
+      "genreIds": [
+        16,
+        35,
+        10751,
+        37,
+        12
+      ],
+      "originalLanguage": "en",
+      "popularity": 69.598,
+      "voteAverage": 6.83,
+      "voteCount": 5969,
+      "runtimeMinutes": 107,
+      "adult": false,
+      "posterPath": "/oVeRl1SRADz74OrY97usmP1flLV.jpg"
+    },
+    {
+      "id": "tmdb-1029599",
+      "title": "Eagle and Jaguar, The Legendary Warriors",
+      "overview": "In a post-apocalyptic future in which water has almost disappeared, two young survivors travel back in time to find the mythical power of the prehispanic God of water, and so be able to create the vital resource. However, when they arrive at the present they discover that the power is in the hands of an unscrupulous businessman who had always wanted to monopolize water and who knows everything about prehispanic myths. The Aztaya brotherhood, a group of heroes, successors from the legendary Aztec and Mayan warriors, will begin the adventure to prevent the villain's plan and help the travelers to change their sad future, teaming up to fight the powerful enemy and his dark allies. To win, the h",
+      "tagline": "",
+      "releaseDate": "2022-09-29",
+      "genreIds": [
+        16,
+        12,
+        28
+      ],
+      "originalLanguage": "es",
+      "popularity": 68.688,
+      "voteAverage": 6.75,
+      "voteCount": 26,
+      "runtimeMinutes": 106,
+      "adult": false,
+      "posterPath": "/6qR9WbXYIddZcVk6nxFULfHcKmK.jpg"
+    },
+    {
+      "id": "tmdb-424",
+      "title": "Schindler's List",
+      "overview": "The true story of how businessman Oskar Schindler saved over a thousand Jewish lives from the Nazis while they worked as slaves in his factory during World War II.",
+      "tagline": "Whoever saves one life, saves the world entire.",
+      "releaseDate": "1993-12-15",
+      "genreIds": [
+        18,
+        36,
+        10752
+      ],
+      "originalLanguage": "en",
+      "popularity": 65.084,
+      "voteAverage": 8.57,
+      "voteCount": 14594,
+      "runtimeMinutes": 195,
+      "adult": false,
+      "posterPath": "/sF1U4EUQS8YHUYjNl3pMGNIQyr0.jpg"
+    },
+    {
+      "id": "tmdb-848058",
+      "title": "Piggy",
+      "overview": "A bullied overweight teenager sees a glimpse of hope when her tormentors are brutally abducted by a mesmerizing stranger.",
+      "tagline": "Adolescence can be brutal.",
+      "releaseDate": "2022-10-07",
+      "genreIds": [
+        27,
+        53,
+        18
+      ],
+      "originalLanguage": "es",
+      "popularity": 61.81,
+      "voteAverage": 6.73,
+      "voteCount": 455,
+      "runtimeMinutes": 99,
+      "adult": false,
+      "posterPath": "/pIFeu5gF7ofAxI9NqrWbJAjjKn6.jpg"
+    },
+    {
+      "id": "tmdb-1041513",
+      "title": "Encanto at the Hollywood Bowl",
+      "overview": "A taped performance of the Encanto Live-to-Film Concert Experience at the Hollywood Bowl. The original cast puts on a miracle of a concert as they sing the favorite songs, accompanied by a full orchestra and 50 person ensemble, and the Hollywood Bowl transforms into Casita!",
+      "tagline": "",
+      "releaseDate": "2022-12-28",
+      "genreIds": [
+        10402,
+        99
+      ],
+      "originalLanguage": "en",
+      "popularity": 61.039,
+      "voteAverage": 7.0,
+      "voteCount": 148,
+      "runtimeMinutes": 45,
+      "adult": false,
+      "posterPath": "/sa3Ku5yNVjp8NloWxJoI9dQjvOi.jpg"
+    },
+    {
+      "id": "tmdb-1149947",
+      "title": "To End All War: Oppenheimer & the Atomic Bomb",
+      "overview": "Explore how one man's relentless drive and invention of the atomic bomb changed the nature of war forever, led to the deaths of hundreds of thousands of people and unleashed mass hysteria.",
+      "tagline": "",
+      "releaseDate": "2023-07-09",
+      "genreIds": [
+        99,
+        36
+      ],
+      "originalLanguage": "en",
+      "popularity": 60.922,
+      "voteAverage": 7.77,
+      "voteCount": 147,
+      "runtimeMinutes": 88,
+      "adult": false,
+      "posterPath": "/xwkYWcs8aypUtk3xDRUh0ndo4GA.jpg"
+    },
+    {
+      "id": "tmdb-818647",
+      "title": "Through My Window",
+      "overview": "Raquel's longtime crush on her next-door neighbor turns into something more when he starts developing feelings for her, despite his family's objections.",
+      "tagline": "It all started with the Wi-Fi password...",
+      "releaseDate": "2022-02-04",
+      "genreIds": [
+        18,
+        10749,
+        35
+      ],
+      "originalLanguage": "es",
+      "popularity": 58.624,
+      "voteAverage": 7.39,
+      "voteCount": 2753,
+      "runtimeMinutes": 112,
+      "adult": false,
+      "posterPath": "/6gg7fvKc1ZxP9yCczweSxIGYp4S.jpg"
+    },
+    {
+      "id": "tmdb-573171",
+      "title": "A Frozen Rooster",
+      "overview": "Follow the adventures of Toto and his family, who will have to travel to the South Pole to fulfill their promise to return a polar bear and some Spanish penguins to their home. In order to fulfill the promise, they will have to overcome some obstacles that will teach them how important teamwork is.",
+      "tagline": "",
+      "releaseDate": "2022-12-14",
+      "genreIds": [
+        16,
+        12,
+        35,
+        10751
+      ],
+      "originalLanguage": "es",
+      "popularity": 55.349,
+      "voteAverage": 7.67,
+      "voteCount": 323,
+      "runtimeMinutes": 91,
+      "adult": false,
+      "posterPath": "/Qotf3QgDqUZEW6pfQl2BPxZCRn.jpg"
+    },
+    {
+      "id": "tmdb-805320",
+      "title": "Bird Box Barcelona",
+      "overview": "After a mysterious force decimates the world’s population, Sebastian must navigate his own survival journey through the desolate streets of Barcelona. As he forms uneasy alliances with other survivors and they try to escape the city, an unexpected and even more sinister threat grows.",
+      "tagline": "Fear the ones who see.",
+      "releaseDate": "2023-07-14",
+      "genreIds": [
+        53,
+        18,
+        878,
+        27
+      ],
+      "originalLanguage": "es",
+      "popularity": 55.234,
+      "voteAverage": 6.02,
+      "voteCount": 491,
+      "runtimeMinutes": 124,
+      "adult": false,
+      "posterPath": "/3rlU3gwaKobcdrmIBTRfyGcE6ew.jpg"
+    },
+    {
+      "id": "tmdb-244786",
+      "title": "Whiplash",
+      "overview": "Under the direction of a ruthless instructor, a talented young drummer begins to pursue perfection at any cost, even his humanity.",
+      "tagline": "The road to greatness can take you to the edge.",
+      "releaseDate": "2014-10-10",
+      "genreIds": [
+        18,
+        10402
+      ],
+      "originalLanguage": "en",
+      "popularity": 54.495,
+      "voteAverage": 8.38,
+      "voteCount": 13891,
+      "runtimeMinutes": 107,
+      "adult": false,
+      "posterPath": "/7fn624j5lj3xTme2SgiLCeuedmO.jpg"
+    },
+    {
+      "id": "tmdb-68718",
+      "title": "Django Unchained",
+      "overview": "With the help of a German bounty hunter, a freed slave sets out to rescue his wife from a brutal Mississippi plantation owner.",
+      "tagline": "Life, liberty and the pursuit of vengeance.",
+      "releaseDate": "2012-12-25",
+      "genreIds": [
+        18,
+        37
+      ],
+      "originalLanguage": "en",
+      "popularity": 54.224,
+      "voteAverage": 8.17,
+      "voteCount": 24672,
+      "runtimeMinutes": 165,
+      "adult": false,
+      "posterPath": "/7oWY8VDWW7thTzWh3OKYRkWUlD5.jpg"
+    },
+    {
+      "id": "tmdb-877703",
+      "title": "Teen Wolf: The Movie",
+      "overview": "The wolves are howling once again, as a terrifying ancient evil emerges in Beacon Hills. Scott McCall, no longer a teenager yet still an Alpha, must gather new allies and reunite trusted friends to fight back against this powerful and deadly enemy.",
+      "tagline": "The pack is back.",
+      "releaseDate": "2023-01-18",
+      "genreIds": [
+        28,
+        14,
+        10770
+      ],
+      "originalLanguage": "en",
+      "popularity": 50.705,
+      "voteAverage": 7.64,
+      "voteCount": 678,
+      "runtimeMinutes": 140,
+      "adult": false,
+      "posterPath": "/wAkpPm3wcHRqZl8XjUI3Y2chYq2.jpg"
+    },
+    {
+      "id": "tmdb-61979",
+      "title": "Three Steps Above Heaven",
+      "overview": "Story of two young people who belong to different worlds. It is the chronicle of a love improbable, almost impossible but inevitable dragging in a frantic journey they discover the first great love. Babi is a girl from upper-middle class that is educated in goodness and innocence . Hache is a rebellious boy, impulsive, unconscious, has a appetite for risk and danger embodied in endless fights and illegal motorbike races, the limit of common sense",
+      "tagline": "Have you ever been about to touch the sky?",
+      "releaseDate": "2010-12-03",
+      "genreIds": [
+        10749,
+        18
+      ],
+      "originalLanguage": "es",
+      "popularity": 49.962,
+      "voteAverage": 7.75,
+      "voteCount": 2794,
+      "runtimeMinutes": 122,
+      "adult": false,
+      "posterPath": "/fcFz2xEZodKOxHDn9DazxPYHDSc.jpg"
+    },
+    {
+      "id": "tmdb-675054",
+      "title": "MexZombies",
+      "overview": "A group of teenagers must face a zombie apocalypse, and help reestablish order.",
+      "tagline": "",
+      "releaseDate": "2022-10-26",
+      "genreIds": [
+        27,
+        28,
+        35
+      ],
+      "originalLanguage": "es",
+      "popularity": 49.792,
+      "voteAverage": 7.1,
+      "voteCount": 141,
+      "runtimeMinutes": 93,
+      "adult": false,
+      "posterPath": "/pTxw4GFE3ZfzJfvuUsPyD5njAuI.jpg"
+    },
+    {
+      "id": "tmdb-335797",
+      "title": "Sing",
+      "overview": "A koala named Buster recruits his best friend to help him drum up business for his theater by hosting a singing competition.",
+      "tagline": "Auditions begin 2016.",
+      "releaseDate": "2016-11-23",
+      "genreIds": [
+        16,
+        35,
+        10751,
+        10402
+      ],
+      "originalLanguage": "en",
+      "popularity": 45.871,
+      "voteAverage": 7.11,
+      "voteCount": 7458,
+      "runtimeMinutes": 108,
+      "adult": false,
+      "posterPath": "/b8UiFXwMrSXVTHM0fb2twl8uE8a.jpg"
+    },
+    {
+      "id": "tmdb-1017138",
+      "title": "[REC]: Horror Without Pause",
+      "overview": "The horror film [REC] — directed by Jaume Balagueró and Paco Plaza, and released in 2007 — was an unprecedented triumph for Spanish fantasy cinema. Fifteen years later, those responsible for the creation and worldwide success of this cinematic milestone decode its keys and resurrect the myth.",
+      "tagline": "The documentary about the most profitable Spanish horror franchise of all times",
+      "releaseDate": "2022-10-28",
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "es",
+      "popularity": 43.004,
+      "voteAverage": 7.28,
+      "voteCount": 9,
+      "runtimeMinutes": 105,
+      "adult": false,
+      "posterPath": "/s9aRzHViIFLyEVVKZPIg4MzWwD9.jpg"
+    },
+    {
+      "id": "tmdb-506574",
+      "title": "Descendants 3",
+      "overview": "The teenagers of Disney's most infamous villains return to the Isle of the Lost to recruit a new batch of villainous offspring to join them at Auradon Prep.",
+      "tagline": "You didn't think this was the end of the story, did you?",
+      "releaseDate": "2019-08-02",
+      "genreIds": [
+        10751,
+        10770,
+        10402,
+        12,
+        14
+      ],
+      "originalLanguage": "en",
+      "popularity": 40.209,
+      "voteAverage": 7.76,
+      "voteCount": 1376,
+      "runtimeMinutes": 106,
+      "adult": false,
+      "posterPath": "/7IRy0iHdaS0JI3ng4ZYlk5gLSFn.jpg"
+    },
+    {
+      "id": "tmdb-899082",
+      "title": "Harry Potter 20th Anniversary: Return to Hogwarts",
+      "overview": "An enchanting making-of story told through all-new in-depth interviews and cast conversations, inviting fans on a magical first-person journey through one of the most beloved film franchises of all time.",
+      "tagline": "Welcome back to where the magic began.",
+      "releaseDate": "2022-01-01",
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "en",
+      "popularity": 39.8,
+      "voteAverage": 7.3,
+      "voteCount": 3084,
+      "runtimeMinutes": 103,
+      "adult": false,
+      "posterPath": "/jntLBq0MLR3hrwKaTQswxACRPMs.jpg"
+    },
+    {
+      "id": "tmdb-54989",
+      "title": "Love Strange Love",
+      "overview": "A man remembers forty-eight crucial hours in his life when, as a child, he visited his mother, the favorite woman of an important politician, in a bordello owned by him, right before some important political changes in 1937 Brazil. In those hours, he discovers his own sexuality.",
+      "tagline": "For them, everything was permited.",
+      "releaseDate": "1982-01-11",
+      "genreIds": [
+        18,
+        36
+      ],
+      "originalLanguage": "pt",
+      "popularity": 38.388,
+      "voteAverage": 5.8,
+      "voteCount": 44,
+      "runtimeMinutes": 123,
+      "adult": false,
+      "posterPath": "/9CNnxpI6H8ynyOlACRc25vqgJBY.jpg"
+    },
+    {
+      "id": "tmdb-424694",
+      "title": "Bohemian Rhapsody",
+      "overview": "Singer Freddie Mercury, guitarist Brian May, drummer Roger Taylor and bass guitarist John Deacon take the music world by storm when they form the rock 'n' roll band Queen in 1970. Hit songs become instant classics. When Mercury's increasingly wild lifestyle starts to spiral out of control, Queen soon faces its greatest challenge yet – finding a way to keep the band together amid the success and excess.",
+      "tagline": "Fearless lives forever",
+      "releaseDate": "2018-10-24",
+      "genreIds": [
+        10402,
+        18,
+        36
+      ],
+      "originalLanguage": "en",
+      "popularity": 37.55,
+      "voteAverage": 8.0,
+      "voteCount": 15965,
+      "runtimeMinutes": 135,
+      "adult": false,
+      "posterPath": "/lHu1wtNaczFPGFDTrjCSzeLPTKN.jpg"
+    },
+    {
+      "id": "tmdb-1148969",
+      "title": "The (Almost) Legends",
+      "overview": "A colorful Mexican town. Two half brothers. Romeo and Preciado meet again to honor their dad's memory in a car rally full of adrenaline and banda music.",
+      "tagline": "",
+      "releaseDate": "2023-07-19",
+      "genreIds": [
+        35,
+        10402
+      ],
+      "originalLanguage": "es",
+      "popularity": 37.25,
+      "voteAverage": 7.89,
+      "voteCount": 35,
+      "runtimeMinutes": 97,
+      "adult": false,
+      "posterPath": "/2aBjSNnl1eIsR8RVNlczc1beL6l.jpg"
+    },
+    {
+      "id": "tmdb-281957",
+      "title": "The Revenant",
+      "overview": "In the 1820s, a frontiersman, Hugh Glass, sets out on a path of vengeance against those who left him for dead after a bear mauling.",
+      "tagline": "(n. One who has returned, as if from the dead.)",
+      "releaseDate": "2015-12-25",
+      "genreIds": [
+        37,
+        18,
+        12
+      ],
+      "originalLanguage": "en",
+      "popularity": 36.747,
+      "voteAverage": 7.5,
+      "voteCount": 17114,
+      "runtimeMinutes": 157,
+      "adult": false,
+      "posterPath": "/ji3ecJphATlVgWNY0B0RVXZizdf.jpg"
+    },
+    {
+      "id": "tmdb-277217",
+      "title": "Descendants",
+      "overview": "A present-day idyllic kingdom where the benevolent teenage son of King Adam and Queen Belle offers a chance of redemption for the troublemaking offspring of Disney's classic villains: Cruella De Vil (Carlos), Maleficent (Mal), the Evil Queen (Evie) and Jafar (Jay).",
+      "tagline": "They're not bad. They're just born that way.",
+      "releaseDate": "2015-07-31",
+      "genreIds": [
+        10751,
+        10402,
+        12,
+        35,
+        14,
+        10770
+      ],
+      "originalLanguage": "en",
+      "popularity": 36.406,
+      "voteAverage": 7.12,
+      "voteCount": 2158,
+      "runtimeMinutes": 112,
+      "adult": false,
+      "posterPath": "/65DkgHPSLVjgr6IYkpY9Aqqqid5.jpg"
+    },
+    {
+      "id": "tmdb-1417",
+      "title": "Pan's Labyrinth",
+      "overview": "Living with her tyrannical stepfather in a new home with her pregnant mother, 10-year-old Ofelia feels alone until she explores a decaying labyrinth guarded by a mysterious faun who claims to know her destiny. If she wishes to return to her real father, Ofelia must complete three terrifying tasks.",
+      "tagline": "What happens when make-believe believes it's real?",
+      "releaseDate": "2006-10-10",
+      "genreIds": [
+        14,
+        18,
+        10752
+      ],
+      "originalLanguage": "es",
+      "popularity": 35.672,
+      "voteAverage": 7.76,
+      "voteCount": 9839,
+      "runtimeMinutes": 118,
+      "adult": false,
+      "posterPath": "/2VVhikIxoztAXEDQZLOdtBsu6vf.jpg"
+    },
+    {
+      "id": "tmdb-14430",
+      "title": "Herod's Law",
+      "overview": "Mexico, 1949. The fable of a janitor turned Mayor on a little town lost in the Mexican desert, who gradually realizes how far his new acquainted power and corruption can get him.",
+      "tagline": "Why don't they want you to see it?",
+      "releaseDate": "1999-11-09",
+      "genreIds": [
+        35,
+        80,
+        9648
+      ],
+      "originalLanguage": "es",
+      "popularity": 33.016,
+      "voteAverage": 7.93,
+      "voteCount": 156,
+      "runtimeMinutes": 123,
+      "adult": false,
+      "posterPath": "/ObPUGfmoT6W2j2AeqQm0Mw0eC0.jpg"
+    },
+    {
+      "id": "tmdb-273248",
+      "title": "The Hateful Eight",
+      "overview": "Bounty hunters seek shelter from a raging blizzard and get caught up in a plot of betrayal and deception.",
+      "tagline": "No one comes up here without a damn good reason.",
+      "releaseDate": "2015-12-25",
+      "genreIds": [
+        18,
+        9648,
+        37
+      ],
+      "originalLanguage": "en",
+      "popularity": 32.119,
+      "voteAverage": 7.75,
+      "voteCount": 13291,
+      "runtimeMinutes": 188,
+      "adult": false,
+      "posterPath": "/jIywvdPjia2t3eKYbjVTcwBQlG8.jpg"
+    },
+    {
+      "id": "tmdb-7347",
+      "title": "Elite Squad",
+      "overview": "In 1997, before the visit of the pope to Rio de Janeiro, Captain Nascimento from BOPE (Special Police Operations Battalion) is assigned to eliminate the risks of the drug dealers in a dangerous slum nearby where the pope intends to be lodged.",
+      "tagline": "On the streets of Rio only the elite survive",
+      "releaseDate": "2007-10-12",
+      "genreIds": [
+        18,
+        28,
+        80
+      ],
+      "originalLanguage": "pt",
+      "popularity": 31.549,
+      "voteAverage": 8.06,
+      "voteCount": 2150,
+      "runtimeMinutes": 115,
+      "adult": false,
+      "posterPath": "/lwIXz785N2fXi8hsBr1IXciFlkM.jpg"
+    },
+    {
+      "id": "tmdb-598",
+      "title": "City of God",
+      "overview": "In the slums of Rio, two kids' paths diverge as one struggles to become a photographer and the other a kingpin.",
+      "tagline": "If you run, the beast catches you; if you stay, the beast eats you.",
+      "releaseDate": "2002-08-30",
+      "genreIds": [
+        18,
+        80
+      ],
+      "originalLanguage": "pt",
+      "popularity": 29.573,
+      "voteAverage": 8.43,
+      "voteCount": 6708,
+      "runtimeMinutes": 130,
+      "adult": false,
+      "posterPath": "/k7eYdWvhYQyRQoU2TB2A2Xu2TfD.jpg"
+    },
+    {
+      "id": "tmdb-619264",
+      "title": "The Platform",
+      "overview": "A mysterious place, an indescribable prison, a deep hole. An unknown number of levels. Two inmates living on each level. A descending platform containing food for all of them. An inhuman fight for survival, but also an opportunity for solidarity.",
+      "tagline": "",
+      "releaseDate": "2019-11-08",
+      "genreIds": [
+        18,
+        878,
+        53
+      ],
+      "originalLanguage": "es",
+      "popularity": 29.398,
+      "voteAverage": 6.99,
+      "voteCount": 6308,
+      "runtimeMinutes": 95,
+      "adult": false,
+      "posterPath": "/8ZX18L5m6rH5viSYpRnTSbb9eXh.jpg"
+    },
+    {
+      "id": "tmdb-47931",
+      "title": "Elite Squad: The Enemy Within",
+      "overview": "After a bloody invasion of the BOPE in the High-Security Penitentiary Bangu 1 in Rio de Janeiro to control a rebellion of interns, the Lieutenant-Colonel Roberto Nascimento and the second in command Captain André Matias are accused by the Human Right Aids member Diogo Fraga of execution of prisoners. Matias is transferred to the corrupted Military Police and Nascimento is exonerated from the BOPE by the Governor.",
+      "tagline": "",
+      "releaseDate": "2010-10-08",
+      "genreIds": [
+        18,
+        28,
+        80
+      ],
+      "originalLanguage": "pt",
+      "popularity": 28.655,
+      "voteAverage": 7.81,
+      "voteCount": 1706,
+      "runtimeMinutes": 115,
+      "adult": false,
+      "posterPath": "/89nThdmRxWYqglPRtJt1kZjP6UE.jpg"
+    },
+    {
+      "id": "tmdb-379170",
+      "title": "Sherlock: The Abominable Bride",
+      "overview": "Sherlock Holmes and Dr. Watson find themselves in 1890s London in this holiday special.",
+      "tagline": "Welcome to Sherlock 1895!",
+      "releaseDate": "2016-01-01",
+      "genreIds": [
+        80,
+        18,
+        9648,
+        10770
+      ],
+      "originalLanguage": "en",
+      "popularity": 28.5,
+      "voteAverage": 7.87,
+      "voteCount": 2143,
+      "runtimeMinutes": 90,
+      "adult": false,
+      "posterPath": "/hibE8cyZs2Bm0o4WaWd1pppvjO2.jpg"
+    },
+    {
+      "id": "tmdb-264401",
+      "title": "Gloria",
+      "overview": "Gloria never imagined that an audition for the music producer Sergio Andrade was going to change her life so drastically. King Midas not only brought her to stardom, but also to a dramatic story of love, heartbreak and betrayal. Based on the life story of  pop/rock singer Gloria Trevi.",
+      "tagline": "Fame is very difficult to control",
+      "releaseDate": "2014-10-20",
+      "genreIds": [
+        10402,
+        18
+      ],
+      "originalLanguage": "es",
+      "popularity": 27.667,
+      "voteAverage": 7.36,
+      "voteCount": 109,
+      "runtimeMinutes": 120,
+      "adult": false,
+      "posterPath": "/1yVRLamL1TixPSrWAJQ51AI6PZr.jpg"
+    },
+    {
+      "id": "tmdb-411088",
+      "title": "The Invisible Guest",
+      "overview": "Barcelona, Spain. Adrián Doria, a young and successful businessman accused of murder, meets one night with Virginia Goodman, an expert interrogation lawyer, in order to devise a defense strategy.",
+      "tagline": "Every story has two sides. The truth, only one.",
+      "releaseDate": "2017-01-06",
+      "genreIds": [
+        18,
+        9648,
+        53
+      ],
+      "originalLanguage": "es",
+      "popularity": 26.356,
+      "voteAverage": 8.12,
+      "voteCount": 4212,
+      "runtimeMinutes": 107,
+      "adult": false,
+      "posterPath": "/fptnZJbLzKUHeNlYrAynbyoL5YJ.jpg"
+    },
+    {
+      "id": "tmdb-511679",
+      "title": "Héctor El Father: Conocerás la verdad",
+      "overview": "This autobiography of Hector Delgado runs from his childhood to become one of the greatest exponents of the urban genre, but the results of that life did not please him and led him to try to take his life  .After being victim of a firefight at a service station in Aguada, a city hall in Puerto Rico, he stopped earning at least two hundred American dollars for presentation and being \"devout of Jesus\"",
+      "tagline": "",
+      "releaseDate": "2018-03-22",
+      "genreIds": [
+        18,
+        99
+      ],
+      "originalLanguage": "es",
+      "popularity": 25.088,
+      "voteAverage": 7.84,
+      "voteCount": 96,
+      "runtimeMinutes": 90,
+      "adult": false,
+      "posterPath": "/tkP0FzEivLxsUYt8BlaL8Sh7ceY.jpg"
+    },
+    {
+      "id": "tmdb-116322",
+      "title": "The Legend of La Llorona",
+      "overview": "Based on a famous Mexican legend, a group of kids must stop the ghost of a woman whose guilt over the drowning of her own children leads her to abduct youngsters who wander the woods at night.",
+      "tagline": "",
+      "releaseDate": "2011-10-21",
+      "genreIds": [
+        10751,
+        16,
+        14,
+        27,
+        35,
+        28
+      ],
+      "originalLanguage": "es",
+      "popularity": 24.664,
+      "voteAverage": 7.84,
+      "voteCount": 225,
+      "runtimeMinutes": 81,
+      "adult": false,
+      "posterPath": "/vBiqoYfDIWKKzZTiQScqgCO09UD.jpg"
+    },
+    {
+      "id": "tmdb-33273",
+      "title": "Cell 211",
+      "overview": "The story of two men on different sides of a prison riot -- the inmate leading the rebellion and the young guard trapped in the revolt, who poses as a prisoner in a desperate attempt to survive the ordeal.",
+      "tagline": "To survive inside, he has to become one of them.",
+      "releaseDate": "2009-11-06",
+      "genreIds": [
+        28,
+        53,
+        18
+      ],
+      "originalLanguage": "es",
+      "popularity": 24.28,
+      "voteAverage": 7.45,
+      "voteCount": 1141,
+      "runtimeMinutes": 110,
+      "adult": false,
+      "posterPath": "/koap5B3bQHQi3yaZ39vpWR66TGP.jpg"
+    },
+    {
+      "id": "tmdb-1126852",
+      "title": "Rich in Love 2",
+      "overview": "When the idealistic Paula resumes her work as a volunteer doctor in the Amazon, Teto convinces his partners to establish their tomato cooperative in a village in the region. But to win back Paula's heart and save the company from bankruptcy, Teto must definitely overcome his spoiled playboy habits and face the interests of a powerful farmer, who stands in his way.",
+      "tagline": "",
+      "releaseDate": "2023-06-02",
+      "genreIds": [
+        10749,
+        35
+      ],
+      "originalLanguage": "pt",
+      "popularity": 23.762,
+      "voteAverage": 6.88,
+      "voteCount": 62,
+      "runtimeMinutes": 89,
+      "adult": false,
+      "posterPath": "/gA2emLQTNb8XS1646Nmhp91NNgv.jpg"
+    },
+    {
+      "id": "tmdb-613093",
+      "title": "Valley of the Dead",
+      "overview": "During the Spanish Civil War, sworn enemies must work together when they encounter flesh-eating zombies created in a Nazi experiment.",
+      "tagline": "",
+      "releaseDate": "2022-03-11",
+      "genreIds": [
+        35,
+        27,
+        10752
+      ],
+      "originalLanguage": "es",
+      "popularity": 23.675,
+      "voteAverage": 6.26,
+      "voteCount": 260,
+      "runtimeMinutes": 101,
+      "adult": false,
+      "posterPath": "/avokvOwhjVR9GgISsSSgb2A343G.jpg"
+    },
+    {
+      "id": "tmdb-63311",
+      "title": "The Skin I Live In",
+      "overview": "A brilliant plastic surgeon creates a synthetic skin that withstands any kind of damage. His guinea pig: a mysterious and volatile woman who holds the key to his obsession.",
+      "tagline": "",
+      "releaseDate": "2011-08-17",
+      "genreIds": [
+        18,
+        27,
+        9648,
+        53
+      ],
+      "originalLanguage": "es",
+      "popularity": 21.077,
+      "voteAverage": 7.52,
+      "voteCount": 3869,
+      "runtimeMinutes": 120,
+      "adult": false,
+      "posterPath": "/xTQ3SifXs7KmoToNIgStXG59ZZL.jpg"
+    },
+    {
+      "id": "tmdb-502581",
+      "title": "Nothing to Lose",
+      "overview": "Authorized biopic of Brazilian evangelical bishop Edir Macedo, founder of the Universal Church of the Kingdom of God and owner of Record TV network. Based on a book trilogy of the same name, the movie tells the story of the self-made man who faced several moments of turbulence while pursuing his conviction.",
+      "tagline": "Against all odds. For the good of all.",
+      "releaseDate": "2018-03-29",
+      "genreIds": [
+        18,
+        36
+      ],
+      "originalLanguage": "pt",
+      "popularity": 19.743,
+      "voteAverage": 5.47,
+      "voteCount": 94,
+      "runtimeMinutes": 130,
+      "adult": false,
+      "posterPath": "/1Qk9eD3ZqmJ7V8bB28H7gUd1FPg.jpg"
+    },
+    {
+      "id": "tmdb-37748",
+      "title": "800 Bullets",
+      "overview": "Almería, Tabernas desert, Spain, 2002. Texas Hollywood is a dilapidated and dusty town where Western movies have not been shot for decades. Julián Torralba and his partners, veteran film stuntmen, survive there, recreating pathetic action scenes for the pleasure of the few foreign tourists who visit the isolated region.",
+      "tagline": "Let the battle begin…",
+      "releaseDate": "2002-10-18",
+      "genreIds": [
+        35,
+        28,
+        37
+      ],
+      "originalLanguage": "es",
+      "popularity": 19.65,
+      "voteAverage": 5.95,
+      "voteCount": 81,
+      "runtimeMinutes": 124,
+      "adult": false,
+      "posterPath": "/f8tqwtxk0xUJA8fHaKqxZ0G8ey4.jpg"
+    },
+    {
+      "id": "tmdb-14139",
+      "title": "Timecrimes",
+      "overview": "A man accidentally gets into a time machine and travels back in time nearly an hour. Finding himself will be the first of a series of disasters of unforeseeable consequences.",
+      "tagline": "A trip back in time from the present to...",
+      "releaseDate": "2007-10-05",
+      "genreIds": [
+        878,
+        53
+      ],
+      "originalLanguage": "es",
+      "popularity": 18.157,
+      "voteAverage": 7.02,
+      "voteCount": 1133,
+      "runtimeMinutes": 92,
+      "adult": false,
+      "posterPath": "/zdxQRP7mzczMJBwKnv8MCPRq7rQ.jpg"
+    },
+    {
+      "id": "tmdb-553608",
+      "title": "DJ Cinderella",
+      "overview": "Cintia is modern princess, she's connected, decided and loves music. This \"pop\" princess used to live with their parents in a huge castle with a nice view to the city. Every night she looked through the window and watch the view dreaming with a prince she didn't met yet. But one day her castle crumbles with everything around her, after her parents divorce she went to live with her aunt and stops believing in love.  What she didn't knew was that there was a charming prince in her history, that wanted to break the ice around our modern day cinderella.",
+      "tagline": "",
+      "releaseDate": "2019-02-28",
+      "genreIds": [
+        10749,
+        35
+      ],
+      "originalLanguage": "pt",
+      "popularity": 17.647,
+      "voteAverage": 6.46,
+      "voteCount": 308,
+      "runtimeMinutes": 94,
+      "adult": false,
+      "posterPath": "/rhEMGSlmtfvUYdGuE3M1dB0SmOA.jpg"
+    },
+    {
+      "id": "tmdb-963765",
+      "title": "Strange Way of Life",
+      "overview": "After twenty-five years, Silva rides a horse across the desert to visit his friend, sheriff Jake. They celebrate the meeting, but the next morning, Jake tells him that reason for his trip is not to go down the memory lane of their friendship.",
+      "tagline": "",
+      "releaseDate": "2023-05-26",
+      "genreIds": [
+        18,
+        10749,
+        37
+      ],
+      "originalLanguage": "es",
+      "popularity": 17.382,
+      "voteAverage": 6.3,
+      "voteCount": 68,
+      "runtimeMinutes": 32,
+      "adult": false,
+      "posterPath": "/51Xi3oLZTAQ98JPzTYqvuTp6SZT.jpg"
+    },
+    {
+      "id": "tmdb-25376",
+      "title": "The Secret in Their Eyes",
+      "overview": "A retired legal counselor writes a novel hoping to find closure for one of his past unresolved homicide cases and for his unreciprocated love with his superior - both of which still haunt him decades later.",
+      "tagline": "",
+      "releaseDate": "2009-08-13",
+      "genreIds": [
+        80,
+        9648,
+        53,
+        10749,
+        18
+      ],
+      "originalLanguage": "es",
+      "popularity": 17.242,
+      "voteAverage": 7.99,
+      "voteCount": 2300,
+      "runtimeMinutes": 130,
+      "adult": false,
+      "posterPath": "/dkeAwfZzwL3WvToydE3CXiY80E0.jpg"
+    },
+    {
+      "id": "tmdb-962232",
+      "title": "Beyond the Universe",
+      "overview": "While waiting for a kidney transplant, a young pianist finds an unexpected connection with her doctor — and the courage to fulfill her musical dreams.",
+      "tagline": "",
+      "releaseDate": "2022-10-27",
+      "genreIds": [
+        10749,
+        18
+      ],
+      "originalLanguage": "pt",
+      "popularity": 16.449,
+      "voteAverage": 7.96,
+      "voteCount": 261,
+      "runtimeMinutes": 126,
+      "adult": false,
+      "posterPath": "/AlAP6WRSBuf5cP8OgpHTF45BPUp.jpg"
+    },
+    {
+      "id": "tmdb-1902",
+      "title": "Open Your Eyes",
+      "overview": "A very handsome man finds the love of his life, but he suffers an accident and needs to have his face rebuilt by surgery after it is severely disfigured.",
+      "tagline": "",
+      "releaseDate": "1997-12-19",
+      "genreIds": [
+        18,
+        53,
+        878
+      ],
+      "originalLanguage": "es",
+      "popularity": 16.353,
+      "voteAverage": 7.45,
+      "voteCount": 924,
+      "runtimeMinutes": 117,
+      "adult": false,
+      "posterPath": "/orjSy9xEGI9jxrtodACH04gANmF.jpg"
+    },
+    {
+      "id": "tmdb-689249",
+      "title": "Money Heist: The Phenomenon",
+      "overview": "A documentary on why 'Money Heist' sparked a wave of enthusiasm around the world for a lovable group of thieves and their professor.",
+      "tagline": "",
+      "releaseDate": "2020-04-03",
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "es",
+      "popularity": 15.451,
+      "voteAverage": 7.47,
+      "voteCount": 1041,
+      "runtimeMinutes": 57,
+      "adult": false,
+      "posterPath": "/AboUXTrDWEi0PuZUqaft0iwBTm7.jpg"
+    },
+    {
+      "id": "tmdb-274109",
+      "title": "Palm Trees in the Snow",
+      "overview": "Spain, 2003. An accidental discovery leads Clarence to travel from the snowy mountains of Huesca to Equatorial Guinea, to visit the land where her father Jacobo and her uncle Kilian spent most of their youth, the island of Fernando Poo.",
+      "tagline": "Based on thousands of real stories",
+      "releaseDate": "2015-12-25",
+      "genreIds": [
+        18,
+        36,
+        10749
+      ],
+      "originalLanguage": "es",
+      "popularity": 15.232,
+      "voteAverage": 7.4,
+      "voteCount": 499,
+      "runtimeMinutes": 164,
+      "adult": false,
+      "posterPath": "/iIVqgTKbqt24bUTzMlyRX8kB1Ac.jpg"
+    },
+    {
+      "id": "tmdb-13041",
+      "title": "El Topo",
+      "overview": "El Topo decides to confront warrior Masters on a trans-formative desert journey he begins with his 6 year old son, who must bury his childhood totems to become a man.",
+      "tagline": "The definitive cult spaghetti western",
+      "releaseDate": "1970-12-18",
+      "genreIds": [
+        28,
+        12,
+        18,
+        37
+      ],
+      "originalLanguage": "es",
+      "popularity": 14.117,
+      "voteAverage": 7.09,
+      "voteCount": 531,
+      "runtimeMinutes": 125,
+      "adult": false,
+      "posterPath": "/nlBXjcRFTCEiY2kDcJeqNHXpOt3.jpg"
+    },
+    {
+      "id": "tmdb-206563",
+      "title": "Trash",
+      "overview": "Set in Brazil, three kids who make a discovery in a garbage dump soon find themselves running from the cops and trying to right a terrible wrong.",
+      "tagline": "You never know what you might find",
+      "releaseDate": "2014-10-09",
+      "genreIds": [
+        12,
+        80,
+        18,
+        53
+      ],
+      "originalLanguage": "pt",
+      "popularity": 13.584,
+      "voteAverage": 7.14,
+      "voteCount": 567,
+      "runtimeMinutes": 112,
+      "adult": false,
+      "posterPath": "/kd4v23x0lalIRdwgLRkHgBhYBUQ.jpg"
+    },
+    {
+      "id": "tmdb-20941",
+      "title": "Innocent Voices",
+      "overview": "A young boy, in an effort to have a normal childhood in 1980s El Salvador, is caught up in a dramatic fight for his life as he desperately tries to avoid the war which is raging all around him",
+      "tagline": "",
+      "releaseDate": "2005-01-28",
+      "genreIds": [
+        18,
+        10752
+      ],
+      "originalLanguage": "es",
+      "popularity": 13.574,
+      "voteAverage": 8.13,
+      "voteCount": 410,
+      "runtimeMinutes": 120,
+      "adult": false,
+      "posterPath": "/hvwB4LdMCLzqXsk5ZjR77vzPkGk.jpg"
+    },
+    {
+      "id": "tmdb-785976",
+      "title": "Pelé",
+      "overview": "Against the backdrop of a turbulent era in Brazil, this documentary captures Pelé's extraordinary path from breakthrough talent to national hero. Mixing rare archival footage and exclusive interviews, this documentary celebrates the legendary Brazilian footballer who personified football as art.",
+      "tagline": "",
+      "releaseDate": "2021-02-23",
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "pt",
+      "popularity": 13.241,
+      "voteAverage": 7.4,
+      "voteCount": 176,
+      "runtimeMinutes": 108,
+      "adult": false,
+      "posterPath": "/tX2gco2U4MlKEWwM4UkiIf1C74e.jpg"
+    },
+    {
+      "id": "tmdb-714888",
+      "title": "Argentina, 1985",
+      "overview": "In the 1980s, a team of lawyers takes on the heads of Argentina's bloody military dictatorship in a battle against odds and a race against time.",
+      "tagline": "",
+      "releaseDate": "2022-09-29",
+      "genreIds": [
+        18,
+        36
+      ],
+      "originalLanguage": "es",
+      "popularity": 12.563,
+      "voteAverage": 7.96,
+      "voteCount": 508,
+      "runtimeMinutes": 141,
+      "adult": false,
+      "posterPath": "/u0TFD4YFMfYtNSLxfbWq5cg0KIh.jpg"
+    },
+    {
+      "id": "tmdb-40096",
+      "title": "A Dog's Will",
+      "overview": "The lively João Grilo and the sly Chicó are poor guys living in the hinterland who cheat a bunch of people in a small in Northeastern Brazil. When they die, they have to be judged by Christ, the Devil and the Virgin Mary before they are admitted to paradise.",
+      "tagline": "Lying with faith is not always a sin.",
+      "releaseDate": "2000-09-15",
+      "genreIds": [
+        35,
+        18,
+        14
+      ],
+      "originalLanguage": "pt",
+      "popularity": 12.502,
+      "voteAverage": 8.39,
+      "voteCount": 1010,
+      "runtimeMinutes": 104,
+      "adult": false,
+      "posterPath": "/m8eFedsS7vQCZCS8WGp5n1bVD0q.jpg"
+    },
+    {
+      "id": "tmdb-528949",
+      "title": "The Photographer of Mauthausen",
+      "overview": "Spanish photographer Francesc Boix, imprisoned in the Mauthausen-Gusen concentration camp, works in the SS Photographic Service. Between 1943 and 1945, he hides, with the help of other prisoners, thousands of negatives, with the purpose of showing the freed world the atrocities committed by the Nazis, exhaustively documented. He will be a key witness during the Nuremberg Trials.",
+      "tagline": "Based on an incredible real story",
+      "releaseDate": "2018-10-26",
+      "genreIds": [
+        18,
+        36,
+        53
+      ],
+      "originalLanguage": "es",
+      "popularity": 11.934,
+      "voteAverage": 6.99,
+      "voteCount": 646,
+      "runtimeMinutes": 111,
+      "adult": false,
+      "posterPath": "/6b4L0uLVgFsDfqPx0sFZbCRwIKH.jpg"
+    },
+    {
+      "id": "tmdb-515908",
+      "title": "The Nightshifter",
+      "overview": "Stênio, the nightshifter of a morgue, has the ability to communicate with the cadavers that are brought to him every night.",
+      "tagline": "The dead don't speak",
+      "releaseDate": "2019-10-10",
+      "genreIds": [
+        53,
+        27,
+        9648
+      ],
+      "originalLanguage": "pt",
+      "popularity": 11.823,
+      "voteAverage": 6.92,
+      "voteCount": 125,
+      "runtimeMinutes": 110,
+      "adult": false,
+      "posterPath": "/tTSt1gKXu1ttBVPAsH9Tl05qEyQ.jpg"
+    },
+    {
+      "id": "tmdb-654299",
+      "title": "Out of the Clear Blue Sky",
+      "overview": "Returning to Earth as an imitator, the legendary Mexican artist Pedro Infante must prove that he is no longer a womanizer to enter paradise.",
+      "tagline": "",
+      "releaseDate": "2019-12-24",
+      "genreIds": [
+        35,
+        18,
+        10402
+      ],
+      "originalLanguage": "es",
+      "popularity": 11.702,
+      "voteAverage": 8.19,
+      "voteCount": 321,
+      "runtimeMinutes": 112,
+      "adult": false,
+      "posterPath": "/xg6QZdlHrq2dtSK8cfnQQMnmpeY.jpg"
+    },
+    {
+      "id": "tmdb-360365",
+      "title": "Tini: The New Life of Violetta",
+      "overview": "A teen star ventures out to the Italian countryside for a summer and emerges a new artist.",
+      "tagline": "When everything changes, the passion comes in",
+      "releaseDate": "2016-05-04",
+      "genreIds": [
+        35,
+        18,
+        10402
+      ],
+      "originalLanguage": "es",
+      "popularity": 11.197,
+      "voteAverage": 7.32,
+      "voteCount": 359,
+      "runtimeMinutes": 95,
+      "adult": false,
+      "posterPath": "/iH1d41fxNGPZ53kvQ6GRUFNwp0F.jpg"
+    },
+    {
+      "id": "tmdb-788647",
+      "title": "Kally's Mashup : Un Cumpleaños Muy Kally",
+      "overview": "Days before her birthday, Kally meets the latest pop icon, who is as successful as he is seductive, but ex-boyfriend Dante still has feelings for her and doesn't want to lose her. While she's having the time of her life, Kally must decide what to do with her career and her heart.",
+      "tagline": "",
+      "releaseDate": "2021-07-30",
+      "genreIds": [
+        10402,
+        10751,
+        10770,
+        10749
+      ],
+      "originalLanguage": "es",
+      "popularity": 11.042,
+      "voteAverage": 8.06,
+      "voteCount": 91,
+      "runtimeMinutes": 100,
+      "adult": false,
+      "posterPath": "/241OYsiSjbT04JOV36FMpFMkhbn.jpg"
+    },
+    {
+      "id": "tmdb-15021",
+      "title": "The Baby's Room",
+      "overview": "Juan and Sonia arrive at a large old house, an ideal place to raise their newborn son. When, one night before going to bed, they check the operation of the monitoring device installed in the baby's room, they discover that someone is sitting next to the crib.",
+      "tagline": "You will never rest quietly again.",
+      "releaseDate": "2006-11-04",
+      "genreIds": [
+        18,
+        27,
+        53,
+        10770
+      ],
+      "originalLanguage": "es",
+      "popularity": 10.742,
+      "voteAverage": 6.73,
+      "voteCount": 147,
+      "runtimeMinutes": 80,
+      "adult": false,
+      "posterPath": "/t5BtCJyju9ltoVUV0VmwKUt5N0S.jpg"
+    },
+    {
+      "id": "tmdb-110398",
+      "title": "No",
+      "overview": "In 1988, Chilean military dictator Augusto Pinochet, due to international pressure, is forced to call a plebiscite on his presidency. The country will vote ‘Yes’ or ‘No’ to Pinochet extending his rule for another eight years. Opposition leaders for the ‘No’ vote persuade a brash young advertising executive, René Saavedra, to spearhead their campaign. Against all odds, with scant resources and while under scrutiny by the despot’s minions, Saavedra and his team devise an audacious plan to win the election and set Chile free.",
+      "tagline": "CHILE, HAPPINESS IS COMING!",
+      "releaseDate": "2012-08-09",
+      "genreIds": [
+        18,
+        36
+      ],
+      "originalLanguage": "es",
+      "popularity": 10.601,
+      "voteAverage": 7.18,
+      "voteCount": 395,
+      "runtimeMinutes": 118,
+      "adult": false,
+      "posterPath": "/hsQIQju3hU9Dxj5Aa0br3RWXPg7.jpg"
+    },
+    {
+      "id": "tmdb-656563",
+      "title": "Rich in Love",
+      "overview": "Working incognito at his rich dad's company to test his own merits, Teto falls for Paula and tells her he grew up poor, a lie that spins out of control.",
+      "tagline": "",
+      "releaseDate": "2020-04-30",
+      "genreIds": [
+        10749,
+        35
+      ],
+      "originalLanguage": "pt",
+      "popularity": 10.562,
+      "voteAverage": 7.74,
+      "voteCount": 590,
+      "runtimeMinutes": 104,
+      "adult": false,
+      "posterPath": "/dVqRATKlpCoWy96lfxiHc9TY9An.jpg"
+    },
+    {
+      "id": "tmdb-437031",
+      "title": "Rescue Under Fire",
+      "overview": "The crew of a medical helicopter suffers an accident when helping a joint force of USA and United Nations troops under Spanish command division in Afghanistan. The Spanish army has only one night to organize the rescue of the crew and injured, but what seems routine turns into hell once they receive the order to rescue the helicopter as well. Things only get worse when during the night a huge a concentration of Talibans begin surround them.",
+      "tagline": "",
+      "releaseDate": "2017-03-10",
+      "genreIds": [
+        10752
+      ],
+      "originalLanguage": "es",
+      "popularity": 9.795,
+      "voteAverage": 6.81,
+      "voteCount": 145,
+      "runtimeMinutes": 93,
+      "adult": false,
+      "posterPath": "/rxXIVJGmmckUzzxeAhp7t92NHmW.jpg"
+    },
+    {
+      "id": "tmdb-755339",
+      "title": "Just Another Christmas",
+      "overview": "After taking a very nasty fall on Christmas Eve, grinchy Jorge blacks out and wakes up one year later, with no memory of the year that has passed. He soon realizes that he’s doomed to keep waking up on Christmas Eve after Christmas Eve, having to deal with the aftermath of what his other self has done the other 364 days of the year.",
+      "tagline": "Imagine waking up and everyday is Christmas day.",
+      "releaseDate": "2020-12-03",
+      "genreIds": [
+        35,
+        10751,
+        18
+      ],
+      "originalLanguage": "pt",
+      "popularity": 9.714,
+      "voteAverage": 7.36,
+      "voteCount": 373,
+      "runtimeMinutes": 101,
+      "adult": false,
+      "posterPath": "/pv4e8yKGMJAaZihYPFUjYHsG8Ob.jpg"
+    },
+    {
+      "id": "tmdb-1158959",
+      "title": "A Life Too Short: The Isabella Nardoni Case",
+      "overview": "When a 5-year-old girl falls from her father's apartment, her mother embarks on a quest for justice — and is put under the national spotlight.",
+      "tagline": "",
+      "releaseDate": "2023-08-17",
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "pt",
+      "popularity": 9.588,
+      "voteAverage": 7.2,
+      "voteCount": 35,
+      "runtimeMinutes": 104,
+      "adult": false,
+      "posterPath": "/7KK4s4QOYemq1fC9stcdZbhIiVm.jpg"
+    },
+    {
+      "id": "tmdb-446159",
+      "title": "Bacurau",
+      "overview": "Bacurau, a small town in the Brazilian sertão, mourns the loss of its matriarch, Carmelita, who lived to be 94. Days later, its inhabitants notice that their community has vanished from most maps.",
+      "tagline": "",
+      "releaseDate": "2019-08-29",
+      "genreIds": [
+        9648,
+        37,
+        53
+      ],
+      "originalLanguage": "pt",
+      "popularity": 9.359,
+      "voteAverage": 7.68,
+      "voteCount": 977,
+      "runtimeMinutes": 131,
+      "adult": false,
+      "posterPath": "/tBa4zMGzZUco26XT3WfZZCwQ76i.jpg"
+    },
+    {
+      "id": "tmdb-661595",
+      "title": "Yakuza Princess",
+      "overview": "In Brazil, Akemi finds out that she's the heiress to the Yakuza empire. Just after that, her destiny enters a spiral of violence and mystery, where a gaijin (foreigner) who's been protecting her all this time, Shirô, may have been actually sent to kill her.",
+      "tagline": "Every sword has a story.",
+      "releaseDate": "2021-08-26",
+      "genreIds": [
+        28,
+        53
+      ],
+      "originalLanguage": "pt",
+      "popularity": 9.302,
+      "voteAverage": 6.26,
+      "voteCount": 180,
+      "runtimeMinutes": 112,
+      "adult": false,
+      "posterPath": "/1gTnopPJgauN46CYGobPyZCZQTn.jpg"
+    },
+    {
+      "id": "tmdb-466190",
+      "title": "The Killer",
+      "overview": "In lawless badlands, reclusive Cabeleira sets out to discover the fate of his gunman father and grows to be a feared assassin himself.",
+      "tagline": "",
+      "releaseDate": "2017-09-13",
+      "genreIds": [
+        28,
+        37
+      ],
+      "originalLanguage": "pt",
+      "popularity": 9.272,
+      "voteAverage": 6.13,
+      "voteCount": 126,
+      "runtimeMinutes": 99,
+      "adult": false,
+      "posterPath": "/cPvW6PchT6Dsss3sStKilnhKvGT.jpg"
+    },
+    {
+      "id": "tmdb-73624",
+      "title": "The Man from the Future",
+      "overview": "Zero  is a brilliant scientist, but unfortunate because 20 years ago was publicly humiliated and lost in college Helena the love of his life. One day, an accidental experience with one of his inventions makes him travel in time, more precisely, to the past. After the chance to change his story, Zero returns to this totally changed.",
+      "tagline": "Nothing will be like before.",
+      "releaseDate": "2011-09-02",
+      "genreIds": [
+        35,
+        14,
+        878,
+        10749
+      ],
+      "originalLanguage": "pt",
+      "popularity": 9.212,
+      "voteAverage": 7.28,
+      "voteCount": 332,
+      "runtimeMinutes": 106,
+      "adult": false,
+      "posterPath": "/zWJvHrWK8p8gvVyqEukIejc4JIE.jpg"
+    },
+    {
+      "id": "tmdb-779202",
+      "title": "Insensate",
+      "overview": "A woman tries to help her twin sister, with whom she has a strong connection, recover from a trauma. But weird things surround their lives.",
+      "tagline": "",
+      "releaseDate": "2021-08-04",
+      "genreIds": [
+        9648,
+        27,
+        53
+      ],
+      "originalLanguage": "pt",
+      "popularity": 8.658,
+      "voteAverage": 6.8,
+      "voteCount": 77,
+      "runtimeMinutes": 84,
+      "adult": false,
+      "posterPath": "/oYlAnaH1dClevLyKl5hkNqZeKib.jpg"
+    },
+    {
+      "id": "tmdb-363807",
+      "title": "Liar, Liar, Vampire",
+      "overview": "When ordinary boy Davis suddenly becomes famous at school as people start to believe he's actually a vampire, vampire expert Cameron helps him act like a real vampire.",
+      "tagline": "Will they fool the school?",
+      "releaseDate": "2015-10-12",
+      "genreIds": [
+        35,
+        10770
+      ],
+      "originalLanguage": "pt",
+      "popularity": 8.438,
+      "voteAverage": 7.06,
+      "voteCount": 78,
+      "runtimeMinutes": 66,
+      "adult": false,
+      "posterPath": "/nCVQCntHI0f8QdgFzS8OMA2ys1H.jpg"
+    },
+    {
+      "id": "tmdb-30131",
+      "title": "El Siete Machos",
+      "overview": "Rosario, the niece of the rancher, returns to the ranch after ten years of absence. She takes in Margarito, a worker at the ranch, who is immediately smitten by her. Rosario is rescued from a runaway horse by the Seven Men, an outlaw a la Robin Hood that steals from the rich and gives to the poor. He also happens to be the twin brother of Margarito, unbeknownst to him. The confusion between Margarito and the Seven Men generates great comical situations in the film.",
+      "tagline": "",
+      "releaseDate": "1951-02-05",
+      "genreIds": [
+        35,
+        37
+      ],
+      "originalLanguage": "es",
+      "popularity": 8.272,
+      "voteAverage": 8.04,
+      "voteCount": 79,
+      "runtimeMinutes": 108,
+      "adult": false,
+      "posterPath": "/stghzuBSuhiBbvAIxrm8D0G8m1z.jpg"
+    },
+    {
+      "id": "tmdb-40423",
+      "title": "Black Orpheus",
+      "overview": "Young lovers Orfeu and Eurydice run through the favelas of Rio during Carnaval, on the lam from a hitman dressed like Death and Orfeu's vengeful fiancée Mira and passing between moments of fantasy and stark reality. This impressionistic retelling of the Greek legend of Orpheus and Eurydice introduced bossa nova to the world with its soundtrack by young Brazilian composers Luiz Bonfá and Antonio Carlos Jobim.",
+      "tagline": "The film that introduced Bossa Nova to the world...",
+      "releaseDate": "1959-06-12",
+      "genreIds": [
+        18,
+        14,
+        10402,
+        10749
+      ],
+      "originalLanguage": "pt",
+      "popularity": 8.201,
+      "voteAverage": 7.0,
+      "voteCount": 186,
+      "runtimeMinutes": 100,
+      "adult": false,
+      "posterPath": "/fJWzdNRnfjcJuaZiKqaSURFV6Lg.jpg"
+    },
+    {
+      "id": "tmdb-173443",
+      "title": "Rio 2096: A Story of Love and Fury",
+      "overview": "“Rio 2096 – A Story of Love and Fury” is an animated film that portrays the love between an immortal hero and Janaína, the woman he has been in love with for 600 years. As a backdrop to the romance, the feature highlights four phases of Brazilian history: colonization, slavery, the Military Regime and the future, in 2096, when there will be a war for water.",
+      "tagline": "My heroes were never turned into statues. They died fighting against the ones who were.",
+      "releaseDate": "2013-03-07",
+      "genreIds": [
+        16,
+        18,
+        36,
+        10749,
+        878,
+        14
+      ],
+      "originalLanguage": "pt",
+      "popularity": 8.018,
+      "voteAverage": 7.29,
+      "voteCount": 74,
+      "runtimeMinutes": 74,
+      "adult": false,
+      "posterPath": "/aqvJxBR3Tpj9semsPYgCZ2tE3UZ.jpg"
+    },
+    {
+      "id": "tmdb-49367",
+      "title": "Two Sons of Francisco",
+      "overview": "The story of Francisco, a very simple and poor man whose dream was to see his children become country music stars, and who made all the efforts to make it happen.",
+      "tagline": "The story of Zezé di Camargo & Luciano",
+      "releaseDate": "2005-08-19",
+      "genreIds": [
+        18,
+        36,
+        10402
+      ],
+      "originalLanguage": "pt",
+      "popularity": 7.954,
+      "voteAverage": 6.82,
+      "voteCount": 368,
+      "runtimeMinutes": 132,
+      "adult": false,
+      "posterPath": "/ub8vYfI1zgW4WItWDQ5mT6q5tzQ.jpg"
+    },
+    {
+      "id": "tmdb-773998",
+      "title": "Double Dad",
+      "overview": "While her mom is away, a teen sneaks out of the hippie commune where she lives and embarks on a life-changing adventure to discover who her father is.",
+      "tagline": "She will find more than an answer.",
+      "releaseDate": "2021-01-15",
+      "genreIds": [
+        35,
+        18,
+        10751
+      ],
+      "originalLanguage": "pt",
+      "popularity": 7.271,
+      "voteAverage": 6.7,
+      "voteCount": 159,
+      "runtimeMinutes": 103,
+      "adult": false,
+      "posterPath": "/hqNt5S8z2a7U48RZ0WZ5okdRjfu.jpg"
+    },
+    {
+      "id": "tmdb-67612",
+      "title": "Black God, White Devil",
+      "overview": "Wanted for killing his boss, Manuel flees with his wife Rosa  to the sertão, the barren landscape of Northern Brazil. Thrust into a primordial violent region, Manuel and Rosa come under the influence and control of a series of frightening figures.",
+      "tagline": "",
+      "releaseDate": "1964-03-13",
+      "genreIds": [
+        18,
+        36,
+        80,
+        12,
+        37
+      ],
+      "originalLanguage": "pt",
+      "popularity": 7.19,
+      "voteAverage": 7.12,
+      "voteCount": 123,
+      "runtimeMinutes": 120,
+      "adult": false,
+      "posterPath": "/itnCM79n9BrGL5lsBY1B5EPIqlW.jpg"
+    },
+    {
+      "id": "tmdb-459670",
+      "title": "Monica and Friends: Bonds",
+      "overview": "Fluffy, Jimmy Five's pet dog, vanished. He develops an infallible plan to rescue the little dog, but, he will need help from his faithful friends: Monica, Maggy and Smudge. Together, they will face challengers and live incredible adventures to get Fluffy back home.",
+      "tagline": "An adventure as big as this friendship didn't fit only in the comics.",
+      "releaseDate": "2019-06-27",
+      "genreIds": [
+        10751,
+        12,
+        35
+      ],
+      "originalLanguage": "pt",
+      "popularity": 7.188,
+      "voteAverage": 7.61,
+      "voteCount": 261,
+      "runtimeMinutes": 97,
+      "adult": false,
+      "posterPath": "/1ksQfIiWmyu9x4FbNBW5aNclVqu.jpg"
+    },
+    {
+      "id": "tmdb-560491",
+      "title": "Ghost Killers vs. Bloody Mary",
+      "overview": "A group of three youtubers who call themselves experts in supernatural beings decide to win public recognition once and for all. For this they plot a plan to capture a being known to all. It is the spirit of a light-haired woman who died in an unknown way and who haunts the bathrooms of schools across the country: the blonde in the bathroom.",
+      "tagline": "",
+      "releaseDate": "2018-11-29",
+      "genreIds": [
+        27,
+        35
+      ],
+      "originalLanguage": "pt",
+      "popularity": 7.038,
+      "voteAverage": 5.6,
+      "voteCount": 116,
+      "runtimeMinutes": 103,
+      "adult": false,
+      "posterPath": "/jXChjh6YQFNDH5mUd0A2Fs7DjFE.jpg"
+    },
+    {
+      "id": "tmdb-315205",
+      "title": "Good Manners",
+      "overview": "Clara, a lonely nurse from the outskirts of São Paulo, is hired by mysterious and wealthy Ana as the nanny for her unborn child. The two women develop a strong bond, but soon Clara discovers a terrifying secret about the child.",
+      "tagline": "",
+      "releaseDate": "2017-08-04",
+      "genreIds": [
+        14,
+        27,
+        10402,
+        18
+      ],
+      "originalLanguage": "pt",
+      "popularity": 6.54,
+      "voteAverage": 6.54,
+      "voteCount": 199,
+      "runtimeMinutes": 136,
+      "adult": false,
+      "posterPath": "/dFGfmI9tIWCpEZbGUhI40uznL1F.jpg"
+    },
+    {
+      "id": "tmdb-59474",
+      "title": "Cazuza: Time Doesn't Stop",
+      "overview": "Inspired by the moving book “Só as Mães São Felizes”, by Lucinha Araújo, Cazuza's mother, the film covers a little more than 10 years of the singer’s crazy and brief life – from the beginning of his career in the Circo Voador venue, in 1981, to the huge success and the apotheosis of his shows with the Barão Vermelho band, his solo career, his relations with his parents, friends, lovers and passions, and the courage he had to face his final years, with HIV, until his death, in 1990.",
+      "tagline": "",
+      "releaseDate": "2004-06-11",
+      "genreIds": [
+        18,
+        10402,
+        36
+      ],
+      "originalLanguage": "pt",
+      "popularity": 6.394,
+      "voteAverage": 7.05,
+      "voteCount": 220,
+      "runtimeMinutes": 98,
+      "adult": false,
+      "posterPath": "/ws9bdPeIE4Oq8JT4zsvC0BDmX9z.jpg"
+    },
+    {
+      "id": "tmdb-34671",
+      "title": "Olga",
+      "overview": "Based upon the true story of Olga Benário, the German-born wife of Brazilian communist leader Luís Carlos Prestes. During the dictatorship of Getúlio Vargas (1930-1945) she was arrested and sent to Nazi Germany, where she was put to death in a concentration camp. After World War II began, Vargas decided to uphold the Allies.",
+      "tagline": "",
+      "releaseDate": "2004-08-20",
+      "genreIds": [
+        18,
+        36,
+        10752
+      ],
+      "originalLanguage": "pt",
+      "popularity": 6.019,
+      "voteAverage": 7.19,
+      "voteCount": 180,
+      "runtimeMinutes": 141,
+      "adult": false,
+      "posterPath": "/ve01irNcrWnjy7YqwXEk81T2tt7.jpg"
+    },
+    {
+      "id": "tmdb-566221",
+      "title": "The Edge of Democracy",
+      "overview": "A cautionary tale for these times of democracy in crisis—the personal and political fuse to explore one of the most dramatic periods in Brazilian history. With unprecedented access to Presidents Dilma Rousseff and Lula da Silva, we witness their rise and fall and the tragically polarized nation that remains.",
+      "tagline": "",
+      "releaseDate": "2019-01-24",
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "pt",
+      "popularity": 5.753,
+      "voteAverage": 7.68,
+      "voteCount": 331,
+      "runtimeMinutes": 121,
+      "adult": false,
+      "posterPath": "/mIbPkZelgguJMPOx9vvCb5oqMxI.jpg"
+    },
+    {
+      "id": "tmdb-223706",
+      "title": "Boy & the World",
+      "overview": "Suffering because of his father's departure to the big city, a boy leaves his village and discovers a fantastic world dominated by bug-engines and strange beings. An unusual animation with various artistic techniques that portrays the issues of the modern world through the eyes of a child.",
+      "tagline": "Some dreams survive",
+      "releaseDate": "2014-01-17",
+      "genreIds": [
+        16,
+        12,
+        10751
+      ],
+      "originalLanguage": "pt",
+      "popularity": 5.707,
+      "voteAverage": 7.28,
+      "voteCount": 207,
+      "runtimeMinutes": 80,
+      "adult": false,
+      "posterPath": "/g5Lyl1LtntJ0zJfOGynGeRE9kED.jpg"
+    },
+    {
+      "id": "tmdb-377274",
+      "title": "The Ornithologist",
+      "overview": "Stranded along a sublime river fjord in northern Portugal, an ornithologist is subjected to a series of brutal and erotic Stations-of-the-Cross-style tests.",
+      "tagline": "Things happen, you just have to believe.",
+      "releaseDate": "2016-09-16",
+      "genreIds": [
+        12,
+        18,
+        9648
+      ],
+      "originalLanguage": "pt",
+      "popularity": 5.641,
+      "voteAverage": 6.09,
+      "voteCount": 90,
+      "runtimeMinutes": 118,
+      "adult": false,
+      "posterPath": "/xS7akhtD1fwDzLseiTkDKOEwXHr.jpg"
+    },
+    {
+      "id": "tmdb-122198",
+      "title": "Lines of Wellington",
+      "overview": "Passionate romance, brutal treachery, and selfless nobility are set against the background of Napoleon’s 1810 invasion of Portugal.",
+      "tagline": "",
+      "releaseDate": "2012-10-04",
+      "genreIds": [
+        18,
+        36,
+        10752
+      ],
+      "originalLanguage": "pt",
+      "popularity": 5.528,
+      "voteAverage": 5.8,
+      "voteCount": 30,
+      "runtimeMinutes": 151,
+      "adult": false,
+      "posterPath": "/la5B96U9G4CdZH92QIwBE0eV3sk.jpg"
+    },
+    {
+      "id": "tmdb-159753",
+      "title": "Little Girl Lost: The Delimar Vera Story",
+      "overview": "Luz Cuevas baby daughter  Delimar disappeared in 1997 after their house caught fire during a party, The police reported that she was killed in the fire. However, Cuevas suspects that she was kidnapped and that the fire was staged by an outsider. Six years after the fire, Cuevas meets Valerie Valleja former wife of one of Pedro's cousins, who was also at the party. She has a six-year-old girl with her, named Aaliyah. The girl bears a resemblance to Cuevas and she suspects it is Delimar. Cuevas begins an investigation…",
+      "tagline": "",
+      "releaseDate": "2008-08-17",
+      "genreIds": [
+        18,
+        10770
+      ],
+      "originalLanguage": "es",
+      "popularity": 5.463,
+      "voteAverage": 6.0,
+      "voteCount": 8,
+      "runtimeMinutes": 90,
+      "adult": false,
+      "posterPath": "/8uIA5GeP4W5S4Yp5RCSQ3oKZJ5t.jpg"
+    },
+    {
+      "id": "tmdb-195423",
+      "title": "Brazilian Western",
+      "overview": "An adaptation of the eponymous song by Renato Russo, a famous Brazilian singer and composer who in the style of Bob Dylan knew how to delight crowds by telling stories and singing with his lyrics. Focusing on the love story of outlaw João do Santo Cristo with Architecture major student Maria Lúcia, the movie takes place in Brasilia in the early 80s. In a clash of interest, drug dealers and the police conflict with one another,while the end of the military dictatorship in the Capital of Brazil, Brasilia takes place. The wanderings and tedium of a young rocker, who lived in a city still being built, are the backdrop for this story.",
+      "tagline": "",
+      "releaseDate": "2013-05-31",
+      "genreIds": [
+        80,
+        18,
+        37,
+        10749
+      ],
+      "originalLanguage": "pt",
+      "popularity": 5.454,
+      "voteAverage": 6.27,
+      "voteCount": 177,
+      "runtimeMinutes": 108,
+      "adult": false,
+      "posterPath": "/1PiDjLId8sSJqNuCgfsEd6DfMHd.jpg"
+    },
+    {
+      "id": "tmdb-518495",
+      "title": "Diamantino",
+      "overview": "A disgraced soccer star seeks redemption but is exploited by a variety of causes hoping to capitalize on his celebrity.",
+      "tagline": "",
+      "releaseDate": "2018-11-28",
+      "genreIds": [
+        35,
+        878,
+        14
+      ],
+      "originalLanguage": "pt",
+      "popularity": 5.341,
+      "voteAverage": 6.1,
+      "voteCount": 76,
+      "runtimeMinutes": 96,
+      "adult": false,
+      "posterPath": "/mjOvGWYeQuaUUkEMKvL1gqIjeAz.jpg"
+    },
+    {
+      "id": "tmdb-504592",
+      "title": "Divine Love",
+      "overview": "In 2027 Brazil, civil servant Joana mainly deals with divorce cases. As a member of a branch of evangelical Christians known as the Divino Amor group, she uses her position to offer a kind of physical therapy to couples who want to separate. Although Joana and  her husband Danilo regularly consummate their marriage, neither her constant prayers nor any other methods of assistance seem to be able to fulfill their desire for a child.",
+      "tagline": "True love shares",
+      "releaseDate": "2019-06-27",
+      "genreIds": [
+        18,
+        878
+      ],
+      "originalLanguage": "pt",
+      "popularity": 5.215,
+      "voteAverage": 6.0,
+      "voteCount": 71,
+      "runtimeMinutes": 100,
+      "adult": false,
+      "posterPath": "/2vFlT0g66zZeqnrAFeNPsHNrKZW.jpg"
+    },
+    {
+      "id": "tmdb-45318",
+      "title": "Isle of Flowers",
+      "overview": "A tomato is planted, harvested and sold at a supermarket, but it rots and ends up in the trash. But it doesn’t end there: Isle of Flowers follows it up until its real end, among animals, trash, women and children. And then the difference between tomatoes, pigs and human beings becomes clear.",
+      "tagline": "A place where there are very few flowers.",
+      "releaseDate": "1989-09-06",
+      "genreIds": [
+        99
+      ],
+      "originalLanguage": "pt",
+      "popularity": 5.131,
+      "voteAverage": 8.0,
+      "voteCount": 181,
+      "runtimeMinutes": 13,
+      "adult": false,
+      "posterPath": "/sGLv72iYI46tNldBSjYp4GIz1sw.jpg"
+    },
+    {
+      "id": "tmdb-459788",
+      "title": "Lino",
+      "overview": "Lino works as an entertainer at children's parties, but he can't stand the way children treat him, making fun of him because he works in a cat's costume. Determined to change his life, he visits a wizard, but the magic doesn't work in the right way, and he wakes up as a big cat.",
+      "tagline": "",
+      "releaseDate": "2017-09-07",
+      "genreIds": [
+        16,
+        10751,
+        12
+      ],
+      "originalLanguage": "pt",
+      "popularity": 4.928,
+      "voteAverage": 6.38,
+      "voteCount": 55,
+      "runtimeMinutes": 93,
+      "adult": false,
+      "posterPath": "/d21rfVSBRvNbOk9m7K7UCgQhA2J.jpg"
+    },
+    {
+      "id": "tmdb-51137",
+      "title": "Monica's Gang in an Adventure in Time",
+      "overview": "Our heroes need to take a trip in time, in a Time Machine, in order to recoup the essence of the four elements before the Earth gets frozen. The Gang will face the dangers of the Ancient History with Piteco, will help Papa-Capim to save the Forest, will fight with the Astronaut against the pirates and will even meet themselves as babies in the past!",
+      "tagline": "",
+      "releaseDate": "2007-02-16",
+      "genreIds": [
+        16,
+        35,
+        12,
+        10751,
+        878
+      ],
+      "originalLanguage": "pt",
+      "popularity": 4.454,
+      "voteAverage": 7.5,
+      "voteCount": 66,
+      "runtimeMinutes": 80,
+      "adult": false,
+      "posterPath": "/4gtgUYAngSN6NlFX2ybJSDKCSVE.jpg"
+    },
+    {
+      "id": "tmdb-75725",
+      "title": "A Christmas Tale",
+      "overview": "Cubelles, Tarragona, Spain, Christmas 1985. Five friends make an unexpected discovery in the forest: a woman disguised as Santa Claus trapped in a deep hole dug in the middle of nowhere.",
+      "tagline": "",
+      "releaseDate": "2005-10-27",
+      "genreIds": [
+        18,
+        53,
+        10770
+      ],
+      "originalLanguage": "es",
+      "popularity": 3.814,
+      "voteAverage": 6.4,
+      "voteCount": 57,
+      "runtimeMinutes": 72,
+      "adult": false,
+      "posterPath": "/vB5dmtGyfsNQzTfmigrjtoCzTmL.jpg"
+    },
+    {
+      "id": "tmdb-223381",
+      "title": "Time and the Wind",
+      "overview": "Based on Érico Verissimo's literary trilogy, The Time and the Wind follows 150 years of the Terra Cambará family and their opponents, the Amaral family. The struggles between the two families begin in the missions and lasts until the end of the 19th century. The film also features the period of formation of the state of Rio Grande do Sul and the dispute of territory between the Portuguese and Spanish crowns.",
+      "tagline": "",
+      "releaseDate": "2013-09-28",
+      "genreIds": [
+        18,
+        36,
+        10752
+      ],
+      "originalLanguage": "pt",
+      "popularity": 3.502,
+      "voteAverage": 7.09,
+      "voteCount": 51,
+      "runtimeMinutes": 127,
+      "adult": false,
+      "posterPath": "/kIxXO2dYXW4TqkUApiFdl1DzROM.jpg"
+    },
+    {
+      "id": "tmdb-50370",
+      "title": "Guerra de Canudos",
+      "overview": "At the end of the 19th century, a poor family comes to the rural Canudos, a community led by Antônio Conselheiro, seen by many as a holy prophet. Their ways bother the powerful people of the region, and the newly founded Republic sends their army to destroy the settlement, which culminates in one of the bloodiest wars in the history of Brazil.",
+      "tagline": "The bloodiest war in the History of Brazil",
+      "releaseDate": "1997-10-03",
+      "genreIds": [
+        10752,
+        36,
+        18
+      ],
+      "originalLanguage": "pt",
+      "popularity": 2.865,
+      "voteAverage": 6.7,
+      "voteCount": 32,
+      "runtimeMinutes": 170,
+      "adult": false,
+      "posterPath": "/IvivmRjwNJNCavfYoRs3fsyBD1.jpg"
+    },
+    {
+      "id": "tmdb-871932",
+      "title": "Impuros: O Filme",
+      "overview": "Following in his deceased brother's footsteps, power-hungry drug lord Evandro embarks on a ruthless rise to power in Brazil's crime-ridden favelas. Evandro's ascension puts him on a collision course with Victor, a reckless detective with nothing to lose.",
+      "tagline": "",
+      "releaseDate": "2019-09-16",
+      "genreIds": [
+        10770,
+        80
+      ],
+      "originalLanguage": "pt",
+      "popularity": 2.267,
+      "voteAverage": 7.5,
+      "voteCount": 5,
+      "runtimeMinutes": 112,
+      "adult": false,
+      "posterPath": "/9UFRFJ8PoXdy1OA6XW0i1hGjyFF.jpg"
+    },
+    {
+      "id": "tmdb-77246",
+      "title": "David and Lisa",
+      "overview": "A psychiatrist tries to treat an emotionally disturbed teenage boy who has a pathological fear of being touched. The only person who can communicate emotionally with the young patient is a girl suffering from split personalities who speaks in rhymes and withdraws from anyone who refuses to do the same.",
+      "tagline": "",
+      "releaseDate": "1998-11-01",
+      "genreIds": [
+        18,
+        10749,
+        10770
+      ],
+      "originalLanguage": "pt",
+      "popularity": 1.793,
+      "voteAverage": 5.5,
+      "voteCount": 13,
+      "runtimeMinutes": 86,
+      "adult": false,
+      "posterPath": "/wQFMB6aRYBFGDjfVjIgqLUjwyiV.jpg"
+    },
+    {
+      "id": "tmdb-183766",
+      "title": "Tarantino's Mind",
+      "overview": "Two friends at a bar talking about theories involving Quentin Tarantino's movies.",
+      "tagline": "",
+      "releaseDate": "2006-01-04",
+      "genreIds": [
+        10770,
+        35
+      ],
+      "originalLanguage": "pt",
+      "popularity": 1.579,
+      "voteAverage": 6.94,
+      "voteCount": 34,
+      "runtimeMinutes": 15,
+      "adult": false,
+      "posterPath": "/ff4Bs5SOQzp5mYGhD6puPM1MP4u.jpg"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="StreamFlix: demostración estática de un recomendador de películas.">
+    <meta name="description" content="StreamFlix: recomendador estático con una selección de películas TMDB y portadas remotas.">
     <meta name="theme-color" content="#0b0d12">
     <title>StreamFlix | Centro de demostración</title>
     <link rel="stylesheet" href="styles.css">
@@ -46,8 +46,8 @@
                     <p class="eyebrow">Experiencia personalizada</p>
                     <h2 id="hero-title">Descubre qué recomendaría el sistema</h2>
                     <p id="hero-description">
-                        Elige un perfil e idioma. StreamFlix explora un catálogo
-                        original de demostración y combina género, idioma,
+                        Elige un perfil e idioma. StreamFlix explora una selección
+                        del catálogo TMDB y combina género, idioma,
                         popularidad e interacciones guardadas en este navegador.
                     </p>
                     <button class="primary" data-open-recommender>
@@ -57,15 +57,15 @@
                 <div class="hero-metrics">
                     <article>
                         <strong id="hero-movies">0</strong>
-                        <span id="hero-movie-label">películas de muestra</span>
+                        <span id="hero-movie-label">películas catalogadas</span>
                     </article>
                     <article>
                         <strong id="hero-view-count">0</strong>
                         <span id="hero-view-label">vistas en este navegador</span>
                     </article>
                     <article>
-                        <strong>DEMO</strong>
-                        <span id="hero-data-label">catálogo original</span>
+                        <strong>TMDB</strong>
+                        <span id="hero-data-label">portadas remotas</span>
                     </article>
                 </div>
             </div>
@@ -80,7 +80,7 @@
                 <article><span>01</span><h3>Elige un perfil</h3><p>Selecciona el género que más te interesa.</p></article>
                 <article><span>02</span><h3>Filtra por idioma</h3><p>Prioriza películas en tu idioma preferido.</p></article>
                 <article><span>03</span><h3>Combina señales</h3><p id="step-signals">Género, idioma, popularidad e interacciones locales.</p></article>
-                <article><span>04</span><h3>Explora películas</h3><p id="step-explore">Consulta afiches ilustrados, sinopsis y datos de muestra.</p></article>
+                <article><span>04</span><h3>Explora películas</h3><p id="step-explore">Consulta portadas TMDB, sinopsis y datos de las películas.</p></article>
                 <article><span>05</span><h3>Cuenta las vistas</h3><p id="step-views">El Top 10 se guarda solo en este navegador.</p></article>
             </div>
         </section>
@@ -162,12 +162,12 @@
         <section id="view-datos" class="view">
             <div class="section-heading">
                 <div>
-                    <p id="catalog-eyebrow" class="eyebrow">Datos de demostración</p>
-                    <h2 id="catalog-title">Catálogo original en JSON</h2>
+                    <p id="catalog-eyebrow" class="eyebrow">Selección del dataset TMDB</p>
+                    <h2 id="catalog-title">Catálogo estático en JSON</h2>
                 </div>
             </div>
             <div class="kpi-grid">
-                <article><span id="catalog-movie-label">Películas de muestra</span><strong id="catalog-count">0</strong></article>
+                <article><span id="catalog-movie-label">Películas seleccionadas</span><strong id="catalog-count">0</strong></article>
                 <article><span id="catalog-view-label">Vistas en este navegador</span><strong id="catalog-views">0</strong></article>
                 <article><span id="catalog-source-label">Fuente del catálogo</span><strong id="catalog-source">Cargando...</strong></article>
                 <article><span id="catalog-entry-label">Títulos incluidos</span><strong id="catalog-entry-count">0</strong></article>
@@ -177,7 +177,7 @@
                     <h3>Información almacenada</h3>
                     <div class="data-table">
                         <div><strong>Película</strong><span id="catalog-movie-fields">Título, sinopsis, fecha, idioma y géneros</span></div>
-                        <div><strong>Imagen</strong><span id="catalog-image-fields">Afiches abstractos generados por la interfaz, sin imágenes externas</span></div>
+                        <div><strong>Imagen</strong><span id="catalog-image-fields">Portadas TMDB remotas en tamaño w342, con carga diferida y respaldo SVG</span></div>
                         <div><strong>Vistas</strong><span id="catalog-view-fields">Contador local de este navegador, editable y reiniciable</span></div>
                     </div>
                 </article>
@@ -191,9 +191,10 @@
                 </article>
             </div>
             <p id="catalog-disclaimer" class="tmdb-attribution">
-                Todos los títulos, sinopsis, etiquetas y puntuaciones de este
-                catálogo son ficticios y se crearon para demostrar StreamFlix.
-                No se publican datos ni pósteres de TMDB.
+                Los datos y las rutas de portada provienen del dataset TMDB.
+                Las imágenes se solicitan directamente a image.tmdb.org y no se
+                almacenan en este repositorio. StreamFlix no está respaldado ni
+                certificado por TMDB.
             </p>
         </section>
 
@@ -241,7 +242,7 @@
         <section id="view-resultados" class="view">
             <div class="section-heading">
                 <div>
-                    <p id="results-eyebrow" class="eyebrow">Evaluación académica del dataset sintético</p>
+                    <p id="results-eyebrow" class="eyebrow">Evaluación académica anterior del dataset sintético</p>
                     <h2 id="results-title">Estudio de ablación anterior</h2>
                 </div>
                 <span class="pill">80/20 + 5-fold</span>
@@ -279,7 +280,7 @@
             <div class="architecture">
                 <article><span>1</span><h3 id="architecture-1-title">GitHub Pages</h3><p id="architecture-1-description">Entrega HTML, CSS, JavaScript y JSON</p></article>
                 <div class="arrow">→</div>
-                <article><span>2</span><h3 id="architecture-2-title">Catálogo JSON</h3><p id="architecture-2-description">31 registros ficticios incluidos en el sitio</p></article>
+                <article><span>2</span><h3 id="architecture-2-title">Catálogo JSON</h3><p id="architecture-2-description">Selección compacta con rutas de portada TMDB</p></article>
                 <div class="arrow">→</div>
                 <article><span>3</span><h3 id="architecture-3-title">JavaScript</h3><p id="architecture-3-description">Filtra y ordena recomendaciones en el navegador</p></article>
                 <div class="arrow">→</div>
@@ -290,7 +291,7 @@
                     <h3 id="limits-title">Límites de esta versión</h3>
                     <ul>
                         <li id="limit-1">GitHub Pages no ejecuta Java ni SQLite.</li>
-                        <li id="limit-2">El catálogo estático es público y de demostración.</li>
+                        <li id="limit-2">El catálogo seleccionado es público y las portadas se cargan desde TMDB.</li>
                         <li id="limit-3">Las vistas no se sincronizan entre visitantes.</li>
                         <li id="limit-4">El CSV TMDB no se incluye en el repositorio ni en el sitio.</li>
                     </ul>

@@ -43,20 +43,25 @@ const languages = {
 };
 
 const VIEW_STORAGE_KEY = "streamflix.pages.views.v1";
+const TMDB_IMAGE_BASE_URL = "https://image.tmdb.org/t/p";
 let movies = [];
 let viewCounts = Object.create(null);
 let recommendationRequest = 0;
 
 async function loadData() {
     try {
-        const catalogUrl = new URL("data/catalog.json", document.baseURI);
+        const catalogUrl = new URL("./catalog.json", document.baseURI);
         const response = await fetch(catalogUrl, { cache: "no-cache" });
         if (!response.ok) {
             throw new Error(`No se pudo cargar el catálogo (${response.status}).`);
         }
 
         const catalog = await response.json();
-        if (!catalog || !Array.isArray(catalog.movies) || !catalog.movies.length) {
+        if (!catalog
+                || typeof catalog.name !== "string"
+                || typeof catalog.disclaimer !== "string"
+                || !Array.isArray(catalog.movies)
+                || !catalog.movies.length) {
             throw new Error("El archivo del catálogo no contiene películas.");
         }
         validateCatalog(catalog.movies);
@@ -78,12 +83,14 @@ async function loadData() {
         document.getElementById("dataset-status").textContent =
             `${catalog.name} · ${movies.length} títulos`;
         document.getElementById("catalog-source").textContent = catalog.name;
+        document.getElementById("catalog-disclaimer").textContent =
+            catalog.disclaimer;
         updateCatalogMetrics();
         renderTopViewed();
         await generateRecommendations();
     } catch (error) {
         console.error("No se pudo iniciar StreamFlix:", error);
-        showCatalogMessage(`No se pudo cargar la demostración: ${error.message}`);
+        showCatalogMessage(`No se pudo cargar el catálogo: ${error.message}`);
         document.getElementById("dataset-status").textContent =
             "Error al cargar";
     }
@@ -97,6 +104,11 @@ function validateCatalog(catalogMovies) {
                 || typeof movie.title !== "string" || !movie.title.trim()
                 || !Array.isArray(movie.genreIds)
                 || movie.genreIds.some(id => !Number.isInteger(id) || id <= 0)
+                || (movie.posterPath !== null
+                    && movie.posterPath !== undefined
+                    && (typeof movie.posterPath !== "string"
+                        || !/^\/[A-Za-z0-9._-]+$/.test(movie.posterPath)
+                        || movie.posterPath.includes("..")))
                 || typeof movie.originalLanguage !== "string"
                 || typeof movie.adult !== "boolean"
                 || !Number.isFinite(movie.popularity)
@@ -278,7 +290,7 @@ function renderRecommendations(ranked, profile, language, interactionCount) {
         const notice = document.createElement("p");
         notice.className = "empty-state";
         notice.textContent =
-            "No hay títulos de muestra para esta combinación de perfil e idioma.";
+            "No hay películas disponibles para esta combinación de perfil e idioma.";
         grid.appendChild(notice);
     }
     ranked.forEach((movie, index) => {
@@ -334,8 +346,15 @@ function createMovieCard(movie, rank, profile) {
     cover.className = "movie-cover";
     const image = document.createElement("img");
     image.src = createPosterUrl(movie);
-    image.alt = `Afiche ilustrado de ${movie.title}`;
+    image.alt = `Póster de ${movie.title}`;
     image.loading = "lazy";
+    image.decoding = "async";
+    image.referrerPolicy = "no-referrer";
+    image.onerror = () => {
+        image.onerror = null;
+        image.src = createFallbackPosterUrl(movie);
+        image.alt = `Afiche de respaldo de ${movie.title}`;
+    };
     cover.appendChild(image);
 
     const title = document.createElement("strong");
@@ -352,7 +371,7 @@ function createMovieCard(movie, rank, profile) {
     const metadata = document.createElement("p");
     const year = movie.releaseDate
         ? movie.releaseDate.slice(0, 4)
-        : "Año de muestra";
+        : "Año no disponible";
     const preferredGenres = profile === undefined
         ? []
         : genresByProfile[profile];
@@ -369,7 +388,16 @@ function createMovieCard(movie, rank, profile) {
     return card;
 }
 
-function createPosterUrl(movie) {
+function createPosterUrl(movie, size = "w342") {
+    if (typeof movie.posterPath === "string"
+            && /^\/[A-Za-z0-9._-]+$/.test(movie.posterPath)
+            && !movie.posterPath.includes("..")) {
+        return `${TMDB_IMAGE_BASE_URL}/${size}${movie.posterPath}`;
+    }
+    return createFallbackPosterUrl(movie);
+}
+
+function createFallbackPosterUrl(movie) {
     const palettes = {
         28: ["#441a39", "#f45160", "#f8b446"],
         18: ["#182840", "#4d83bd", "#d9c596"],
@@ -393,7 +421,7 @@ function createPosterUrl(movie) {
 <path d="M26 220 79 119l42 70 36-49 90 132H26Z" fill="#fff" fill-opacity=".13"/>
 <circle cx="73" cy="90" r="3" fill="#fff"/><circle cx="250" cy="68" r="2" fill="#fff"/><circle cx="187" cy="235" r="2" fill="#fff"/>
 <text x="24" y="350" fill="#fff" font-family="Arial,sans-serif" font-size="21" font-weight="700">${titleLines}</text>
-<text x="25" y="420" fill="${accent}" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">STREAMFLIX · MUESTRA</text>
+<text x="25" y="420" fill="${accent}" font-family="Arial,sans-serif" font-size="10" letter-spacing="3">PORTADA NO DISPONIBLE</text>
 </svg>`;
     return `data:image/svg+xml;charset=UTF-8,${encodeURIComponent(svg)}`;
 }
@@ -432,12 +460,18 @@ function getGenreNames(ids) {
 function openMovieModal(movie, profile, language, interactionCount) {
     const modal = document.getElementById("movie-modal");
     const poster = document.getElementById("modal-poster");
-    poster.src = createPosterUrl(movie);
-    poster.alt = `Afiche ilustrado de ${movie.title}`;
+    poster.src = createPosterUrl(movie, "w500");
+    poster.alt = `Póster de ${movie.title}`;
     poster.hidden = false;
+    poster.referrerPolicy = "no-referrer";
+    poster.onerror = () => {
+        poster.onerror = null;
+        poster.src = createFallbackPosterUrl(movie);
+        poster.alt = `Afiche de respaldo de ${movie.title}`;
+    };
     document.getElementById("modal-title").textContent = movie.title;
     document.getElementById("modal-overview").textContent =
-        movie.overview || "Esta película de muestra no tiene sinopsis.";
+        movie.overview || "Esta película no tiene sinopsis disponible.";
     const genres = getGenreNames(movie.genreIds);
     const matchesProfile = profile === null
         ? null
@@ -461,7 +495,7 @@ function openMovieModal(movie, profile, language, interactionCount) {
     document.getElementById("modal-reason").textContent = reason.join(" ");
     if (movie.tagline) {
         document.getElementById("modal-overview").textContent =
-            `${movie.tagline}\n\n${movie.overview || "Sin sinopsis de muestra."}`;
+            `${movie.tagline}\n\n${movie.overview || "Sin sinopsis disponible."}`;
     }
 
     const alpha = interactionCount === 0
@@ -474,15 +508,15 @@ function openMovieModal(movie, profile, language, interactionCount) {
         "Idioma original",
         (movie.originalLanguage || "—").toUpperCase()
     );
-    addMovieDetail(details, "Estreno de muestra", movie.releaseDate || "Sin fecha");
-    addMovieDetail(details, "Calificación ficticia", `${movie.voteAverage.toFixed(1)} / 10`);
-    addMovieDetail(details, "Votos simulados", movie.voteCount.toLocaleString("es"));
+    addMovieDetail(details, "Estreno", movie.releaseDate || "Sin fecha");
+    addMovieDetail(details, "Calificación TMDB", `${movie.voteAverage.toFixed(1)} / 10`);
+    addMovieDetail(details, "Votos", movie.voteCount.toLocaleString("es"));
     addMovieDetail(
         details,
         "Duración",
         movie.runtimeMinutes > 0 ? `${movie.runtimeMinutes} min` : "No disponible"
     );
-    addMovieDetail(details, "Popularidad ficticia", movie.popularity.toFixed(1));
+    addMovieDetail(details, "Popularidad TMDB", movie.popularity.toFixed(1));
     addMovieDetail(
         details,
         "Vistas en este navegador",

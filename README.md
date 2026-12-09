@@ -3,7 +3,8 @@
 StreamFlix es un recomendador académico de películas con dos formas de uso:
 
 - **GitHub Pages:** demostración estática, gratuita y pública con un catálogo
-  original de 31 películas ficticias. No requiere servidor ni base de datos.
+  compacto de 150 películas seleccionadas del dataset TMDB. No requiere
+  servidor ni base de datos.
 - **Java local:** aplicación con API y SQLite que puede importar el CSV TMDB
   disponible en tu computador.
 
@@ -19,9 +20,12 @@ carpeta `portal/` cada vez que se actualiza la rama `main`.
 4. Cuando termine el workflow, abre la URL que aparece en **Settings → Pages**
    o en el despliegue de Actions.
 
-Pages solo sirve HTML, CSS, JavaScript y JSON; no ejecuta Java ni SQLite. Por
-eso esta publicación usa datos de demostración, no el CSV TMDB. El catálogo de
-muestra es público, pero el contador de vistas se guarda en `localStorage` del
+Pages solo sirve HTML, CSS, JavaScript y JSON; no ejecuta Java ni SQLite. La
+publicación incluye únicamente una selección compacta de metadatos y rutas de
+póster extraídos del CSV local; no incluye el CSV completo ni archivos de
+imagen. Las portadas se solicitan directamente a `image.tmdb.org`, por lo que
+requieren conexión a Internet y dependen de la disponibilidad de TMDB. El
+catálogo es público, pero el contador de vistas se guarda en `localStorage` del
 navegador de cada visitante y no se comparte ni sincroniza entre personas o
 dispositivos. El visitante puede borrar su historial en **Más vistas**.
 
@@ -69,23 +73,23 @@ El CSV grande no debe subirse al repositorio ni incluirse en la imagen Docker.
 - Recomendaciones por perfil, género, idioma y popularidad.
 - El perfil Familiar solo incluye películas con género familiar y excluye
   registros marcados como adultos.
-- Afiches ilustrados localmente para la demo; el backend puede mostrar los
-  pósteres disponibles en el CSV.
+- Portadas TMDB remotas en tamaño `w342`, con carga diferida y respaldo SVG;
+  el backend Java puede mostrar los pósteres disponibles en el CSV.
 - Fichas con detalles y un Top 10 de películas vistas.
 - En Pages, las vistas son locales al navegador; en Java, se almacenan en
   SQLite.
 - Los datos sintéticos del proyecto académico permanecen en `output/`.
 
-Los registros incluidos en `portal/data/catalog.json` son ficticios y se
-crearon para la demostración; no son información de TMDB. El CSV TMDB debe
-obtenerse y utilizarse de acuerdo con sus condiciones y licencias. StreamFlix
-no está respaldado ni certificado por TMDB.
+`portal/catalog.json` contiene 150 películas seleccionadas con sus metadatos y
+rutas `poster_path`; las imágenes no se almacenan en el repositorio. El CSV
+TMDB debe obtenerse y utilizarse de acuerdo con sus condiciones y licencias.
+StreamFlix no está respaldado ni certificado por TMDB.
 
 ## Estructura
 
 - `src/streamflix`: servidor Java, importador CSV y API.
 - `portal`: interfaz compartida con modos Java y GitHub Pages.
-- `portal/data/catalog.json`: catálogo ficticio de la demostración estática.
+- `portal/catalog.json`: catálogo compacto para la demostración estática.
 - `TMDB_movie_dataset_v11.csv`: dataset local, no incluido en Git.
 - `data/streamflix.db`: base SQLite local, no incluida en Git.
 - `output/`: datos y resultados sintéticos del proyecto académico.
