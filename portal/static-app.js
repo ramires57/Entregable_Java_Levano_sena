@@ -581,7 +581,9 @@ function closeModal() {
     if (modal.contains(focusedElement)) focusedElement.blur();
     modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
-    document.getElementById("view-title").focus();
+    requestAnimationFrame(() =>
+        document.getElementById("view-title").focus()
+    );
 }
 
 const results = [
