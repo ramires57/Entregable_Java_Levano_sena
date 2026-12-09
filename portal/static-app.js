@@ -577,8 +577,8 @@ function setupModal() {
 
 function closeModal() {
     const modal = document.getElementById("movie-modal");
-    modal.classList.remove("open");
     document.getElementById("view-title").focus();
+    modal.classList.remove("open");
     modal.setAttribute("aria-hidden", "true");
 }
 
