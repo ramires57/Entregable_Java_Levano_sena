@@ -1,0 +1,5 @@
+└── finalizacion >= 80%
+    ├── GUSTO
+    └── calificacion >= 4
+        ├── GUSTO
+        └── NO GUSTO

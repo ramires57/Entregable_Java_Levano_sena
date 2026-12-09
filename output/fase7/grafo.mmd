@@ -1,0 +1,14 @@
+flowchart LR
+    O["Pelicula 1<br/>puntaje origen"] -->|mismo director o genero| A["Pelicula vecina"]
+    O -->|saga o secuela| B["Pelicula vecina"]
+    A -->|profundidad 1| C["Puntaje * 0.5"]
+    B -->|profundidad 1| D["Puntaje * 0.5"]
+    C -->|profundidad 2| E["Puntaje * 0.5^2"]
+    D -->|profundidad 2| F["Puntaje * 0.5^2"]
+
+    G["Grafo obtenido"]
+    G --> H["500 peliculas"]
+    G --> I["89500 aristas"]
+    G --> J["499 vecinos encontrados"]
+    G --> K["Sin memoria: 11.192240 ms"]
+    G --> L["Con memoria: 15.475240 ms"]

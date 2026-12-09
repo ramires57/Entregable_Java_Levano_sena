@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StreamFlix | Centro de demostración</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="brand-mark">S</span>
+            <span>STREAMFLIX</span>
+        </div>
+        <nav>
+            <button class="nav-item active" data-view="inicio">Inicio</button>
+            <button class="nav-item" data-view="recomendador">Recomendador</button>
+            <button class="nav-item" data-view="vistas">Más vistas</button>
+            <button class="nav-item" data-view="datos">Catálogo</button>
+            <button class="nav-item" data-view="modelo">Modelos</button>
+            <button class="nav-item" data-view="resultados">Resultados</button>
+            <button class="nav-item" data-view="arquitectura">Arquitectura</button>
+        </nav>
+        <div class="sidebar-status">
+            <span class="status-dot"></span>
+            Sistema de demostración activo
+        </div>
+    </aside>
+
+    <main>
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">Demostración interactiva</p>
+                <h1 id="view-title">Bienvenido a StreamFlix</h1>
+            </div>
+            <div class="header-actions">
+                <span id="dataset-status" class="pill">Cargando datos...</span>
+            </div>
+        </header>
+
+        <section id="view-inicio" class="view active">
+            <div class="hero">
+                <div class="hero-copy">
+                    <p class="eyebrow">Experiencia personalizada</p>
+                    <h2>Descubre qué recomendaría el sistema</h2>
+                    <p>
+                        Elige un perfil e idioma. StreamFlix busca películas reales en
+                        el dataset TMDB por género, idioma y popularidad, y registra las fichas que
+                        consultas para crear el ranking de las más vistas.
+                    </p>
+                    <button class="primary" data-open-recommender>
+                        Probar recomendador
+                    </button>
+                </div>
+                <div class="hero-metrics">
+                    <article>
+                        <strong id="hero-movies">0</strong>
+                        <span>películas en el catálogo</span>
+                    </article>
+                    <article>
+                        <strong id="hero-view-count">0</strong>
+                        <span>vistas registradas</span>
+                    </article>
+                    <article>
+                        <strong>TMDB</strong>
+                        <span>catálogo de películas</span>
+                    </article>
+                </div>
+            </div>
+
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Cómo funciona</p>
+                    <h2>Recomendaciones en cinco pasos</h2>
+                </div>
+            </div>
+            <div class="steps-grid">
+                <article><span>01</span><h3>Elige un perfil</h3><p>Selecciona el género que más te interesa.</p></article>
+                <article><span>02</span><h3>Filtra por idioma</h3><p>Prioriza películas en tu idioma preferido.</p></article>
+                <article><span>03</span><h3>Combina señales</h3><p>Género, idioma, popularidad TMDB y actividad simulada.</p></article>
+                <article><span>04</span><h3>Explora películas</h3><p>Consulta pósteres, sinopsis, calificación y datos de estreno.</p></article>
+                <article><span>05</span><h3>Cuenta las vistas</h3><p>Las fichas abiertas actualizan el Top 10 local.</p></article>
+            </div>
+        </section>
+
+        <section id="view-recomendador" class="view">
+            <div class="demo-layout">
+                <aside class="controls-card">
+                    <p class="eyebrow">Perfil de usuario</p>
+                    <h2>Configurar experiencia</h2>
+
+                    <label>
+                        Perfil latente
+                        <select id="profile-select">
+                            <option value="0">Fan de acción</option>
+                            <option value="1">Cinéfilo de drama</option>
+                            <option value="2">Familiar</option>
+                            <option value="3">Comedia/Romance</option>
+                            <option value="4">Ciencia ficción/Terror</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Idioma preferido
+                        <select id="language-select">
+                            <option value="Espanol">Español</option>
+                            <option value="Ingles">Inglés</option>
+                            <option value="Portugues">Portugués</option>
+                        </select>
+                    </label>
+
+                    <label>
+                        Interacciones simuladas
+                        <input id="interactions-range" type="range" min="0" max="100" value="18">
+                        <span class="range-value"><strong id="interaction-value">18</strong> interacciones</span>
+                    </label>
+
+                    <div class="alpha-preview">
+                        <span>Peso de popularidad</span>
+                        <strong id="alpha-value">47.37%</strong>
+                    </div>
+                    <button id="generate-button" class="primary wide">Generar recomendaciones</button>
+                </aside>
+
+                <div class="recommendation-panel">
+                    <div class="section-heading compact">
+                        <div>
+                            <p class="eyebrow">Resultado interactivo</p>
+                            <h2>Top 10 para este perfil</h2>
+                        </div>
+                        <span id="recommendation-count" class="pill">Cargando...</span>
+                    </div>
+                    <div id="recommendation-grid" class="movie-grid"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-vistas" class="view">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Popularidad en este proyecto</p>
+                    <h2>Las 10 más vistas</h2>
+                </div>
+                <span id="top-viewed-count" class="pill">Sin vistas todavía</span>
+            </div>
+            <p class="section-description">
+                El contador aumenta cuando alguien abre la ficha de una película.
+                Los datos quedan guardados en la base SQLite del servicio.
+            </p>
+            <div id="top-viewed-grid" class="movie-grid"></div>
+        </section>
+
+        <section id="view-datos" class="view">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Datos guardados localmente</p>
+                    <h2>Catálogo TMDB en SQLite</h2>
+                </div>
+            </div>
+            <div class="kpi-grid">
+                <article><span>Películas almacenadas</span><strong id="catalog-count">0</strong></article>
+                <article><span>Vistas registradas</span><strong id="catalog-views">0</strong></article>
+                <article><span>Fuente del catálogo</span><strong id="catalog-source">TMDB CSV</strong></article>
+                <article><span>Filas examinadas del CSV</span><strong id="csv-row-count">0</strong></article>
+            </div>
+            <div class="cards-grid">
+                <article class="card">
+                    <h3>Información almacenada</h3>
+                    <div class="data-table">
+                        <div><strong>Película</strong><span>Título, sinopsis, fecha, idioma y géneros</span></div>
+                        <div><strong>Imagen</strong><span>Ruta de póster incluida en el CSV de TMDB</span></div>
+                        <div><strong>Vistas</strong><span>Contador persistente por película</span></div>
+                    </div>
+                </article>
+                <article class="card">
+                    <h3>Recomendaciones</h3>
+                    <p>
+                        El recomendador prioriza películas del género elegido y las
+                        combina con popularidad e idioma. Al seleccionar una ficha,
+                        la base de datos actualiza el ranking de las más vistas.
+                    </p>
+                </article>
+            </div>
+            <p class="tmdb-attribution">
+                Los datos del catálogo provienen de TMDB; este producto no está
+                respaldado ni certificado por TMDB.
+            </p>
+        </section>
+
+        <section id="view-modelo" class="view">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Proyecto académico original</p>
+                    <h2>Modelos evaluados con datos sintéticos</h2>
+                </div>
+            </div>
+            <p class="section-description">
+                Estos componentes pertenecen al experimento académico existente;
+                el recomendador del catálogo TMDB usa género, idioma y popularidad.
+            </p>
+            <div class="model-grid">
+                <article class="card">
+                    <span class="model-number">01</span>
+                    <h3>Filtrado colaborativo</h3>
+                    <p>Similitud coseno entre vectores de calificaciones de usuarios.</p>
+                </article>
+                <article class="card">
+                    <span class="model-number">02</span>
+                    <h3>Basado en contenido</h3>
+                    <p>Género, director, actores, idioma, perfil y palabras clave.</p>
+                </article>
+                <article class="card">
+                    <span class="model-number">03</span>
+                    <h3>Árbol Gini</h3>
+                    <p>Profundidad máxima 5 y clasificación recomendada/no recomendada.</p>
+                </article>
+                <article class="card">
+                    <span class="model-number">04</span>
+                    <h3>Grafo recursivo</h3>
+                    <p>Profundidad 2, visitados y decaimiento 0.5^profundidad.</p>
+                </article>
+            </div>
+            <div class="formula-card">
+                <span>Peso dinámico</span>
+                <strong>alpha = n / (n + k)</strong>
+                <small><code>k = 30</code> seleccionado mediante validación cruzada</small>
+            </div>
+        </section>
+
+        <section id="view-resultados" class="view">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Evaluación académica del dataset sintético</p>
+                    <h2>Estudio de ablación anterior</h2>
+                </div>
+                <span class="pill">80/20 + 5-fold</span>
+            </div>
+            <div class="results-table-wrap">
+                <table id="results-table">
+                    <thead>
+                        <tr>
+                            <th>Modelo</th>
+                            <th>Precision@10</th>
+                            <th>Recall@10</th>
+                            <th>NDCG@10</th>
+                            <th>RMSE</th>
+                            <th>MAE</th>
+                            <th>Diversidad</th>
+                            <th>Cobertura</th>
+                        </tr>
+                    </thead>
+                    <tbody></tbody>
+                </table>
+            </div>
+            <div class="chart-grid">
+                <article class="card"><h3>NDCG@10 por modelo</h3><div id="ndcg-chart" class="bars"></div></article>
+                <article class="card"><h3>RMSE por modelo</h3><div id="rmse-chart" class="bars"></div></article>
+            </div>
+        </section>
+
+        <section id="view-arquitectura" class="view">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">Diseño técnico</p>
+                    <h2>Arquitectura del sistema</h2>
+                </div>
+            </div>
+            <div class="architecture">
+                <article><span>1</span><h3>Portal</h3><p>Filtros, pósteres y fichas</p></article>
+                <div class="arrow">→</div>
+                <article><span>2</span><h3>Java API</h3><p>Consulta SQLite y sirve el portal</p></article>
+                <div class="arrow">→</div>
+                <article><span>3</span><h3>Recomendador</h3><p>Género, idioma y popularidad</p></article>
+                <div class="arrow">→</div>
+                <article><span>4</span><h3>SQLite</h3><p>Películas y vistas consultadas</p></article>
+            </div>
+            <div class="cards-grid">
+                <article class="card">
+                    <h3>Producción para 15 millones</h3>
+                    <ul>
+                        <li>Precalcular vecinos y recomendaciones.</li>
+                        <li>Usar caché Redis.</li>
+                        <li>Particionar usuarios y catálogo.</li>
+                        <li>Balancear carga regionalmente.</li>
+                    </ul>
+                </article>
+                <article class="card">
+                    <h3>Privacidad</h3>
+                    <ul>
+                        <li>Consentimiento y Ley 29733.</li>
+                        <li>Anonimizar identificadores.</li>
+                        <li>Minimizar datos retenidos.</li>
+                        <li>Registrar auditoría de acceso.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <div id="movie-modal" class="modal" aria-hidden="true">
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button id="close-modal" class="modal-close" aria-label="Cerrar">×</button>
+            <p class="eyebrow">Explicación del sistema</p>
+            <div class="modal-movie-heading">
+                <img id="modal-poster" alt="">
+                <div>
+                    <h2 id="modal-title"></h2>
+                    <p id="modal-overview" class="modal-overview"></p>
+                </div>
+            </div>
+            <div id="modal-reason" class="modal-reason"></div>
+            <div id="modal-details" class="modal-details"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+.git
+.mvn
+data
+out
+output
+target
+TMDB_movie_dataset_v11.csv
+*.log

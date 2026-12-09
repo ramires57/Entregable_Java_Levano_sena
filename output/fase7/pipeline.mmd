@@ -1,0 +1,12 @@
+flowchart LR
+    A["Historial del usuario"] --> B["Generacion de candidatos"]
+    B --> C["Colaborativo<br/>coseno"]
+    B --> D["Contenido<br/>genero, director,<br/>actores e idioma"]
+    C --> E["Peso dinamico"]
+    D --> E
+    E --> F["alpha = n / (n + k)<br/>k = 30"]
+    F --> G["Arbol Gini"]
+    G --> H["RECOMENDADA<br/>o NO_RECOMENDADA"]
+    H --> I["Expansion recursiva"]
+    I --> J["visitados + decaimiento 0.5^profundidad"]
+    J --> K["Ranking y Top 10"]

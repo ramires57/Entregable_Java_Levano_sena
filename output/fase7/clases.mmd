@@ -1,0 +1,36 @@
+classDiagram
+    class Config {
+        +seed = 42
+        +usuarios = 2000
+        +peliculas = 500
+        +interacciones = 60000
+        +k = 30
+        +maxDepth = 2
+        +decay = 0.5
+    }
+
+    class Usuario
+    class Pelicula
+    class Interaccion
+    class GeneradorSintetico
+    class DivisionDatos
+    class ModeloColaborativo
+    class ModeloContenido
+    class ModeloHibrido
+    class ArbolDecision
+    class GrafoPeliculas
+    class EvaluadorAblacion
+    class ResultadoEvaluacion
+
+    GeneradorSintetico --> Usuario
+    GeneradorSintetico --> Pelicula
+    GeneradorSintetico --> Interaccion
+    DivisionDatos --> Interaccion
+    ModeloHibrido --> ModeloColaborativo
+    ModeloHibrido --> ModeloContenido
+    ModeloHibrido --> EvaluadorAblacion
+    ArbolDecision --> Interaccion
+    ArbolDecision --> Usuario
+    ArbolDecision --> Pelicula
+    GrafoPeliculas --> Pelicula
+    EvaluadorAblacion --> ResultadoEvaluacion

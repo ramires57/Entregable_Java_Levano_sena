@@ -1,0 +1,10 @@
+flowchart TD
+    A["finalizacion >= 80%"] -->|Si| B["GUSTO"]
+    A -->|No| C["calificacion >= 4"]
+    C -->|Si| D["GUSTO"]
+    C -->|No| E["NO GUSTO"]
+
+    F["Importancia Gini"]
+    F --> G["Finalizacion alta: 98.85%"]
+    F --> H["Calificacion alta: 1.15%"]
+    F --> I["Perfil, duracion e idioma: 0.00%"]

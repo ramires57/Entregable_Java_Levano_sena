@@ -1,0 +1,43 @@
+flowchart TB
+    subgraph Datos["Datos sinteticos"]
+        U["Usuarios<br/>2000"]
+        P["Peliculas<br/>500"]
+        I["Interacciones<br/>60000"]
+    end
+
+    subgraph Entrenamiento["Separacion 80/20"]
+        TR["Entrenamiento<br/>48000"]
+        TE["Prueba<br/>12000"]
+    end
+
+    subgraph Modelos["Motores de recomendacion"]
+        COL["Filtrado colaborativo<br/>Coseno"]
+        CONT["Analisis de contenido"]
+        HIB["Modelo hibrido<br/>k = 30"]
+        ARB["Arbol Gini<br/>profundidad 5"]
+        GRA["Grafo recursivo<br/>profundidad 2"]
+    end
+
+    API["API REST Java"]
+    CACHE["Cache de similitudes y grafos"]
+    BD["PostgreSQL"]
+    TOP["Top 10"]
+    WEB["Cliente StreamFlix"]
+
+    U --> I
+    P --> I
+    I --> TR
+    I --> TE
+    TR --> COL
+    TR --> CONT
+    TR --> ARB
+    P --> GRA
+    COL --> HIB
+    CONT --> HIB
+    HIB --> ARB
+    ARB --> GRA
+    GRA --> TOP
+    TOP --> API
+    API --> CACHE
+    API --> BD
+    API --> WEB

@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: streamflix
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/status
+    disk:
+      name: streamflix-data
+      mountPath: /var/data
+      sizeGB: 2
+    envVars:
+      - key: STREAMFLIX_DB_PATH
+        value: /var/data/streamflix.db
+      - key: STREAMFLIX_CSV_PATH
+        value: /var/data/TMDB_movie_dataset_v11.csv

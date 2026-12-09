@@ -1,0 +1,501 @@
+pelicula_id;titulo;genero;director;idioma;anio;duracion;perfil_principal;grupo_secuela
+1;Pelicula 1;Accion;Ana Torres;Portugues;2000;99;0;-1
+2;Pelicula 2;Drama;Ana Torres;Portugues;1999;78;1;-1
+3;Pelicula 3;Familiar;Ana Torres;Portugues;2015;84;2;-1
+4;Pelicula 4;Comedia;Ana Torres;Portugues;2021;94;3;-1
+5;Pelicula 5;Ciencia ficcion;Ana Torres;Ingles;2013;96;4;-1
+6;Pelicula 6;Accion;Ana Torres;Portugues;2002;140;0;-1
+7;Pelicula 7;Drama;Ana Torres;Portugues;2009;80;1;-1
+8;Pelicula 8;Familiar;Ana Torres;Portugues;2000;130;2;-1
+9;Pelicula 9;Comedia;Ana Torres;Ingles;2021;85;3;-1
+10;Pelicula 10;Ciencia ficcion;Ana Torres;Ingles;2010;98;4;-1
+11;Pelicula 11;Accion;Luis Ramirez;Portugues;2014;147;0;-1
+12;Pelicula 12;Drama;Luis Ramirez;Ingles;1999;146;1;-1
+13;Pelicula 13;Familiar;Luis Ramirez;Ingles;2005;84;2;-1
+14;Pelicula 14;Comedia;Luis Ramirez;Espanol;2026;135;3;-1
+15;Pelicula 15;Ciencia ficcion;Luis Ramirez;Portugues;2025;157;4;-1
+16;Pelicula 16;Accion;Luis Ramirez;Ingles;2014;101;0;-1
+17;Pelicula 17;Drama;Luis Ramirez;Espanol;2006;91;1;-1
+18;Pelicula 18;Familiar;Luis Ramirez;Ingles;2006;156;2;-1
+19;Pelicula 19;Comedia;Luis Ramirez;Espanol;2008;109;3;-1
+20;Pelicula 20;Ciencia ficcion;Luis Ramirez;Ingles;2004;101;4;-1
+21;Pelicula 21;Accion;Marta Silva;Portugues;2000;114;0;-1
+22;Pelicula 22;Drama;Marta Silva;Espanol;2013;140;1;-1
+23;Pelicula 23;Familiar;Marta Silva;Portugues;2006;115;2;-1
+24;Pelicula 24;Comedia;Marta Silva;Espanol;2005;137;3;-1
+25;Pelicula 25;Ciencia ficcion;Marta Silva;Espanol;2002;143;4;1
+26;Pelicula 26;Accion;Marta Silva;Portugues;2001;152;0;-1
+27;Pelicula 27;Drama;Marta Silva;Espanol;2007;140;1;-1
+28;Pelicula 28;Familiar;Marta Silva;Ingles;2005;107;2;-1
+29;Pelicula 29;Comedia;Marta Silva;Portugues;2016;110;3;-1
+30;Pelicula 30;Ciencia ficcion;Marta Silva;Espanol;2021;133;4;-1
+31;Pelicula 31;Accion;Carlos Vega;Espanol;2005;111;0;-1
+32;Pelicula 32;Drama;Carlos Vega;Ingles;2015;105;1;-1
+33;Pelicula 33;Familiar;Carlos Vega;Espanol;2016;145;2;-1
+34;Pelicula 34;Comedia;Carlos Vega;Espanol;2005;139;3;-1
+35;Pelicula 35;Ciencia ficcion;Carlos Vega;Ingles;2020;124;4;-1
+36;Pelicula 36;Accion;Carlos Vega;Portugues;1998;97;0;-1
+37;Pelicula 37;Drama;Carlos Vega;Ingles;2000;127;1;-1
+38;Pelicula 38;Familiar;Carlos Vega;Ingles;1999;149;2;-1
+39;Pelicula 39;Comedia;Carlos Vega;Portugues;2014;141;3;-1
+40;Pelicula 40;Ciencia ficcion;Carlos Vega;Ingles;2024;150;4;-1
+41;Pelicula 41;Accion;Elena Paredes;Espanol;2012;96;0;-1
+42;Pelicula 42;Drama;Elena Paredes;Portugues;2008;86;1;-1
+43;Pelicula 43;Familiar;Elena Paredes;Ingles;2005;125;2;-1
+44;Pelicula 44;Comedia;Elena Paredes;Espanol;2010;129;3;-1
+45;Pelicula 45;Ciencia ficcion;Elena Paredes;Portugues;2014;142;4;-1
+46;Pelicula 46;Accion;Elena Paredes;Espanol;2019;103;0;-1
+47;Pelicula 47;Drama;Elena Paredes;Espanol;2008;141;1;-1
+48;Pelicula 48;Familiar;Elena Paredes;Espanol;2002;142;2;-1
+49;Pelicula 49;Comedia;Elena Paredes;Ingles;2003;111;3;-1
+50;Pelicula 50;Ciencia ficcion;Elena Paredes;Portugues;2001;114;4;2
+51;Pelicula 51;Accion;Ana Torres;Ingles;2023;142;0;-1
+52;Pelicula 52;Drama;Ana Torres;Espanol;2019;124;1;-1
+53;Pelicula 53;Familiar;Ana Torres;Ingles;2004;86;2;-1
+54;Pelicula 54;Comedia;Ana Torres;Ingles;2012;146;3;-1
+55;Pelicula 55;Ciencia ficcion;Ana Torres;Ingles;2018;144;4;-1
+56;Pelicula 56;Accion;Ana Torres;Espanol;2024;152;0;-1
+57;Pelicula 57;Drama;Ana Torres;Ingles;2015;96;1;-1
+58;Pelicula 58;Familiar;Ana Torres;Espanol;2014;147;2;-1
+59;Pelicula 59;Comedia;Ana Torres;Ingles;2021;145;3;-1
+60;Pelicula 60;Ciencia ficcion;Ana Torres;Espanol;2002;143;4;-1
+61;Pelicula 61;Accion;Luis Ramirez;Espanol;2015;131;0;-1
+62;Pelicula 62;Drama;Luis Ramirez;Portugues;2006;88;1;-1
+63;Pelicula 63;Familiar;Luis Ramirez;Portugues;2010;106;2;-1
+64;Pelicula 64;Comedia;Luis Ramirez;Espanol;2020;134;3;-1
+65;Pelicula 65;Ciencia ficcion;Luis Ramirez;Ingles;2019;138;4;-1
+66;Pelicula 66;Accion;Luis Ramirez;Portugues;2012;86;0;-1
+67;Pelicula 67;Drama;Luis Ramirez;Ingles;2023;156;1;-1
+68;Pelicula 68;Familiar;Luis Ramirez;Portugues;2001;112;2;-1
+69;Pelicula 69;Comedia;Luis Ramirez;Espanol;2004;133;3;-1
+70;Pelicula 70;Ciencia ficcion;Luis Ramirez;Portugues;2015;147;4;-1
+71;Pelicula 71;Accion;Marta Silva;Portugues;2015;129;0;-1
+72;Pelicula 72;Drama;Marta Silva;Portugues;1998;99;1;-1
+73;Pelicula 73;Familiar;Marta Silva;Portugues;2008;117;2;-1
+74;Pelicula 74;Comedia;Marta Silva;Portugues;2008;115;3;-1
+75;Pelicula 75;Ciencia ficcion;Marta Silva;Portugues;2000;149;4;3
+76;Pelicula 76;Accion;Marta Silva;Portugues;2004;143;0;-1
+77;Pelicula 77;Drama;Marta Silva;Portugues;2017;92;1;-1
+78;Pelicula 78;Familiar;Marta Silva;Espanol;2012;104;2;-1
+79;Pelicula 79;Comedia;Marta Silva;Portugues;2008;139;3;-1
+80;Pelicula 80;Ciencia ficcion;Marta Silva;Espanol;2001;148;4;-1
+81;Pelicula 81;Accion;Carlos Vega;Ingles;2017;91;0;-1
+82;Pelicula 82;Drama;Carlos Vega;Portugues;2009;91;1;-1
+83;Pelicula 83;Familiar;Carlos Vega;Espanol;2011;148;2;-1
+84;Pelicula 84;Comedia;Carlos Vega;Ingles;2019;134;3;-1
+85;Pelicula 85;Ciencia ficcion;Carlos Vega;Portugues;2022;109;4;-1
+86;Pelicula 86;Accion;Carlos Vega;Espanol;2018;116;0;-1
+87;Pelicula 87;Drama;Carlos Vega;Portugues;2012;82;1;-1
+88;Pelicula 88;Familiar;Carlos Vega;Espanol;2010;151;2;-1
+89;Pelicula 89;Comedia;Carlos Vega;Espanol;2016;136;3;-1
+90;Pelicula 90;Ciencia ficcion;Carlos Vega;Portugues;2018;123;4;-1
+91;Pelicula 91;Accion;Elena Paredes;Portugues;2006;83;0;-1
+92;Pelicula 92;Drama;Elena Paredes;Portugues;2011;138;1;-1
+93;Pelicula 93;Familiar;Elena Paredes;Ingles;1999;122;2;-1
+94;Pelicula 94;Comedia;Elena Paredes;Portugues;2022;82;3;-1
+95;Pelicula 95;Ciencia ficcion;Elena Paredes;Espanol;2013;98;4;-1
+96;Pelicula 96;Accion;Elena Paredes;Portugues;2014;87;0;-1
+97;Pelicula 97;Drama;Elena Paredes;Portugues;2002;153;1;-1
+98;Pelicula 98;Familiar;Elena Paredes;Portugues;2010;105;2;-1
+99;Pelicula 99;Comedia;Elena Paredes;Portugues;2002;96;3;-1
+100;Pelicula 100;Ciencia ficcion;Elena Paredes;Espanol;2000;88;4;4
+101;Pelicula 101;Accion;Ana Torres;Portugues;2017;93;0;-1
+102;Pelicula 102;Drama;Ana Torres;Portugues;2015;84;1;-1
+103;Pelicula 103;Familiar;Ana Torres;Portugues;2014;87;2;-1
+104;Pelicula 104;Comedia;Ana Torres;Ingles;2005;135;3;-1
+105;Pelicula 105;Ciencia ficcion;Ana Torres;Espanol;2012;127;4;-1
+106;Pelicula 106;Accion;Ana Torres;Ingles;2007;147;0;-1
+107;Pelicula 107;Drama;Ana Torres;Portugues;2016;136;1;-1
+108;Pelicula 108;Familiar;Ana Torres;Ingles;2021;105;2;-1
+109;Pelicula 109;Comedia;Ana Torres;Ingles;2024;156;3;-1
+110;Pelicula 110;Ciencia ficcion;Ana Torres;Espanol;2003;150;4;-1
+111;Pelicula 111;Accion;Luis Ramirez;Portugues;2010;83;0;-1
+112;Pelicula 112;Drama;Luis Ramirez;Espanol;2013;115;1;-1
+113;Pelicula 113;Familiar;Luis Ramirez;Espanol;2021;108;2;-1
+114;Pelicula 114;Comedia;Luis Ramirez;Espanol;2006;83;3;-1
+115;Pelicula 115;Ciencia ficcion;Luis Ramirez;Ingles;2000;107;4;-1
+116;Pelicula 116;Accion;Luis Ramirez;Espanol;2017;94;0;-1
+117;Pelicula 117;Drama;Luis Ramirez;Portugues;2011;132;1;-1
+118;Pelicula 118;Familiar;Luis Ramirez;Portugues;2018;95;2;-1
+119;Pelicula 119;Comedia;Luis Ramirez;Espanol;2026;133;3;-1
+120;Pelicula 120;Ciencia ficcion;Luis Ramirez;Portugues;2004;114;4;-1
+121;Pelicula 121;Accion;Marta Silva;Espanol;2022;83;0;-1
+122;Pelicula 122;Drama;Marta Silva;Portugues;2013;110;1;-1
+123;Pelicula 123;Familiar;Marta Silva;Espanol;2019;78;2;-1
+124;Pelicula 124;Comedia;Marta Silva;Portugues;2004;133;3;-1
+125;Pelicula 125;Ciencia ficcion;Marta Silva;Portugues;2024;113;4;5
+126;Pelicula 126;Accion;Marta Silva;Ingles;1999;111;0;-1
+127;Pelicula 127;Drama;Marta Silva;Ingles;2023;81;1;-1
+128;Pelicula 128;Familiar;Marta Silva;Portugues;2018;135;2;-1
+129;Pelicula 129;Comedia;Marta Silva;Espanol;2025;107;3;-1
+130;Pelicula 130;Ciencia ficcion;Marta Silva;Espanol;2010;80;4;-1
+131;Pelicula 131;Accion;Carlos Vega;Portugues;2003;114;0;-1
+132;Pelicula 132;Drama;Carlos Vega;Espanol;2015;148;1;-1
+133;Pelicula 133;Familiar;Carlos Vega;Portugues;2018;114;2;-1
+134;Pelicula 134;Comedia;Carlos Vega;Portugues;2022;98;3;-1
+135;Pelicula 135;Ciencia ficcion;Carlos Vega;Portugues;2009;125;4;-1
+136;Pelicula 136;Accion;Carlos Vega;Espanol;2024;140;0;-1
+137;Pelicula 137;Drama;Carlos Vega;Portugues;2016;155;1;-1
+138;Pelicula 138;Familiar;Carlos Vega;Ingles;2016;98;2;-1
+139;Pelicula 139;Comedia;Carlos Vega;Ingles;2006;96;3;-1
+140;Pelicula 140;Ciencia ficcion;Carlos Vega;Portugues;2006;122;4;-1
+141;Pelicula 141;Accion;Elena Paredes;Espanol;2008;105;0;-1
+142;Pelicula 142;Drama;Elena Paredes;Ingles;2015;125;1;-1
+143;Pelicula 143;Familiar;Elena Paredes;Ingles;2003;80;2;-1
+144;Pelicula 144;Comedia;Elena Paredes;Portugues;2021;150;3;-1
+145;Pelicula 145;Ciencia ficcion;Elena Paredes;Espanol;2008;141;4;-1
+146;Pelicula 146;Accion;Elena Paredes;Ingles;2006;102;0;-1
+147;Pelicula 147;Drama;Elena Paredes;Espanol;2026;112;1;-1
+148;Pelicula 148;Familiar;Elena Paredes;Espanol;2000;113;2;-1
+149;Pelicula 149;Comedia;Elena Paredes;Portugues;2001;151;3;-1
+150;Pelicula 150;Ciencia ficcion;Elena Paredes;Portugues;2024;109;4;6
+151;Pelicula 151;Accion;Ana Torres;Espanol;2002;100;0;-1
+152;Pelicula 152;Drama;Ana Torres;Ingles;2005;85;1;-1
+153;Pelicula 153;Familiar;Ana Torres;Portugues;2023;126;2;-1
+154;Pelicula 154;Comedia;Ana Torres;Portugues;2021;118;3;-1
+155;Pelicula 155;Ciencia ficcion;Ana Torres;Ingles;2006;124;4;-1
+156;Pelicula 156;Accion;Ana Torres;Ingles;2009;111;0;-1
+157;Pelicula 157;Drama;Ana Torres;Espanol;2025;147;1;-1
+158;Pelicula 158;Familiar;Ana Torres;Ingles;2025;140;2;-1
+159;Pelicula 159;Comedia;Ana Torres;Ingles;2011;148;3;-1
+160;Pelicula 160;Ciencia ficcion;Ana Torres;Espanol;2009;146;4;-1
+161;Pelicula 161;Accion;Luis Ramirez;Portugues;2011;123;0;-1
+162;Pelicula 162;Drama;Luis Ramirez;Espanol;2002;89;1;-1
+163;Pelicula 163;Familiar;Luis Ramirez;Ingles;2007;96;2;-1
+164;Pelicula 164;Comedia;Luis Ramirez;Espanol;2000;144;3;-1
+165;Pelicula 165;Ciencia ficcion;Luis Ramirez;Ingles;1998;130;4;-1
+166;Pelicula 166;Accion;Luis Ramirez;Portugues;2022;155;0;-1
+167;Pelicula 167;Drama;Luis Ramirez;Espanol;2007;93;1;-1
+168;Pelicula 168;Familiar;Luis Ramirez;Portugues;2021;95;2;-1
+169;Pelicula 169;Comedia;Luis Ramirez;Ingles;2025;132;3;-1
+170;Pelicula 170;Ciencia ficcion;Luis Ramirez;Espanol;2002;94;4;-1
+171;Pelicula 171;Accion;Marta Silva;Ingles;2010;124;0;-1
+172;Pelicula 172;Drama;Marta Silva;Espanol;2008;142;1;-1
+173;Pelicula 173;Familiar;Marta Silva;Portugues;2014;126;2;-1
+174;Pelicula 174;Comedia;Marta Silva;Ingles;2019;137;3;-1
+175;Pelicula 175;Ciencia ficcion;Marta Silva;Ingles;1999;143;4;7
+176;Pelicula 176;Accion;Marta Silva;Ingles;1998;139;0;-1
+177;Pelicula 177;Drama;Marta Silva;Portugues;2019;123;1;-1
+178;Pelicula 178;Familiar;Marta Silva;Espanol;2007;143;2;-1
+179;Pelicula 179;Comedia;Marta Silva;Ingles;2002;78;3;-1
+180;Pelicula 180;Ciencia ficcion;Marta Silva;Portugues;2002;138;4;-1
+181;Pelicula 181;Accion;Carlos Vega;Portugues;2021;98;0;-1
+182;Pelicula 182;Drama;Carlos Vega;Portugues;2020;155;1;-1
+183;Pelicula 183;Familiar;Carlos Vega;Ingles;2013;140;2;-1
+184;Pelicula 184;Comedia;Carlos Vega;Portugues;2002;156;3;-1
+185;Pelicula 185;Ciencia ficcion;Carlos Vega;Portugues;2011;117;4;-1
+186;Pelicula 186;Accion;Carlos Vega;Espanol;2016;143;0;-1
+187;Pelicula 187;Drama;Carlos Vega;Ingles;2001;155;1;-1
+188;Pelicula 188;Familiar;Carlos Vega;Ingles;2022;81;2;-1
+189;Pelicula 189;Comedia;Carlos Vega;Ingles;2022;107;3;-1
+190;Pelicula 190;Ciencia ficcion;Carlos Vega;Espanol;2020;83;4;-1
+191;Pelicula 191;Accion;Elena Paredes;Ingles;2021;119;0;-1
+192;Pelicula 192;Drama;Elena Paredes;Portugues;2013;115;1;-1
+193;Pelicula 193;Familiar;Elena Paredes;Ingles;2007;86;2;-1
+194;Pelicula 194;Comedia;Elena Paredes;Portugues;2010;93;3;-1
+195;Pelicula 195;Ciencia ficcion;Elena Paredes;Portugues;2023;117;4;-1
+196;Pelicula 196;Accion;Elena Paredes;Ingles;2004;89;0;-1
+197;Pelicula 197;Drama;Elena Paredes;Portugues;1998;120;1;-1
+198;Pelicula 198;Familiar;Elena Paredes;Ingles;2024;139;2;-1
+199;Pelicula 199;Comedia;Elena Paredes;Espanol;2010;100;3;-1
+200;Pelicula 200;Ciencia ficcion;Elena Paredes;Espanol;2021;140;4;8
+201;Pelicula 201;Accion;Ana Torres;Portugues;2017;151;0;-1
+202;Pelicula 202;Drama;Ana Torres;Ingles;2005;97;1;-1
+203;Pelicula 203;Familiar;Ana Torres;Portugues;2006;117;2;-1
+204;Pelicula 204;Comedia;Ana Torres;Portugues;2023;98;3;-1
+205;Pelicula 205;Ciencia ficcion;Ana Torres;Espanol;2002;137;4;-1
+206;Pelicula 206;Accion;Ana Torres;Espanol;2009;103;0;-1
+207;Pelicula 207;Drama;Ana Torres;Portugues;2021;109;1;-1
+208;Pelicula 208;Familiar;Ana Torres;Ingles;2022;124;2;-1
+209;Pelicula 209;Comedia;Ana Torres;Ingles;2010;130;3;-1
+210;Pelicula 210;Ciencia ficcion;Ana Torres;Espanol;2010;90;4;-1
+211;Pelicula 211;Accion;Luis Ramirez;Portugues;2026;114;0;-1
+212;Pelicula 212;Drama;Luis Ramirez;Ingles;2013;102;1;-1
+213;Pelicula 213;Familiar;Luis Ramirez;Espanol;2006;82;2;-1
+214;Pelicula 214;Comedia;Luis Ramirez;Espanol;2018;134;3;-1
+215;Pelicula 215;Ciencia ficcion;Luis Ramirez;Portugues;2001;153;4;-1
+216;Pelicula 216;Accion;Luis Ramirez;Portugues;2004;82;0;-1
+217;Pelicula 217;Drama;Luis Ramirez;Ingles;2016;99;1;-1
+218;Pelicula 218;Familiar;Luis Ramirez;Espanol;2025;135;2;-1
+219;Pelicula 219;Comedia;Luis Ramirez;Espanol;2015;134;3;-1
+220;Pelicula 220;Ciencia ficcion;Luis Ramirez;Ingles;2025;89;4;-1
+221;Pelicula 221;Accion;Marta Silva;Ingles;2015;103;0;-1
+222;Pelicula 222;Drama;Marta Silva;Portugues;2010;82;1;-1
+223;Pelicula 223;Familiar;Marta Silva;Ingles;2015;101;2;-1
+224;Pelicula 224;Comedia;Marta Silva;Ingles;2003;88;3;-1
+225;Pelicula 225;Ciencia ficcion;Marta Silva;Ingles;2011;151;4;9
+226;Pelicula 226;Accion;Marta Silva;Ingles;2012;155;0;-1
+227;Pelicula 227;Drama;Marta Silva;Espanol;2023;110;1;-1
+228;Pelicula 228;Familiar;Marta Silva;Espanol;2016;106;2;-1
+229;Pelicula 229;Comedia;Marta Silva;Espanol;2020;111;3;-1
+230;Pelicula 230;Ciencia ficcion;Marta Silva;Portugues;2002;140;4;-1
+231;Pelicula 231;Accion;Carlos Vega;Espanol;2008;126;0;-1
+232;Pelicula 232;Drama;Carlos Vega;Espanol;1999;111;1;-1
+233;Pelicula 233;Familiar;Carlos Vega;Espanol;2006;127;2;-1
+234;Pelicula 234;Comedia;Carlos Vega;Espanol;2026;103;3;-1
+235;Pelicula 235;Ciencia ficcion;Carlos Vega;Espanol;2008;105;4;-1
+236;Pelicula 236;Accion;Carlos Vega;Ingles;2009;97;0;-1
+237;Pelicula 237;Drama;Carlos Vega;Ingles;2022;149;1;-1
+238;Pelicula 238;Familiar;Carlos Vega;Espanol;2010;113;2;-1
+239;Pelicula 239;Comedia;Carlos Vega;Espanol;2024;132;3;-1
+240;Pelicula 240;Ciencia ficcion;Carlos Vega;Ingles;2003;87;4;-1
+241;Pelicula 241;Accion;Elena Paredes;Ingles;2001;125;0;-1
+242;Pelicula 242;Drama;Elena Paredes;Espanol;2011;133;1;-1
+243;Pelicula 243;Familiar;Elena Paredes;Ingles;2006;118;2;-1
+244;Pelicula 244;Comedia;Elena Paredes;Espanol;2015;95;3;-1
+245;Pelicula 245;Ciencia ficcion;Elena Paredes;Portugues;2008;97;4;-1
+246;Pelicula 246;Accion;Elena Paredes;Ingles;2013;105;0;-1
+247;Pelicula 247;Drama;Elena Paredes;Portugues;2010;135;1;-1
+248;Pelicula 248;Familiar;Elena Paredes;Ingles;2013;101;2;-1
+249;Pelicula 249;Comedia;Elena Paredes;Espanol;2018;100;3;-1
+250;Pelicula 250;Ciencia ficcion;Elena Paredes;Portugues;2020;136;4;10
+251;Pelicula 251;Accion;Ana Torres;Ingles;2023;153;0;-1
+252;Pelicula 252;Drama;Ana Torres;Ingles;2000;98;1;-1
+253;Pelicula 253;Familiar;Ana Torres;Espanol;2013;114;2;-1
+254;Pelicula 254;Comedia;Ana Torres;Ingles;2004;131;3;-1
+255;Pelicula 255;Ciencia ficcion;Ana Torres;Espanol;2018;107;4;-1
+256;Pelicula 256;Accion;Ana Torres;Ingles;2011;123;0;-1
+257;Pelicula 257;Drama;Ana Torres;Espanol;2009;91;1;-1
+258;Pelicula 258;Familiar;Ana Torres;Espanol;2022;93;2;-1
+259;Pelicula 259;Comedia;Ana Torres;Espanol;2013;118;3;-1
+260;Pelicula 260;Ciencia ficcion;Ana Torres;Ingles;2019;95;4;-1
+261;Pelicula 261;Accion;Luis Ramirez;Espanol;2017;85;0;-1
+262;Pelicula 262;Drama;Luis Ramirez;Portugues;2004;139;1;-1
+263;Pelicula 263;Familiar;Luis Ramirez;Portugues;2016;87;2;-1
+264;Pelicula 264;Comedia;Luis Ramirez;Ingles;2019;148;3;-1
+265;Pelicula 265;Ciencia ficcion;Luis Ramirez;Portugues;2009;121;4;-1
+266;Pelicula 266;Accion;Luis Ramirez;Portugues;2017;93;0;-1
+267;Pelicula 267;Drama;Luis Ramirez;Ingles;2016;131;1;-1
+268;Pelicula 268;Familiar;Luis Ramirez;Portugues;2011;103;2;-1
+269;Pelicula 269;Comedia;Luis Ramirez;Espanol;1998;125;3;-1
+270;Pelicula 270;Ciencia ficcion;Luis Ramirez;Espanol;2005;101;4;-1
+271;Pelicula 271;Accion;Marta Silva;Portugues;2006;80;0;-1
+272;Pelicula 272;Drama;Marta Silva;Espanol;2018;102;1;-1
+273;Pelicula 273;Familiar;Marta Silva;Portugues;2001;88;2;-1
+274;Pelicula 274;Comedia;Marta Silva;Espanol;2004;106;3;-1
+275;Pelicula 275;Ciencia ficcion;Marta Silva;Espanol;2009;136;4;11
+276;Pelicula 276;Accion;Marta Silva;Ingles;2023;100;0;-1
+277;Pelicula 277;Drama;Marta Silva;Espanol;2005;92;1;-1
+278;Pelicula 278;Familiar;Marta Silva;Ingles;2009;112;2;-1
+279;Pelicula 279;Comedia;Marta Silva;Espanol;2003;81;3;-1
+280;Pelicula 280;Ciencia ficcion;Marta Silva;Ingles;2001;111;4;-1
+281;Pelicula 281;Accion;Carlos Vega;Ingles;2012;149;0;-1
+282;Pelicula 282;Drama;Carlos Vega;Ingles;2020;142;1;-1
+283;Pelicula 283;Familiar;Carlos Vega;Ingles;2008;97;2;-1
+284;Pelicula 284;Comedia;Carlos Vega;Ingles;1998;105;3;-1
+285;Pelicula 285;Ciencia ficcion;Carlos Vega;Portugues;2019;119;4;-1
+286;Pelicula 286;Accion;Carlos Vega;Espanol;2003;132;0;-1
+287;Pelicula 287;Drama;Carlos Vega;Portugues;2022;150;1;-1
+288;Pelicula 288;Familiar;Carlos Vega;Espanol;2013;121;2;-1
+289;Pelicula 289;Comedia;Carlos Vega;Ingles;2006;93;3;-1
+290;Pelicula 290;Ciencia ficcion;Carlos Vega;Portugues;2021;144;4;-1
+291;Pelicula 291;Accion;Elena Paredes;Ingles;2007;121;0;-1
+292;Pelicula 292;Drama;Elena Paredes;Ingles;2013;149;1;-1
+293;Pelicula 293;Familiar;Elena Paredes;Ingles;2006;85;2;-1
+294;Pelicula 294;Comedia;Elena Paredes;Espanol;2002;149;3;-1
+295;Pelicula 295;Ciencia ficcion;Elena Paredes;Ingles;2006;90;4;-1
+296;Pelicula 296;Accion;Elena Paredes;Portugues;1998;103;0;-1
+297;Pelicula 297;Drama;Elena Paredes;Portugues;2025;96;1;-1
+298;Pelicula 298;Familiar;Elena Paredes;Portugues;2011;79;2;-1
+299;Pelicula 299;Comedia;Elena Paredes;Portugues;2016;79;3;-1
+300;Pelicula 300;Ciencia ficcion;Elena Paredes;Portugues;2013;129;4;12
+301;Pelicula 301;Accion;Ana Torres;Ingles;1998;127;0;-1
+302;Pelicula 302;Drama;Ana Torres;Espanol;2005;94;1;-1
+303;Pelicula 303;Familiar;Ana Torres;Portugues;2024;95;2;-1
+304;Pelicula 304;Comedia;Ana Torres;Espanol;2025;86;3;-1
+305;Pelicula 305;Ciencia ficcion;Ana Torres;Espanol;2022;80;4;-1
+306;Pelicula 306;Accion;Ana Torres;Portugues;2013;118;0;-1
+307;Pelicula 307;Drama;Ana Torres;Ingles;2011;83;1;-1
+308;Pelicula 308;Familiar;Ana Torres;Espanol;2002;142;2;-1
+309;Pelicula 309;Comedia;Ana Torres;Espanol;2011;96;3;-1
+310;Pelicula 310;Ciencia ficcion;Ana Torres;Ingles;2008;135;4;-1
+311;Pelicula 311;Accion;Luis Ramirez;Portugues;1999;117;0;-1
+312;Pelicula 312;Drama;Luis Ramirez;Ingles;2006;126;1;-1
+313;Pelicula 313;Familiar;Luis Ramirez;Ingles;2016;130;2;-1
+314;Pelicula 314;Comedia;Luis Ramirez;Espanol;1998;86;3;-1
+315;Pelicula 315;Ciencia ficcion;Luis Ramirez;Portugues;2021;104;4;-1
+316;Pelicula 316;Accion;Luis Ramirez;Portugues;2024;89;0;-1
+317;Pelicula 317;Drama;Luis Ramirez;Ingles;2007;148;1;-1
+318;Pelicula 318;Familiar;Luis Ramirez;Portugues;2007;112;2;-1
+319;Pelicula 319;Comedia;Luis Ramirez;Portugues;2012;143;3;-1
+320;Pelicula 320;Ciencia ficcion;Luis Ramirez;Portugues;2014;78;4;-1
+321;Pelicula 321;Accion;Marta Silva;Espanol;2020;122;0;-1
+322;Pelicula 322;Drama;Marta Silva;Espanol;1998;96;1;-1
+323;Pelicula 323;Familiar;Marta Silva;Ingles;2007;147;2;-1
+324;Pelicula 324;Comedia;Marta Silva;Espanol;2020;88;3;-1
+325;Pelicula 325;Ciencia ficcion;Marta Silva;Ingles;2002;155;4;13
+326;Pelicula 326;Accion;Marta Silva;Ingles;2023;116;0;-1
+327;Pelicula 327;Drama;Marta Silva;Ingles;2013;148;1;-1
+328;Pelicula 328;Familiar;Marta Silva;Portugues;2015;148;2;-1
+329;Pelicula 329;Comedia;Marta Silva;Portugues;2005;129;3;-1
+330;Pelicula 330;Ciencia ficcion;Marta Silva;Ingles;2025;153;4;-1
+331;Pelicula 331;Accion;Carlos Vega;Ingles;2008;121;0;-1
+332;Pelicula 332;Drama;Carlos Vega;Ingles;2024;90;1;-1
+333;Pelicula 333;Familiar;Carlos Vega;Portugues;2012;86;2;-1
+334;Pelicula 334;Comedia;Carlos Vega;Espanol;2006;152;3;-1
+335;Pelicula 335;Ciencia ficcion;Carlos Vega;Espanol;2003;139;4;-1
+336;Pelicula 336;Accion;Carlos Vega;Espanol;2015;99;0;-1
+337;Pelicula 337;Drama;Carlos Vega;Portugues;2008;145;1;-1
+338;Pelicula 338;Familiar;Carlos Vega;Ingles;2014;100;2;-1
+339;Pelicula 339;Comedia;Carlos Vega;Portugues;2020;116;3;-1
+340;Pelicula 340;Ciencia ficcion;Carlos Vega;Espanol;2021;155;4;-1
+341;Pelicula 341;Accion;Elena Paredes;Espanol;2005;119;0;-1
+342;Pelicula 342;Drama;Elena Paredes;Espanol;2025;122;1;-1
+343;Pelicula 343;Familiar;Elena Paredes;Portugues;2009;109;2;-1
+344;Pelicula 344;Comedia;Elena Paredes;Espanol;2003;124;3;-1
+345;Pelicula 345;Ciencia ficcion;Elena Paredes;Espanol;2019;134;4;-1
+346;Pelicula 346;Accion;Elena Paredes;Espanol;2018;140;0;-1
+347;Pelicula 347;Drama;Elena Paredes;Ingles;2003;93;1;-1
+348;Pelicula 348;Familiar;Elena Paredes;Ingles;2021;143;2;-1
+349;Pelicula 349;Comedia;Elena Paredes;Espanol;2002;132;3;-1
+350;Pelicula 350;Ciencia ficcion;Elena Paredes;Espanol;2013;100;4;14
+351;Pelicula 351;Accion;Ana Torres;Ingles;2021;101;0;-1
+352;Pelicula 352;Drama;Ana Torres;Espanol;2018;86;1;-1
+353;Pelicula 353;Familiar;Ana Torres;Espanol;2000;109;2;-1
+354;Pelicula 354;Comedia;Ana Torres;Portugues;2026;152;3;-1
+355;Pelicula 355;Ciencia ficcion;Ana Torres;Ingles;2014;145;4;-1
+356;Pelicula 356;Accion;Ana Torres;Espanol;2021;131;0;-1
+357;Pelicula 357;Drama;Ana Torres;Ingles;2002;115;1;-1
+358;Pelicula 358;Familiar;Ana Torres;Espanol;2011;102;2;-1
+359;Pelicula 359;Comedia;Ana Torres;Portugues;2011;97;3;-1
+360;Pelicula 360;Ciencia ficcion;Ana Torres;Espanol;2013;87;4;-1
+361;Pelicula 361;Accion;Luis Ramirez;Ingles;2002;151;0;-1
+362;Pelicula 362;Drama;Luis Ramirez;Ingles;2018;102;1;-1
+363;Pelicula 363;Familiar;Luis Ramirez;Ingles;2025;110;2;-1
+364;Pelicula 364;Comedia;Luis Ramirez;Portugues;2022;143;3;-1
+365;Pelicula 365;Ciencia ficcion;Luis Ramirez;Espanol;2002;126;4;-1
+366;Pelicula 366;Accion;Luis Ramirez;Ingles;2000;128;0;-1
+367;Pelicula 367;Drama;Luis Ramirez;Espanol;2005;97;1;-1
+368;Pelicula 368;Familiar;Luis Ramirez;Portugues;1999;89;2;-1
+369;Pelicula 369;Comedia;Luis Ramirez;Ingles;2025;150;3;-1
+370;Pelicula 370;Ciencia ficcion;Luis Ramirez;Ingles;2014;145;4;-1
+371;Pelicula 371;Accion;Marta Silva;Espanol;2011;149;0;-1
+372;Pelicula 372;Drama;Marta Silva;Espanol;2019;119;1;-1
+373;Pelicula 373;Familiar;Marta Silva;Portugues;2025;78;2;-1
+374;Pelicula 374;Comedia;Marta Silva;Ingles;2018;102;3;-1
+375;Pelicula 375;Ciencia ficcion;Marta Silva;Espanol;2007;150;4;15
+376;Pelicula 376;Accion;Marta Silva;Espanol;2013;118;0;-1
+377;Pelicula 377;Drama;Marta Silva;Espanol;1998;125;1;-1
+378;Pelicula 378;Familiar;Marta Silva;Portugues;2019;124;2;-1
+379;Pelicula 379;Comedia;Marta Silva;Ingles;2011;105;3;-1
+380;Pelicula 380;Ciencia ficcion;Marta Silva;Espanol;2001;102;4;-1
+381;Pelicula 381;Accion;Carlos Vega;Portugues;2002;99;0;-1
+382;Pelicula 382;Drama;Carlos Vega;Portugues;2009;122;1;-1
+383;Pelicula 383;Familiar;Carlos Vega;Portugues;2018;146;2;-1
+384;Pelicula 384;Comedia;Carlos Vega;Portugues;2002;141;3;-1
+385;Pelicula 385;Ciencia ficcion;Carlos Vega;Ingles;2000;115;4;-1
+386;Pelicula 386;Accion;Carlos Vega;Ingles;1998;133;0;-1
+387;Pelicula 387;Drama;Carlos Vega;Portugues;2024;157;1;-1
+388;Pelicula 388;Familiar;Carlos Vega;Portugues;2022;114;2;-1
+389;Pelicula 389;Comedia;Carlos Vega;Espanol;2000;105;3;-1
+390;Pelicula 390;Ciencia ficcion;Carlos Vega;Ingles;1999;86;4;-1
+391;Pelicula 391;Accion;Elena Paredes;Espanol;2008;125;0;-1
+392;Pelicula 392;Drama;Elena Paredes;Ingles;2026;91;1;-1
+393;Pelicula 393;Familiar;Elena Paredes;Ingles;2000;79;2;-1
+394;Pelicula 394;Comedia;Elena Paredes;Ingles;2009;147;3;-1
+395;Pelicula 395;Ciencia ficcion;Elena Paredes;Ingles;2005;105;4;-1
+396;Pelicula 396;Accion;Elena Paredes;Ingles;2007;107;0;-1
+397;Pelicula 397;Drama;Elena Paredes;Espanol;2015;146;1;-1
+398;Pelicula 398;Familiar;Elena Paredes;Portugues;2010;128;2;-1
+399;Pelicula 399;Comedia;Elena Paredes;Ingles;2017;93;3;-1
+400;Pelicula 400;Ciencia ficcion;Elena Paredes;Espanol;2008;132;4;16
+401;Pelicula 401;Accion;Ana Torres;Ingles;2022;140;0;-1
+402;Pelicula 402;Drama;Ana Torres;Portugues;2007;153;1;-1
+403;Pelicula 403;Familiar;Ana Torres;Portugues;2024;116;2;-1
+404;Pelicula 404;Comedia;Ana Torres;Espanol;2026;141;3;-1
+405;Pelicula 405;Ciencia ficcion;Ana Torres;Espanol;2021;98;4;-1
+406;Pelicula 406;Accion;Ana Torres;Ingles;2001;117;0;-1
+407;Pelicula 407;Drama;Ana Torres;Espanol;1998;155;1;-1
+408;Pelicula 408;Familiar;Ana Torres;Espanol;2012;120;2;-1
+409;Pelicula 409;Comedia;Ana Torres;Portugues;2004;133;3;-1
+410;Pelicula 410;Ciencia ficcion;Ana Torres;Portugues;2006;113;4;-1
+411;Pelicula 411;Accion;Luis Ramirez;Espanol;2017;122;0;-1
+412;Pelicula 412;Drama;Luis Ramirez;Espanol;1998;90;1;-1
+413;Pelicula 413;Familiar;Luis Ramirez;Ingles;2003;92;2;-1
+414;Pelicula 414;Comedia;Luis Ramirez;Ingles;2024;95;3;-1
+415;Pelicula 415;Ciencia ficcion;Luis Ramirez;Espanol;2019;148;4;-1
+416;Pelicula 416;Accion;Luis Ramirez;Ingles;2023;111;0;-1
+417;Pelicula 417;Drama;Luis Ramirez;Espanol;2022;152;1;-1
+418;Pelicula 418;Familiar;Luis Ramirez;Ingles;2017;114;2;-1
+419;Pelicula 419;Comedia;Luis Ramirez;Espanol;2010;134;3;-1
+420;Pelicula 420;Ciencia ficcion;Luis Ramirez;Portugues;1999;113;4;-1
+421;Pelicula 421;Accion;Marta Silva;Espanol;2010;153;0;-1
+422;Pelicula 422;Drama;Marta Silva;Ingles;2020;129;1;-1
+423;Pelicula 423;Familiar;Marta Silva;Ingles;2001;116;2;-1
+424;Pelicula 424;Comedia;Marta Silva;Portugues;1999;126;3;-1
+425;Pelicula 425;Ciencia ficcion;Marta Silva;Ingles;2008;85;4;17
+426;Pelicula 426;Accion;Marta Silva;Ingles;2010;92;0;-1
+427;Pelicula 427;Drama;Marta Silva;Espanol;2013;102;1;-1
+428;Pelicula 428;Familiar;Marta Silva;Ingles;2002;123;2;-1
+429;Pelicula 429;Comedia;Marta Silva;Ingles;2013;144;3;-1
+430;Pelicula 430;Ciencia ficcion;Marta Silva;Ingles;2013;118;4;-1
+431;Pelicula 431;Accion;Carlos Vega;Ingles;2015;138;0;-1
+432;Pelicula 432;Drama;Carlos Vega;Espanol;2000;80;1;-1
+433;Pelicula 433;Familiar;Carlos Vega;Espanol;2013;110;2;-1
+434;Pelicula 434;Comedia;Carlos Vega;Ingles;2021;135;3;-1
+435;Pelicula 435;Ciencia ficcion;Carlos Vega;Portugues;2011;157;4;-1
+436;Pelicula 436;Accion;Carlos Vega;Espanol;2005;121;0;-1
+437;Pelicula 437;Drama;Carlos Vega;Espanol;2016;109;1;-1
+438;Pelicula 438;Familiar;Carlos Vega;Espanol;2017;85;2;-1
+439;Pelicula 439;Comedia;Carlos Vega;Ingles;2005;122;3;-1
+440;Pelicula 440;Ciencia ficcion;Carlos Vega;Ingles;1998;126;4;-1
+441;Pelicula 441;Accion;Elena Paredes;Ingles;2024;135;0;-1
+442;Pelicula 442;Drama;Elena Paredes;Portugues;1998;152;1;-1
+443;Pelicula 443;Familiar;Elena Paredes;Espanol;2025;107;2;-1
+444;Pelicula 444;Comedia;Elena Paredes;Portugues;2021;136;3;-1
+445;Pelicula 445;Ciencia ficcion;Elena Paredes;Espanol;2004;109;4;-1
+446;Pelicula 446;Accion;Elena Paredes;Espanol;2000;96;0;-1
+447;Pelicula 447;Drama;Elena Paredes;Portugues;2022;117;1;-1
+448;Pelicula 448;Familiar;Elena Paredes;Ingles;2008;104;2;-1
+449;Pelicula 449;Comedia;Elena Paredes;Portugues;2010;151;3;-1
+450;Pelicula 450;Ciencia ficcion;Elena Paredes;Ingles;2020;124;4;18
+451;Pelicula 451;Accion;Ana Torres;Portugues;1999;149;0;-1
+452;Pelicula 452;Drama;Ana Torres;Portugues;2007;157;1;-1
+453;Pelicula 453;Familiar;Ana Torres;Portugues;2018;111;2;-1
+454;Pelicula 454;Comedia;Ana Torres;Ingles;2003;145;3;-1
+455;Pelicula 455;Ciencia ficcion;Ana Torres;Espanol;2007;129;4;-1
+456;Pelicula 456;Accion;Ana Torres;Ingles;2011;122;0;-1
+457;Pelicula 457;Drama;Ana Torres;Ingles;2015;100;1;-1
+458;Pelicula 458;Familiar;Ana Torres;Ingles;2015;140;2;-1
+459;Pelicula 459;Comedia;Ana Torres;Ingles;2019;114;3;-1
+460;Pelicula 460;Ciencia ficcion;Ana Torres;Ingles;1998;90;4;-1
+461;Pelicula 461;Accion;Luis Ramirez;Ingles;2001;131;0;-1
+462;Pelicula 462;Drama;Luis Ramirez;Portugues;2018;124;1;-1
+463;Pelicula 463;Familiar;Luis Ramirez;Portugues;2010;134;2;-1
+464;Pelicula 464;Comedia;Luis Ramirez;Espanol;2001;137;3;-1
+465;Pelicula 465;Ciencia ficcion;Luis Ramirez;Portugues;2013;89;4;-1
+466;Pelicula 466;Accion;Luis Ramirez;Portugues;2005;104;0;-1
+467;Pelicula 467;Drama;Luis Ramirez;Espanol;2024;90;1;-1
+468;Pelicula 468;Familiar;Luis Ramirez;Portugues;2026;88;2;-1
+469;Pelicula 469;Comedia;Luis Ramirez;Ingles;2020;109;3;-1
+470;Pelicula 470;Ciencia ficcion;Luis Ramirez;Portugues;2008;113;4;-1
+471;Pelicula 471;Accion;Marta Silva;Espanol;2020;109;0;-1
+472;Pelicula 472;Drama;Marta Silva;Ingles;2010;84;1;-1
+473;Pelicula 473;Familiar;Marta Silva;Espanol;2021;114;2;-1
+474;Pelicula 474;Comedia;Marta Silva;Portugues;2024;125;3;-1
+475;Pelicula 475;Ciencia ficcion;Marta Silva;Espanol;2001;120;4;19
+476;Pelicula 476;Accion;Marta Silva;Portugues;2024;107;0;-1
+477;Pelicula 477;Drama;Marta Silva;Espanol;2010;113;1;-1
+478;Pelicula 478;Familiar;Marta Silva;Portugues;2024;136;2;-1
+479;Pelicula 479;Comedia;Marta Silva;Ingles;2010;145;3;-1
+480;Pelicula 480;Ciencia ficcion;Marta Silva;Espanol;2003;148;4;-1
+481;Pelicula 481;Accion;Carlos Vega;Espanol;2004;156;0;-1
+482;Pelicula 482;Drama;Carlos Vega;Espanol;1998;143;1;-1
+483;Pelicula 483;Familiar;Carlos Vega;Espanol;2000;88;2;-1
+484;Pelicula 484;Comedia;Carlos Vega;Portugues;2021;146;3;-1
+485;Pelicula 485;Ciencia ficcion;Carlos Vega;Portugues;2022;135;4;-1
+486;Pelicula 486;Accion;Carlos Vega;Espanol;2021;99;0;-1
+487;Pelicula 487;Drama;Carlos Vega;Espanol;2005;81;1;-1
+488;Pelicula 488;Familiar;Carlos Vega;Ingles;2020;108;2;-1
+489;Pelicula 489;Comedia;Carlos Vega;Portugues;2002;104;3;-1
+490;Pelicula 490;Ciencia ficcion;Carlos Vega;Portugues;2016;96;4;-1
+491;Pelicula 491;Accion;Elena Paredes;Espanol;2002;120;0;-1
+492;Pelicula 492;Drama;Elena Paredes;Espanol;2013;132;1;-1
+493;Pelicula 493;Familiar;Elena Paredes;Ingles;2013;103;2;-1
+494;Pelicula 494;Comedia;Elena Paredes;Portugues;2020;80;3;-1
+495;Pelicula 495;Ciencia ficcion;Elena Paredes;Espanol;2017;91;4;-1
+496;Pelicula 496;Accion;Elena Paredes;Ingles;2013;122;0;-1
+497;Pelicula 497;Drama;Elena Paredes;Portugues;2018;88;1;-1
+498;Pelicula 498;Familiar;Elena Paredes;Espanol;1999;104;2;-1
+499;Pelicula 499;Comedia;Elena Paredes;Espanol;2020;137;3;-1
+500;Pelicula 500;Ciencia ficcion;Elena Paredes;Portugues;2017;85;4;20

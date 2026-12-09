@@ -1,0 +1,8 @@
+out/
+*.class
+.idea/
+.vscode/
+*.log
+target/
+data/
+TMDB_movie_dataset_v11.csv
