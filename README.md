@@ -1,83 +1,92 @@
 # StreamFlix
 
-Recomendador de películas con Java 17 y SQLite. Importa
-`TMDB_movie_dataset_v11.csv`, consulta películas por género e idioma, muestra
-sus pósteres y registra las fichas abiertas para crear un Top 10 de vistas.
+StreamFlix es un recomendador académico de películas con dos formas de uso:
 
-## Ejecutar localmente en Windows
+- **GitHub Pages:** demostración estática, gratuita y pública con un catálogo
+  original de 31 películas ficticias. No requiere servidor ni base de datos.
+- **Java local:** aplicación con API y SQLite que puede importar el CSV TMDB
+  disponible en tu computador.
 
-Desde la raíz del proyecto, abre PowerShell:
+## Publicar la demostración gratuita en GitHub Pages
+
+El workflow de GitHub Actions en `.github/workflows/pages.yml` publica la
+carpeta `portal/` cada vez que se actualiza la rama `main`.
+
+1. En GitHub, abre **Settings → Pages** del repositorio.
+2. En **Build and deployment**, selecciona **GitHub Actions** como fuente.
+3. Sube los cambios a `main` o ejecuta manualmente **Deploy StreamFlix to
+   GitHub Pages** desde la pestaña **Actions**.
+4. Cuando termine el workflow, abre la URL que aparece en **Settings → Pages**
+   o en el despliegue de Actions.
+
+Pages solo sirve HTML, CSS, JavaScript y JSON; no ejecuta Java ni SQLite. Por
+eso esta publicación usa datos de demostración, no el CSV TMDB. El catálogo de
+muestra es público, pero el contador de vistas se guarda en `localStorage` del
+navegador de cada visitante y no se comparte ni sincroniza entre personas o
+dispositivos. El visitante puede borrar su historial en **Más vistas**.
+
+Para probar la versión estática en el computador, desde la raíz del proyecto
+ejecuta:
+
+```powershell
+python -m http.server 8000 --directory portal
+```
+
+Abre <http://localhost:8000/?static=1>. Usa un servidor local en lugar de abrir
+el HTML directamente como archivo, porque el navegador debe poder cargar el
+catálogo JSON.
+
+## Ejecutar el backend Java local
+
+Necesitas Java 17 o superior. Desde PowerShell, en la raíz del proyecto:
 
 ```powershell
 .\mvnw.cmd clean verify
 java -jar target\streamflix-1.0.0.jar
 ```
 
-La primera ejecución importa el CSV a `data\streamflix.db`; con el dataset
-completo puede tardar varios minutos. Abre <http://127.0.0.1:4173>. En los
-siguientes inicios se reutiliza la importación si el tamaño y la fecha del CSV
-no han cambiado.
+Abre <http://127.0.0.1:4173>. El backend busca
+`TMDB_movie_dataset_v11.csv` en la raíz y crea la base en
+`data\streamflix.db`. El CSV y la base de datos están excluidos de Git.
+La primera importación puede tardar varios minutos.
 
 Si el CSV está en otra ruta, configura `STREAMFLIX_CSV_PATH`. También puedes
-cambiar `STREAMFLIX_DB_PATH` y `PORT`.
+cambiar `STREAMFLIX_DB_PATH` y `PORT`. Si el CSV no está disponible, el
+servidor inicia igualmente y la interfaz indica que el catálogo está pendiente.
+Las vistas del backend se guardan en SQLite y son compartidas por quienes usan
+esa misma instalación.
 
-## Desplegar en Render
+## Render (opcional)
 
-El proyecto incluye un `Dockerfile` y un Blueprint en `render.yaml`. El Blueprint
-crea un servicio Docker de pago y un disco persistente de 2 GB montado en
-`/var/data`. El CSV y SQLite viven en ese disco; el CSV grande no se incluye en
-Git ni en la imagen Docker.
-
-1. Confirma los cambios y sube el proyecto a un repositorio remoto **sin** el
-   archivo `TMDB_movie_dataset_v11.csv`. El archivo ahora está excluido por
-   `.gitignore` y `.dockerignore`.
-2. En Render, crea un Blueprint y selecciona el repositorio. Revisa el plan y
-   los costos del servicio y del disco antes de confirmar el despliegue.
-3. En el primer despliegue, StreamFlix inicia y muestra que el CSV está
-   pendiente. Configura SSH para el servicio siguiendo la
-   [guía de Render](https://render.com/docs/ssh).
-4. Desde PowerShell, copia el CSV al disco persistente usando el host y usuario
-   SSH que Render muestra para tu servicio:
-
-   ```powershell
-   scp -s .\TMDB_movie_dataset_v11.csv SERVICE@ssh.REGION.render.com:/var/data/TMDB_movie_dataset_v11.csv
-   ```
-
-5. Reinicia el servicio desde Render. StreamFlix importará el dataset en
-   `/var/data/streamflix.db`; revisa el progreso en los logs. Cuando termine,
-   abre el dominio `onrender.com` del servicio.
-
-El servidor escucha en `0.0.0.0` y usa el puerto `PORT` que Render proporciona.
-El endpoint `/api/status` se configura como chequeo de salud. La importación se
-ejecuta solo cuando el CSV está disponible; si falta, el sitio sigue levantado
-y muestra cómo completar la carga.
-
-El plan Free no conserva los archivos locales al suspender o reiniciar el
-servicio. Para mantener el catálogo y las vistas, usa el servicio con disco
-persistente configurado en `render.yaml`.
+El proyecto conserva `Dockerfile` y `render.yaml` para un despliegue con
+almacenamiento persistente. Render Free no conserva de forma fiable la base
+SQLite al reiniciar o suspender el servicio; el servicio y el disco persistente
+pueden generar cargos. No despliegues allí si necesitas una opción sin costo.
+El CSV grande no debe subirse al repositorio ni incluirse en la imagen Docker.
 
 ## Funcionalidades
 
 - Recomendaciones por perfil, género, idioma y popularidad.
-- El perfil Familiar solo muestra películas etiquetadas como Family y excluye
+- El perfil Familiar solo incluye películas con género familiar y excluye
   registros marcados como adultos.
-- Pósteres, sinopsis, fecha, calificación, votos y duración cuando están
-  disponibles en el dataset.
-- Sección con las 10 películas más vistas; una vista se registra al abrir una
-  ficha.
-- Catálogo, estado de importación y vistas persistidos en SQLite.
+- Afiches ilustrados localmente para la demo; el backend puede mostrar los
+  pósteres disponibles en el CSV.
+- Fichas con detalles y un Top 10 de películas vistas.
+- En Pages, las vistas son locales al navegador; en Java, se almacenan en
+  SQLite.
 - Los datos sintéticos del proyecto académico permanecen en `output/`.
 
-Los datos del catálogo provienen de TMDB; este producto no está respaldado ni
-certificado por TMDB.
+Los registros incluidos en `portal/data/catalog.json` son ficticios y se
+crearon para la demostración; no son información de TMDB. El CSV TMDB debe
+obtenerse y utilizarse de acuerdo con sus condiciones y licencias. StreamFlix
+no está respaldado ni certificado por TMDB.
 
 ## Estructura
 
-- `src/streamflix`: implementación Java, importador CSV y API local.
-- `portal`: interfaz web interactiva.
+- `src/streamflix`: servidor Java, importador CSV y API.
+- `portal`: interfaz compartida con modos Java y GitHub Pages.
+- `portal/data/catalog.json`: catálogo ficticio de la demostración estática.
 - `TMDB_movie_dataset_v11.csv`: dataset local, no incluido en Git.
-- `data/streamflix.db`: base SQLite local; en Render se guarda en `/var/data`.
-- `output/fase1`: datos sintéticos exportados.
-- `output/fase4`, `output/fase6`, `output/fase7`: resultados y diagramas del
-  proyecto académico.
+- `data/streamflix.db`: base SQLite local, no incluida en Git.
+- `output/`: datos y resultados sintéticos del proyecto académico.
 - `INFORME_STREAMFLIX.md`: informe académico.

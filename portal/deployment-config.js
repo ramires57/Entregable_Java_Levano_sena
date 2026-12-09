@@ -1,0 +1,1 @@
+window.STREAMFLIX_STATIC_MODE = false;

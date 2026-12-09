@@ -3,6 +3,8 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="StreamFlix: demostración estática de un recomendador de películas.">
+    <meta name="theme-color" content="#0b0d12">
     <title>StreamFlix | Centro de demostración</title>
     <link rel="stylesheet" href="styles.css">
 </head>
@@ -23,7 +25,7 @@
         </nav>
         <div class="sidebar-status">
             <span class="status-dot"></span>
-            Sistema de demostración activo
+            <span id="sidebar-status-label">Sistema de demostración activo</span>
         </div>
     </aside>
 
@@ -42,11 +44,11 @@
             <div class="hero">
                 <div class="hero-copy">
                     <p class="eyebrow">Experiencia personalizada</p>
-                    <h2>Descubre qué recomendaría el sistema</h2>
-                    <p>
-                        Elige un perfil e idioma. StreamFlix busca películas reales en
-                        el dataset TMDB por género, idioma y popularidad, y registra las fichas que
-                        consultas para crear el ranking de las más vistas.
+                    <h2 id="hero-title">Descubre qué recomendaría el sistema</h2>
+                    <p id="hero-description">
+                        Elige un perfil e idioma. StreamFlix explora un catálogo
+                        original de demostración y combina género, idioma,
+                        popularidad e interacciones guardadas en este navegador.
                     </p>
                     <button class="primary" data-open-recommender>
                         Probar recomendador
@@ -55,15 +57,15 @@
                 <div class="hero-metrics">
                     <article>
                         <strong id="hero-movies">0</strong>
-                        <span>películas en el catálogo</span>
+                        <span id="hero-movie-label">películas de muestra</span>
                     </article>
                     <article>
                         <strong id="hero-view-count">0</strong>
-                        <span>vistas registradas</span>
+                        <span id="hero-view-label">vistas en este navegador</span>
                     </article>
                     <article>
-                        <strong>TMDB</strong>
-                        <span>catálogo de películas</span>
+                        <strong>DEMO</strong>
+                        <span id="hero-data-label">catálogo original</span>
                     </article>
                 </div>
             </div>
@@ -77,9 +79,9 @@
             <div class="steps-grid">
                 <article><span>01</span><h3>Elige un perfil</h3><p>Selecciona el género que más te interesa.</p></article>
                 <article><span>02</span><h3>Filtra por idioma</h3><p>Prioriza películas en tu idioma preferido.</p></article>
-                <article><span>03</span><h3>Combina señales</h3><p>Género, idioma, popularidad TMDB y actividad simulada.</p></article>
-                <article><span>04</span><h3>Explora películas</h3><p>Consulta pósteres, sinopsis, calificación y datos de estreno.</p></article>
-                <article><span>05</span><h3>Cuenta las vistas</h3><p>Las fichas abiertas actualizan el Top 10 local.</p></article>
+                <article><span>03</span><h3>Combina señales</h3><p id="step-signals">Género, idioma, popularidad e interacciones locales.</p></article>
+                <article><span>04</span><h3>Explora películas</h3><p id="step-explore">Consulta afiches ilustrados, sinopsis y datos de muestra.</p></article>
+                <article><span>05</span><h3>Cuenta las vistas</h3><p id="step-views">El Top 10 se guarda solo en este navegador.</p></article>
             </div>
         </section>
 
@@ -141,49 +143,57 @@
                     <p class="eyebrow">Popularidad en este proyecto</p>
                     <h2>Las 10 más vistas</h2>
                 </div>
-                <span id="top-viewed-count" class="pill">Sin vistas todavía</span>
+                <div class="header-actions">
+                    <button id="clear-view-history" class="secondary" type="button" hidden>
+                        Borrar mis vistas
+                    </button>
+                    <span id="top-viewed-count" class="pill">Sin vistas todavía</span>
+                </div>
             </div>
-            <p class="section-description">
+            <p id="views-description" class="section-description">
                 El contador aumenta cuando alguien abre la ficha de una película.
-                Los datos quedan guardados en la base SQLite del servicio.
+                En GitHub Pages se conserva solo en este navegador; no se comparte
+                con otros visitantes ni dispositivos.
             </p>
+            <p id="storage-warning" class="section-description" hidden></p>
             <div id="top-viewed-grid" class="movie-grid"></div>
         </section>
 
         <section id="view-datos" class="view">
             <div class="section-heading">
                 <div>
-                    <p class="eyebrow">Datos guardados localmente</p>
-                    <h2>Catálogo TMDB en SQLite</h2>
+                    <p id="catalog-eyebrow" class="eyebrow">Datos de demostración</p>
+                    <h2 id="catalog-title">Catálogo original en JSON</h2>
                 </div>
             </div>
             <div class="kpi-grid">
-                <article><span>Películas almacenadas</span><strong id="catalog-count">0</strong></article>
-                <article><span>Vistas registradas</span><strong id="catalog-views">0</strong></article>
-                <article><span>Fuente del catálogo</span><strong id="catalog-source">TMDB CSV</strong></article>
-                <article><span>Filas examinadas del CSV</span><strong id="csv-row-count">0</strong></article>
+                <article><span id="catalog-movie-label">Películas de muestra</span><strong id="catalog-count">0</strong></article>
+                <article><span id="catalog-view-label">Vistas en este navegador</span><strong id="catalog-views">0</strong></article>
+                <article><span id="catalog-source-label">Fuente del catálogo</span><strong id="catalog-source">Cargando...</strong></article>
+                <article><span id="catalog-entry-label">Títulos incluidos</span><strong id="catalog-entry-count">0</strong></article>
             </div>
             <div class="cards-grid">
                 <article class="card">
                     <h3>Información almacenada</h3>
                     <div class="data-table">
-                        <div><strong>Película</strong><span>Título, sinopsis, fecha, idioma y géneros</span></div>
-                        <div><strong>Imagen</strong><span>Ruta de póster incluida en el CSV de TMDB</span></div>
-                        <div><strong>Vistas</strong><span>Contador persistente por película</span></div>
+                        <div><strong>Película</strong><span id="catalog-movie-fields">Título, sinopsis, fecha, idioma y géneros</span></div>
+                        <div><strong>Imagen</strong><span id="catalog-image-fields">Afiches abstractos generados por la interfaz, sin imágenes externas</span></div>
+                        <div><strong>Vistas</strong><span id="catalog-view-fields">Contador local de este navegador, editable y reiniciable</span></div>
                     </div>
                 </article>
                 <article class="card">
                     <h3>Recomendaciones</h3>
-                    <p>
+                    <p id="catalog-recommendation-description">
                         El recomendador prioriza películas del género elegido y las
                         combina con popularidad e idioma. Al seleccionar una ficha,
-                        la base de datos actualiza el ranking de las más vistas.
+                        el navegador actualiza el ranking local de las más vistas.
                     </p>
                 </article>
             </div>
-            <p class="tmdb-attribution">
-                Los datos del catálogo provienen de TMDB; este producto no está
-                respaldado ni certificado por TMDB.
+            <p id="catalog-disclaimer" class="tmdb-attribution">
+                Todos los títulos, sinopsis, etiquetas y puntuaciones de este
+                catálogo son ficticios y se crearon para demostrar StreamFlix.
+                No se publican datos ni pósteres de TMDB.
             </p>
         </section>
 
@@ -194,9 +204,10 @@
                     <h2>Modelos evaluados con datos sintéticos</h2>
                 </div>
             </div>
-            <p class="section-description">
-                Estos componentes pertenecen al experimento académico existente;
-                el recomendador del catálogo TMDB usa género, idioma y popularidad.
+            <p id="model-description" class="section-description">
+                Estos componentes pertenecen al experimento académico existente.
+                El recomendador de muestra usa género, idioma y popularidad
+                ficticia; no consulta un servidor.
             </p>
             <div class="model-grid">
                 <article class="card">
@@ -230,8 +241,8 @@
         <section id="view-resultados" class="view">
             <div class="section-heading">
                 <div>
-                    <p class="eyebrow">Evaluación académica del dataset sintético</p>
-                    <h2>Estudio de ablación anterior</h2>
+                    <p id="results-eyebrow" class="eyebrow">Evaluación académica del dataset sintético</p>
+                    <h2 id="results-title">Estudio de ablación anterior</h2>
                 </div>
                 <span class="pill">80/20 + 5-fold</span>
             </div>
@@ -262,35 +273,35 @@
             <div class="section-heading">
                 <div>
                     <p class="eyebrow">Diseño técnico</p>
-                    <h2>Arquitectura del sistema</h2>
+                    <h2 id="architecture-title">Arquitectura estática para GitHub Pages</h2>
                 </div>
             </div>
             <div class="architecture">
-                <article><span>1</span><h3>Portal</h3><p>Filtros, pósteres y fichas</p></article>
+                <article><span>1</span><h3 id="architecture-1-title">GitHub Pages</h3><p id="architecture-1-description">Entrega HTML, CSS, JavaScript y JSON</p></article>
                 <div class="arrow">→</div>
-                <article><span>2</span><h3>Java API</h3><p>Consulta SQLite y sirve el portal</p></article>
+                <article><span>2</span><h3 id="architecture-2-title">Catálogo JSON</h3><p id="architecture-2-description">31 registros ficticios incluidos en el sitio</p></article>
                 <div class="arrow">→</div>
-                <article><span>3</span><h3>Recomendador</h3><p>Género, idioma y popularidad</p></article>
+                <article><span>3</span><h3 id="architecture-3-title">JavaScript</h3><p id="architecture-3-description">Filtra y ordena recomendaciones en el navegador</p></article>
                 <div class="arrow">→</div>
-                <article><span>4</span><h3>SQLite</h3><p>Películas y vistas consultadas</p></article>
+                <article><span>4</span><h3 id="architecture-4-title">localStorage</h3><p id="architecture-4-description">Guarda las vistas solo en este dispositivo</p></article>
             </div>
             <div class="cards-grid">
                 <article class="card">
-                    <h3>Producción para 15 millones</h3>
+                    <h3 id="limits-title">Límites de esta versión</h3>
                     <ul>
-                        <li>Precalcular vecinos y recomendaciones.</li>
-                        <li>Usar caché Redis.</li>
-                        <li>Particionar usuarios y catálogo.</li>
-                        <li>Balancear carga regionalmente.</li>
+                        <li id="limit-1">GitHub Pages no ejecuta Java ni SQLite.</li>
+                        <li id="limit-2">El catálogo estático es público y de demostración.</li>
+                        <li id="limit-3">Las vistas no se sincronizan entre visitantes.</li>
+                        <li id="limit-4">El CSV TMDB no se incluye en el repositorio ni en el sitio.</li>
                     </ul>
                 </article>
                 <article class="card">
                     <h3>Privacidad</h3>
                     <ul>
-                        <li>Consentimiento y Ley 29733.</li>
-                        <li>Anonimizar identificadores.</li>
-                        <li>Minimizar datos retenidos.</li>
-                        <li>Registrar auditoría de acceso.</li>
+                        <li id="privacy-1">No se crea una cuenta ni se envían datos personales.</li>
+                        <li id="privacy-2">El ranking local puede borrarse desde la sección “Más vistas”.</li>
+                        <li id="privacy-3">Los datos de vistas permanecen en localStorage.</li>
+                        <li id="privacy-4">La publicación estática no tiene base de datos compartida.</li>
                     </ul>
                 </article>
             </div>
@@ -314,6 +325,7 @@
         </div>
     </div>
 
+    <script src="deployment-config.js"></script>
     <script src="app.js"></script>
 </body>
 </html>
